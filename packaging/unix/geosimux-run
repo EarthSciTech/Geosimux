@@ -6,4 +6,7 @@
 cd "$(dirname "$0")"
 if [ ! -x env/bin/python ]; then echo "run 'bash install.sh' first"; exit 1; fi
 export PATH="$(pwd)/env/bin:$PATH" OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
+# conda-forge MPICH uses UCX, which can fail on machines with unusual network adapters (cloud
+# VMs); a desktop or single node needs only shared memory and TCP. Set UCX_TLS to override.
+export UCX_TLS="${UCX_TLS:-self,sm,tcp}"
 if [ $# -eq 0 ]; then exec bash --norc -i; else exec "$@"; fi
