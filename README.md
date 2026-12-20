@@ -6,7 +6,7 @@ FEniCSx (DOLFINx 0.11), PETSc and Gmsh. It focuses on continuous and cyclic cree
 fractured rock, with two-way coupling between deformation, multiphase fluid flow, heat
 transport and fluid chemistry.
 
-Geosimux is being developed into a general simulator of coupled processes (THMCBE) for the
+Geosimux is being developed into a general simulator of coupled processes for the
 subsurface: oil and gas, CO₂ storage, underground energy storage, geothermal energy,
 groundwater and radioactive-waste disposal. A C++ core is planned for later releases.
 
