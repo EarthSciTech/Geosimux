@@ -39,7 +39,26 @@ not properties of any real rock.
 
 ## Install
 
-The full stack (FEniCSx, PETSc with MUMPS, Gmsh) is easiest in Docker:
+**Ready-made image (Windows, macOS, Linux).** With Docker installed
+(Docker Desktop on Windows and macOS):
+
+```bash
+docker pull ghcr.io/earthscitech/geosimux:latest
+docker run --rm -it -v "$PWD/results":/opt/geosimux/results ghcr.io/earthscitech/geosimux:latest
+geosimux-check-env --strict          # inside the container
+```
+
+The image holds the full stack (FEniCSx, PETSc with MUMPS, Gmsh) and the whole repository at
+`/opt/geosimux`, so the commands in `cases/*/README.md` run as written; results written to
+`results/` appear in your local `results` folder. The image is built for x86-64; on Apple
+silicon Macs Docker Desktop runs it through emulation (slower).
+
+**Python package, core only (Windows, macOS, Linux).** The wheel attached to each release
+installs the pure-Python core (constitutive models, material-point driver, calibration,
+configuration) with `pip install geosimux-<version>-py3-none-any.whl`. The finite element layer
+needs FEniCSx, which pip does not provide: use the image above, or conda-forge.
+
+**From source.** Build the image yourself:
 
 ```bash
 docker build -f docker/Dockerfile -t geosimux:dev .

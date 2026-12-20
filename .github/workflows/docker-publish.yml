@@ -1,0 +1,59 @@
+# Builds the Geosimux release image (docker/Dockerfile.release) and publishes it to the GitHub
+# Container Registry as ghcr.io/earthscitech/geosimux:<version> and :latest.
+# Runs when a release is published; can also be started by hand from the Actions tab for a tag.
+name: docker-publish
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to build (for example v2026.1.0)"
+        required: true
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    steps:
+      # A published release builds its own tag; a manual run builds the commit it was started
+      # from (normally main) and labels the image with the given release version.
+      - name: Check out
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || github.sha }}
+      - name: Version from the tag
+        id: v
+        run: |
+          tag="${{ github.event.release.tag_name || inputs.tag }}"
+          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build and push
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: docker/Dockerfile.release
+          platforms: linux/amd64
+          push: true
+          tags: |
+            ghcr.io/earthscitech/geosimux:${{ steps.v.outputs.version }}
+            ghcr.io/earthscitech/geosimux:latest
+          labels: |
+            org.opencontainers.image.source=https://github.com/EarthSciTech/Geosimux
+            org.opencontainers.image.title=Geosimux
+            org.opencontainers.image.version=${{ steps.v.outputs.version }}
+            org.opencontainers.image.licenses=MIT
+            org.opencontainers.image.description=Coupled THM-C finite element simulation of subsurface rock
+      - name: Smoke test
+        run: |
+          docker run --rm ghcr.io/earthscitech/geosimux:${{ steps.v.outputs.version }} \
+            bash -c "geosimux-check-env --strict && python3 -c 'import geosimux; print(geosimux.__version__)'"

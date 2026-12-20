@@ -1,0 +1,28 @@
+# Geosimux release image: the DOLFINx 0.11.0 image with Geosimux, its cases, configs and data.
+#
+#   docker pull ghcr.io/earthscitech/geosimux:latest
+#   docker run --rm -it -v "$PWD/results":/opt/geosimux/results ghcr.io/earthscitech/geosimux:latest
+#
+# The repository is kept at /opt/geosimux (the working directory), so every command in
+# cases/*/README.md runs as written. Built and published by .github/workflows/docker-publish.yml.
+FROM dolfinx/dolfinx:v0.11.0
+
+ENV PIP_BREAK_SYSTEM_PACKAGES=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    OMP_NUM_THREADS=1
+
+# Shared libraries the PyPI gmsh wheel needs at import time (GUI toolkits are not used).
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends \
+        libglu1-mesa libxcursor1 libxft2 libxinerama1 libxrender1 libfontconfig1 \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python3 -m pip install "gmsh==4.15.2" openpyxl
+
+WORKDIR /opt/geosimux
+COPY . .
+RUN python3 -m pip install --editable ".[test]" \
+    && mkdir -p results
+
+CMD ["bash"]
