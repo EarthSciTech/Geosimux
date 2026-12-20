@@ -1,0 +1,27 @@
+{
+  "benchmark_id": "B-08",
+  "title": "Terzaghi consolidation, monolithic P2\u2013P1",
+  "metric": "max |p \u2212 p_ex|/p\u2080 over five times",
+  "value": 0.0002071518491637688,
+  "tolerance": 0.001,
+  "passed": true,
+  "details": {
+    "errors_by_Tv": {
+      "0.01": 6.652451604106828e-05,
+      "0.05": 0.00010116486308555986,
+      "0.2": 0.00012712597486962197,
+      "0.5": 0.0002071518491637688,
+      "1.0": 0.00013413769949355568
+    },
+    "undrained_step_error": 0.0014388071570430802,
+    "p0_Pa": 448247.75876120623,
+    "c_v_m2_s": 1.075794621026895e-06,
+    "n_y": 200,
+    "steps_per_decade": 2000,
+    "n_steps": 8004,
+    "vermeer_verruijt_constant_measured": 0.13253473434495358,
+    "vv_mesh_h_m": 0.25,
+    "vermeer_verruijt_constant_linear_elements": 0.16666666666666666
+  },
+  "duration_s": 22.443986467000002
+}

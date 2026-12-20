@@ -1,0 +1,39 @@
+{
+ "fluid": "H2O_liquid",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Water",
+ "source_version": "8.0.0",
+ "coolprop_output": "Hmass",
+ "derivatives": "exact (EOS)",
+ "phase": "liquid water",
+ "exclusions": "nodes with p < 1.05 p_sat(T) (vapour side) are excluded",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:22:13Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 1.629856129499714e-07,
+  "p95_rel_error": 2.182192942635528e-08,
+  "worst_state_p_Pa_T_K": [
+   413682.0402388503,
+   274.15993333333336
+  ]
+ },
+ "quantity": "enthalpy",
+ "units": "J/kg",
+ "p_axis": "log",
+ "shape": [
+  91,
+  76
+ ],
+ "p_range_Pa": [
+  100000.0,
+  100000000.0
+ ],
+ "t_range_K": [
+  273.16,
+  423.15
+ ],
+ "valid_fraction": 0.9554655870445344,
+ "sha256": "d414a41d557d08fd57671e6406f6b8e9923475035720a912c46d2309f735fb29"
+}

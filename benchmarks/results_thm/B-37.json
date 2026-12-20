@@ -1,0 +1,43 @@
+{
+  "benchmark_id": "B-37",
+  "title": "Coupled THM-creep on 1 vs 2 MPI ranks (2D triangles, 3D hexahedra)",
+  "metric": "max relative difference (u, p, T, \u03b5_cr, \u03b3, R_st)",
+  "value": 9.7613722793793e-15,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "triangle_wall_s_1_ranks": 5.25496163400021,
+    "triangle_wall_s_2_ranks": 4.8010515899986785,
+    "triangle_relative_differences": {
+      "v_M": 1.1463092968200088e-15,
+      "v_H": 1.5521696609649924e-16,
+      "v_T": 1.0891282553563728e-15,
+      "s_eps_cr": 9.7613722793793e-15,
+      "s_gamma": 9.299967660630644e-15,
+      "s_R_st": 7.176385551634728e-15
+    },
+    "triangle_n_steps": 40,
+    "triangle_max_gamma": 0.004569986338914833,
+    "triangle_owned_cells_per_rank": [
+      130,
+      126
+    ],
+    "hexahedron_wall_s_1_ranks": 23.550679461000982,
+    "hexahedron_wall_s_2_ranks": 18.72858211700077,
+    "hexahedron_relative_differences": {
+      "v_M": 8.45155718586185e-16,
+      "v_H": 1.5522042910257976e-16,
+      "v_T": 1.0891282553563728e-15,
+      "s_eps_cr": 2.1748221379989073e-15,
+      "s_gamma": 2.2108583939310624e-15,
+      "s_R_st": 3.067374928679163e-15
+    },
+    "hexahedron_n_steps": 20,
+    "hexahedron_max_gamma": 0.0031385519411622673,
+    "hexahedron_owned_cells_per_rank": [
+      32,
+      32
+    ]
+  },
+  "duration_s": 52.59921445800137
+}

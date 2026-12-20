@@ -1,0 +1,47 @@
+{
+ "MP-B1": {
+  "cfl": 0.5,
+  "shock_saturation": 0.26466520877731137,
+  "rows": [
+   {
+    "n": 100,
+    "L1": 0.010899267586599797,
+    "front_offset_cells": 2.381474689706997,
+    "steps": 100,
+    "max_newton": 6,
+    "seconds": 1.8658117949962616
+   },
+   {
+    "n": 200,
+    "L1": 0.006477186018755412,
+    "front_offset_cells": 2.8077531059240934,
+    "steps": 200,
+    "max_newton": 6,
+    "seconds": 3.483959117991617
+   },
+   {
+    "n": 400,
+    "L1": 0.0037798905430685694,
+    "front_offset_cells": 3.300819816461553,
+    "steps": 400,
+    "max_newton": 6,
+    "seconds": 7.660026554003707
+   },
+   {
+    "n": 800,
+    "L1": 0.0021718302215466808,
+    "front_offset_cells": 3.7749526954800494,
+    "steps": 800,
+    "max_newton": 6,
+    "seconds": 22.13722905299801
+   }
+  ],
+  "order": 0.77587665953217,
+  "criteria": "L1 ≤ 2e-2 at N = 800; order ≥ 0.5; front within 2 cells",
+  "L1_pass": true,
+  "order_pass": true,
+  "front_pass": false,
+  "MP-B7_worst": 5.76454897947416e-15,
+  "passed": false
+ }
+}

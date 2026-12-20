@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-P3",
+  "title": "EP apex return under isotropic extension (perfect and linear hardening)",
+  "metric": "max relative error of p\u2033 and \u0394\u03b5_v^p",
+  "value": 8.065490087349326e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "p_perfect": 6.721241739457771e-16,
+    "evp_perfect": 1.8797013224530955e-16,
+    "p_hardening": 8.065490087349326e-16,
+    "evp_hardening": 3.260114283528257e-16
+  },
+  "duration_s": 0.09717472800002724
+}

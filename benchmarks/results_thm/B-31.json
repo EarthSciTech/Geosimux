@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-31",
+  "title": "FEM rollback after a rejected step (stores, porosity, fields)",
+  "metric": "bit-identical restoration and retry (1 = yes)",
+  "value": 1.0,
+  "tolerance": 1.0,
+  "passed": true,
+  "details": {
+    "restored_equals_before": true,
+    "w_restored": true,
+    "retry_equals_direct_run": true,
+    "attempt_converged": true
+  },
+  "duration_s": 1.0594608020001033
+}

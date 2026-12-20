@@ -1,0 +1,33 @@
+# DESIGN. Prototype of a numerical experiment: a clay-rich caprock column under cyclic pore pressure and temperature at its
+# base, run with each level of the nested family to separate structural from constitutive memory.
+schema_version: 1
+kind: fem
+case_id: fem_cyclic_caprock_column
+status: design
+description: THM column with trapezoidal pressure/temperature cycles and dwells at the base.
+sign_convention: tension_positive
+processes: [M, H, T]
+geometry: {generator: rectangle, width: 10 m, height: 100 m, mesh_size: 2 m, refine_boundary: bottom, refine_size: 0.2 m}
+regions: [{region: domain, material: ../materials/synthetic_verification.yaml}]
+boundary_conditions:
+  - {type: roller, boundary: left, component: x}
+  - {type: roller, boundary: right, component: x}
+  - {type: roller, boundary: bottom, component: y}
+  - {type: normal_compressive_load, boundary: top, waveform: {type: constant, value: 30 MPa}}
+  - type: pore_pressure
+    boundary: bottom
+    waveform: {type: trapezoidal_cycle, low: 12 MPa, high: 18 MPa, t_ramp_up: 7 day, t_hold: 60 day,
+               t_ramp_down: 7 day, t_dwell: 30 day, n_cycles: 10, t_start: 30 day}
+  - {type: pore_pressure, boundary: top, waveform: {type: constant, value: 11 MPa}}
+  - type: temperature
+    boundary: bottom
+    waveform: {type: trapezoidal_cycle, low: 60 degC, high: 45 degC, t_ramp_up: 7 day, t_hold: 60 day,
+               t_ramp_down: 7 day, t_dwell: 30 day, n_cycles: 10, t_start: 30 day}
+  - {type: temperature, boundary: top, waveform: {type: constant, value: 57 degC}}
+initial_conditions:
+  stress: {type: uniform, xx: -24 MPa, yy: -30 MPa, zz: -24 MPa}
+  pore_pressure: {type: uniform, value: 12 MPa}
+  temperature: {type: uniform, value: 60 degC}
+  internal_state: in_situ_steady
+  spin_up_duration: 30 day
+time: {t_end: 1050 day, dt_initial: 1 h, dt_min: 1 s, dt_max: 5 day, dt_after_breakpoint: 1 h}

@@ -1,0 +1,39 @@
+# SYNTHETIC clay-rich caprock WITHOUT creep (level L0): the elastic twin of
+# synthetic_caprock_L1.yaml and synthetic_caprock_L2a.yaml (same elastic, poro, fluid and
+# thermal parameters; Example 6).
+# These values do NOT describe any real rock and must never be cited as such.
+schema_version: 1
+material_id: synthetic_caprock_L0
+description: Synthetic clay-rich caprock, poro-thermo-elastic without creep (elastic twin).
+synthetic: true
+sign_convention: tension_positive
+provenance:
+  source: synthetic, for demonstration only
+elastic:
+  K_d: 5 GPa
+  G: 2.5 GPa
+density:
+  rho_s: 2650 kg/m^3
+poro:
+  K_s: 25 GPa
+  phi0: 0.15
+  alpha_in: 1.0
+  permeability:
+    law: exponential
+    k0: 1e-19 m^2
+    c_k: 30
+fluid:
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 5e-4 Pa s
+  beta_f: 3e-4 1/K
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+  b_mu: 1800 K
+thermal:
+  beta_s: 4.5e-5 1/K
+  c_s: 900 J/(kg K)
+  lambda_s: 1.6 W/(m K)
+  T0: 50 degC
+constitutive:
+  level: L0

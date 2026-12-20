@@ -1,0 +1,16 @@
+{
+  "benchmark_id": "B-03c",
+  "title": "L2a hardening\u2013recovery steady state (D.12)",
+  "metric": "max relative error of R_st,ss and \u03b3\u0307_ss",
+  "value": 3.5591511153651055e-13,
+  "tolerance": 1e-08,
+  "passed": 1.0,
+  "details": {
+    "R_st_ss_ref": 4243082.361470687,
+    "R_st_ss_num": 4243082.361469277,
+    "rate_ss_ref": 1.7616641833733312e-08,
+    "rate_ss_num": 1.7616641833739582e-08,
+    "note": "the BE fixed point satisfies (D.12) exactly for any \u0394t, so the tolerance measures only how close the run is to the steady state"
+  },
+  "duration_s": 2.3432681320000484
+}

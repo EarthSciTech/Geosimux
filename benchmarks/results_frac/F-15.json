@@ -1,0 +1,28 @@
+{
+  "benchmark_id": "F-15",
+  "title": "Y-junction: branch dipping 60\u00b0 ending on a fault, three independent rigid blocks",
+  "metric": "max relative error of block displacements and branch jump",
+  "value": 8.390705556053895e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "error_rel": 8.390705556053895e-16,
+    "block_error": 8.390705556053895e-16,
+    "branch_jump_error": 8.390705556053895e-16,
+    "newton": 4,
+    "abutments": [
+      {
+        "main": 0,
+        "branch": 1,
+        "side": 1.0,
+        "entities": 2
+      }
+    ],
+    "colours": [
+      0,
+      1
+    ],
+    "ranks": 1
+  },
+  "duration_s": 6.601037937999536
+}

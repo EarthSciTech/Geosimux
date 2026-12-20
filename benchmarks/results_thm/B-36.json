@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-36",
+  "title": "Adiabatic creeping cube with dissipation heating: \u222b\u03c1c\u0394T = \u03a3\u0394t\u222bD_int",
+  "metric": "relative mismatch of stored heat and integrated dissipation",
+  "value": 1.1896388733855455e-12,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "stored_heat_J": 995408.5059881839,
+    "integrated_dissipation_J": 995408.5059893681,
+    "temperature_rise_K": 0.3948407313759503,
+    "min_D_int_W_per_m3": 0.0
+  },
+  "duration_s": 2.670649323001271
+}

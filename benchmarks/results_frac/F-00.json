@@ -1,0 +1,56 @@
+{
+  "benchmark_id": "F-00",
+  "title": "Interface topology: flat, finite (tips), dipping, curved and crossing faults",
+  "metric": "max relative error of planar interface areas",
+  "value": 0.0,
+  "tolerance": 1e-12,
+  "passed": true,
+  "details": {
+    "flat": {
+      "n_facets": 18,
+      "area": 1.0,
+      "facets_without_opposite_sides": 0,
+      "normal_orientation_ok": true,
+      "min_normal_alignment": 1.0,
+      "n_tip_entities": 0
+    },
+    "finite": {
+      "n_facets": 9,
+      "area": 0.5,
+      "facets_without_opposite_sides": 0,
+      "normal_orientation_ok": true,
+      "min_normal_alignment": 1.0,
+      "n_tip_entities": 3
+    },
+    "dip60": {
+      "n_facets": 4,
+      "area": 0.4999999999999999,
+      "facets_without_opposite_sides": 0,
+      "normal_orientation_ok": true,
+      "min_normal_alignment": 1.0,
+      "n_tip_entities": 0
+    },
+    "dip60_jacobian": {
+      "min_jacobian": 0.013207804087824182,
+      "max_jacobian": 0.049292195912175804,
+      "max_aspect_ratio": 3.1547005383792515
+    },
+    "curved": {
+      "n_facets": 16,
+      "area": 1.015411778518624,
+      "facets_without_opposite_sides": 0,
+      "normal_orientation_ok": true,
+      "min_normal_alignment": 0.9999988887206115,
+      "n_tip_entities": 0
+    },
+    "crossing_vertical": {
+      "n_facets": 12,
+      "area": 1.0000000000000002,
+      "facets_without_opposite_sides": 0,
+      "normal_orientation_ok": true,
+      "min_normal_alignment": 1.0,
+      "n_tip_entities": 0
+    }
+  },
+  "duration_s": 0.25532590400007393
+}

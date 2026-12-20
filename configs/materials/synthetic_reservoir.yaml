@@ -1,0 +1,36 @@
+# SYNTHETIC sandstone-like reservoir, poro-thermo-elastic (level L0), for the 3D
+# demonstration examples only. These values do NOT describe any real rock.
+schema_version: 1
+material_id: synthetic_reservoir_L0
+description: Synthetic permeable reservoir rock without creep (level L0).
+synthetic: true
+sign_convention: tension_positive
+provenance:
+  source: synthetic, for demonstration only
+elastic:
+  K_d: 12 GPa
+  G: 9 GPa
+density:
+  rho_s: 2650 kg/m^3
+poro:
+  K_s: 40 GPa            # alpha = 0.7
+  phi0: 0.20
+  alpha_in: 1.0
+  permeability:
+    law: kozeny_carman
+    k0: 1e-14 m^2
+fluid:
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 5e-4 Pa s
+  beta_f: 3e-4 1/K
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+  b_mu: 1800 K
+thermal:
+  beta_s: 3.5e-5 1/K
+  c_s: 850 J/(kg K)
+  lambda_s: 2.5 W/(m K)
+  T0: 50 degC
+constitutive:
+  level: L0

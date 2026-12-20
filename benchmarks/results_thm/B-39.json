@@ -1,0 +1,50 @@
+{
+  "benchmark_id": "B-39",
+  "title": "FGMRES + field split (GAMG/ILU, fixed-stress P) vs LU, 3D coupled creep",
+  "metric": "max relative difference in u, p, T",
+  "value": 1.1176815112726466e-15,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "n=3": {
+      "dofs": 1157,
+      "relative_difference": {
+        "M": 5.837772405646319e-16,
+        "H": 2.903161272569237e-16,
+        "T": 5.588407556363233e-16
+      },
+      "wall_s_lu": 3.17790773500019,
+      "wall_s_fieldsplit": 3.8374269840001034,
+      "newton_iterations_lu": 30,
+      "newton_iterations_fieldsplit": 30,
+      "krylov_iterations_per_newton": 40.0
+    },
+    "n=4": {
+      "dofs": 2437,
+      "relative_difference": {
+        "M": 4.451887234315508e-16,
+        "H": 1.4514917441216179e-16,
+        "T": 1.1176815112726466e-15
+      },
+      "wall_s_lu": 9.307714189999842,
+      "wall_s_fieldsplit": 9.714907431000029,
+      "newton_iterations_lu": 30,
+      "newton_iterations_fieldsplit": 30,
+      "krylov_iterations_per_newton": 43.6
+    },
+    "n=6": {
+      "dofs": 7277,
+      "relative_difference": {
+        "M": 4.54292831891233e-16,
+        "H": 1.4514110369507504e-16,
+        "T": 7.451210075150977e-16
+      },
+      "wall_s_lu": 60.46227764900004,
+      "wall_s_fieldsplit": 36.13792733700029,
+      "newton_iterations_lu": 30,
+      "newton_iterations_fieldsplit": 30,
+      "krylov_iterations_per_newton": 55.166666666666664
+    }
+  },
+  "duration_s": 124.63619476399981
+}

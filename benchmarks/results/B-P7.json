@@ -1,0 +1,13 @@
+{
+  "benchmark_id": "B-P7",
+  "title": "EP state restoration after a rejected step",
+  "metric": "checksum identical",
+  "value": 1.0,
+  "tolerance": 1.0,
+  "passed": true,
+  "details": {
+    "checksum": "3e6f30c87889be5e4494b26fd97c24b0b2a7d55f1a658fe21c81cb389cd7de57",
+    "plastic_before": true
+  },
+  "duration_s": 0.005656841999552853
+}

@@ -1,0 +1,30 @@
+# DESIGN. Terzaghi 1D consolidation in a 1 m x 10 m column.
+# Benchmark B-08: pore pressure vs series solution; measure the Vermeer-Verruijt constant.
+schema_version: 1
+kind: fem
+case_id: fem_terzaghi_column
+status: design
+benchmark_id: B-08
+description: Load applied on a drained top; impermeable sides and base.
+sign_convention: tension_positive
+processes: [M, H]
+geometry:
+  generator: rectangle
+  width: 1 m
+  height: 10 m
+  mesh_size: 0.25 m
+  refine_boundary: top
+  refine_size: 0.02 m
+regions: [{region: domain, material: ../materials/synthetic_poroelastic.yaml}]
+boundary_conditions:
+  - {type: roller, boundary: left, component: x}
+  - {type: roller, boundary: right, component: x}
+  - {type: roller, boundary: bottom, component: y}
+  - type: normal_compressive_load
+    boundary: top
+    waveform: {type: piecewise_linear, times: [0 s, 1 s], values: [0 MPa, 1 MPa]}
+  - {type: pore_pressure, boundary: top, waveform: {type: constant, value: 0 MPa}}
+initial_conditions:
+  stress: {type: uniform}
+  pore_pressure: {type: uniform, value: 0 MPa}
+time: {t_end: 1 year, dt_initial: 1 s, dt_min: 1e-3 s, dt_max: 10 day, dt_after_breakpoint: 1 s}

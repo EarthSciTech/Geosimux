@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-P9",
+  "title": "Nonlocal plasticity at the fixed point \u1fb1\u0304 = \u1fb1: equals local EP (softening, m = 2)",
+  "metric": "relative stress difference",
+  "value": 1.5839835087476275e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "alpha_local": 0.0023955962447815204,
+    "alpha_fixed_point": 0.002395596244781519,
+    "iterations": 4,
+    "plastic": true
+  },
+  "duration_s": 0.0050451679999241605
+}

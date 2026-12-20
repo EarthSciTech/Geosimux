@@ -1,0 +1,62 @@
+{
+  "benchmark_id": "B-04-CS",
+  "title": "L1/L2a/L2b/L3a/L3b tangent, d\u03c3'/dT and volumetric sensitivities vs complex step",
+  "metric": "max relative error",
+  "value": 2.1890197692163852e-13,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "per_model": {
+      "L1": {
+        "tangent": 2.736658247331635e-15,
+        "dvol_deps": 4.2963318340774787e-16,
+        "real_part": 2.0965329821973247e-16,
+        "dstress_dT": 5.396661117477134e-16,
+        "dvol_dT": 6.913421375427175e-15,
+        "active_points": 200.0
+      },
+      "L2a": {
+        "tangent": 2.1890197692163852e-13,
+        "dvol_deps": 8.040826861900588e-15,
+        "real_part": 1.8974093395374916e-14,
+        "dstress_dT": 8.147912133761592e-15,
+        "dvol_dT": 3.196031695229969e-14,
+        "active_points": 200.0
+      },
+      "L2a_linear": {
+        "tangent": 2.710770462776729e-15,
+        "dvol_deps": 0.0,
+        "real_part": 1.7049853329370535e-16,
+        "dstress_dT": 3.086252795845355e-16,
+        "dvol_dT": 0.0,
+        "active_points": 200.0
+      },
+      "L2b": {
+        "tangent": 1.8440996181306608e-14,
+        "dvol_deps": 1.9310588935549303e-14,
+        "real_part": 2.077559969912528e-15,
+        "dstress_dT": 1.1571762665618526e-14,
+        "dvol_dT": 3.106810544030374e-14,
+        "active_points": 200.0
+      },
+      "L3a": {
+        "tangent": 1.9820699851516719e-13,
+        "dvol_deps": 7.919634301830604e-15,
+        "real_part": 2.2969924418271896e-14,
+        "dstress_dT": 1.0096051023752752e-14,
+        "dvol_dT": 3.538832550861376e-14,
+        "active_points": 200.0
+      },
+      "L3b": {
+        "tangent": 1.1738677209626852e-14,
+        "dvol_deps": 0.0,
+        "real_part": 1.063989434169318e-15,
+        "dstress_dT": 8.774946037529579e-15,
+        "dvol_dT": 0.0,
+        "active_points": 200.0
+      }
+    },
+    "complex_step_h": 1e-30
+  },
+  "duration_s": 0.08357675400020526
+}

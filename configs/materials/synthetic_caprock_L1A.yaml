@@ -1,0 +1,45 @@
+# SYNTHETIC bedded clay-rich caprock (level L1A): transversely isotropic stiffness
+# and a Hill creep measure with the bedding normal along z. Poro, fluid, thermal and rate
+# parameters as synthetic_caprock_L1.yaml.
+# These values do NOT describe any real rock and must never be cited as such.
+schema_version: 1
+material_id: synthetic_caprock_L1A
+description: Synthetic bedded caprock, anisotropic Norton creep (TI stiffness, Hill measure).
+synthetic: true
+sign_convention: tension_positive
+provenance:
+  source: synthetic, for demonstration only
+elastic:
+  transverse: {E_h: 8 GPa, E_v: 4 GPa, nu_hh: 0.2, nu_vh: 0.25, G_vh: 1.5 GPa, axis: [0, 0, 1]}
+density:
+  rho_s: 2650 kg/m^3
+poro:
+  K_s: 25 GPa
+  phi0: 0.15
+  alpha_in: 1.0
+  permeability:
+    law: exponential
+    k0: 1e-19 m^2
+    c_k: 30
+fluid:
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 5e-4 Pa s
+  beta_f: 3e-4 1/K
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+  b_mu: 1800 K
+thermal:
+  beta_s: 4.5e-5 1/K
+  c_s: 900 J/(kg K)
+  lambda_s: 1.6 W/(m K)
+  T0: 50 degC
+constitutive:
+  level: L1A
+  equivalent_stress: hill
+  hill: {F: 0.3, G: 0.3, H: 0.7, L: 2.0, M: 2.0, N: 2.0, axis: [0, 0, 1]}
+  creep:
+    A: 2e-12 1/s
+    n: 3
+    sigma_t: 0 MPa
+    Q: 40 kJ/mol

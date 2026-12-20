@@ -1,0 +1,31 @@
+{
+  "benchmark_id": "B-22",
+  "title": "Transient conduction in the unit cube, Q2 hexahedra, backward Euler",
+  "metric": "observed time order (finest pair)",
+  "value": 0.9849033855909857,
+  "tolerance": 0.1,
+  "passed": true,
+  "details": {
+    "step_counts": [
+      4,
+      8,
+      16,
+      32
+    ],
+    "relative_max_errors": [
+      0.027695515443315343,
+      0.014403278883827397,
+      0.007350662324489577,
+      0.0037139923995425763
+    ],
+    "orders": [
+      0.9432551125391844,
+      0.9704511227243774,
+      0.9849033855909857
+    ],
+    "n": 16,
+    "t_star_s": 23410.164257560962,
+    "criterion": "|order \u2212 1| \u2264 0.1 and finest error \u2264 1e-2"
+  },
+  "duration_s": 64.40663364
+}

@@ -1,0 +1,62 @@
+# Example 5 (Case A): CO2-storage-type section with a fault
+# dipping 60° through a reservoir and a creeping clay caprock; four cycles of pressurisation
+# of the reservoir at its left face. SYNTHETIC materials and fault parameters: a demonstration
+# of the coupled processes, not a calibrated or validated site model. Single-phase water.
+# Twin case: faulted_caprock_L1.yaml (same, caprock without hardening).
+name: faulted_caprock_L2a
+geometry:
+  type: faulted_section
+  x_breaks: [0.0, 200.0, 400.0]
+  x_cells: [8, 8]
+  x_grading: [4.0, -4.0]          # cells cluster towards the fault
+  width: 20.0
+  z_breaks: [0.0, 40.0, 100.0]    # reservoir 0–40 m, caprock 40–100 m
+  z_cells: [4, 6]
+  fault_plane: {x: 200.0, z_ref: 50.0, dip: 60.0}
+faults:
+  - name: fault
+    plane: {x: 200.0, z_ref: 50.0, dip: 60.0}
+    # joint stiffnesses of the order of 10 GPa/m; tanψ < μ (non-negative dissipation)
+    law: {kn: 1.0e10, kt: 5.0e9, friction: 0.6, cohesion: 0.0, tan_dilation: 0.05,
+          max_dilation_slip: 1.0e-3, biot: 1.0}
+    hydraulics: {a0: 1.0e-4, a_res: 1.0e-5, hydraulic_law: identity, include_heat: false}
+layers:
+  - {name: reservoir, material: ../materials/synthetic_reservoir.yaml, z_max: 40.0}
+  - {name: caprock, material: ../materials/synthetic_caprock_L2a.yaml, z_min: 40.0}
+settings: {fields: [M, H], gravity: [0.0, 0.0, -9.81], inactive_temperature: 323.15}
+initial:
+  stress: {type: geostatic, z_surface: 100.0, overburden_load: 25.0e6, K0: 0.75}
+  pressure: {type: hydrostatic, p_surface: 10.0e6}
+  temperature: {type: uniform, value: 323.15}   # = inactive_temperature (isothermal case)
+boundaries:
+  left: {plane: [0, 0.0]}
+  right: {plane: [0, 400.0]}
+  front: {plane: [1, 0.0]}
+  back: {plane: [1, 20.0]}
+  bottom: {plane: [2, 0.0]}
+  top: {plane: [2, 100.0]}
+  left_reservoir: {plane: [0, 0.0], z_range: [0.0, 40.0]}
+  right_reservoir: {plane: [0, 400.0], z_range: [0.0, 40.0]}
+conditions:
+  - {boundary: left, type: roller, component: x}
+  - {boundary: right, type: roller, component: x}
+  - {boundary: front, type: roller, component: y}
+  - {boundary: back, type: roller, component: y}
+  - {boundary: bottom, type: roller, component: z}
+  - {boundary: top, type: normal_load, value: initial}
+  - {boundary: right_reservoir, type: pressure, value: initial}
+  - boundary: left_reservoir
+    type: pressure
+    value: initial
+    # 4 cycles of 20 days: 1 d ramp to +7 MPa, 9 d hold, 1 d ramp down, 9 d hold
+    increment:
+      type: piecewise
+      times: [0, 86400, 864000, 950400, 1728000, 1814400, 2592000, 2678400, 3456000, 3542400, 4320000, 4406400, 5184000, 5270400, 6048000, 6134400, 6912000]
+      values: [0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0]
+time: {t_end: 6.912e6, dt_initial: 600.0, dt_min: 1.0, dt_max: 172800.0, max_dgamma: 1.0e-3,
+       dt_after_breakpoint: 3600.0}
+output: {fields: true, every: 10}
+probes:
+  - {name: p_fault_caprock_Pa, type: point, field: H, point: [182.68, 10.0, 80.0]}
+  - {name: p_fault_reservoir_Pa, type: point, field: H, point: [211.55, 10.0, 30.0]}
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}

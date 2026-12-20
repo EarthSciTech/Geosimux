@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "B-D7",
+  "title": "Tertiary creep: L1 (\u03b2_c > 0) + dilatant damage under constant stress",
+  "metric": "relative error of \u03b3(t_end) on the finest grid",
+  "value": 0.0006914714019646915,
+  "tolerance": 0.001,
+  "passed": true,
+  "details": {
+    "gamma_ref": 0.012077210711206585,
+    "errors": [
+      0.005587224885699018,
+      0.00277608562241204,
+      0.0013846383694578895,
+      0.0006914714019646915
+    ],
+    "orders": [
+      1.009079824470174,
+      1.0035428333625511,
+      1.0017677416720807
+    ],
+    "D_end": 0.3082769423430267,
+    "rate_late_over_early": 3.021365336797669
+  },
+  "duration_s": 5.170936337000057
+}

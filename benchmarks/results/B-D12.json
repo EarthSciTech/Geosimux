@@ -1,0 +1,23 @@
+{
+  "benchmark_id": "B-D12",
+  "title": "Dilatant gradient damage (EP base): tangents vs central differences, local limit",
+  "metric": "max relative error",
+  "value": 1.6657417343477433e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "fd": {
+      "dstress_dstrain": 3.5207965895401424e-11,
+      "dstress_dnonlocal": 1.6657417343477433e-09,
+      "dvin_dnonlocal": 0.0,
+      "dsource_dstrain": 5.075490821486559e-11,
+      "dsource_dnonlocal": 0.0,
+      "dsource_dT": 2.675897350720301e-11,
+      "dsource_dp": 2.2516141084905083e-10,
+      "plastic_or_growing": 1.0
+    },
+    "local_limit_rel_difference": 0.0,
+    "D_local": 0.32436919530977915
+  },
+  "duration_s": 0.019409217000429635
+}

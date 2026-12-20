@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-P15",
+  "title": "MC apex return with hardening (closed form); Drucker\u2013Prager tension cut-off for \u03b7\u0304 = 0",
+  "metric": "max |p \u2212 p_ref| / c\u2080 (and deviator at the cut-off)",
+  "value": 2.328306436538696e-16,
+  "tolerance": 1e-12,
+  "passed": true,
+  "details": {
+    "mc_p_Pa": 5574052.957873199,
+    "mc_p_ref_Pa": 5574052.957873199,
+    "dp_cutoff_p_Pa": 3464101.615137756,
+    "dp_cutoff_dissipation": 18401.93019890222
+  },
+  "duration_s": 0.001328166000348574
+}

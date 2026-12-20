@@ -1,0 +1,52 @@
+# Example 4: layered quarter-domain with a resolved vertical well;
+# cyclic injection and withdrawal in the reservoir; caprock level L1 (with / without hardening).
+name: well_injection_L1
+geometry: {type: well_sector, r_well: 0.1, r_outer: 200.0, layer_tops: [20.0, 40.0, 60.0],
+           n_r: 14, n_theta: 4, n_z: [2, 3, 2]}
+layers:
+  - {name: reservoir, material: ../materials/synthetic_reservoir.yaml, z_max: 20.0}
+  - {name: caprock, material: ../materials/synthetic_caprock_L1.yaml, z_min: 20.0, z_max: 40.0}
+  - {name: overburden, material: ../materials/synthetic_caprock_L1.yaml, z_min: 40.0,
+     overrides: {k0: 1.0e-17}}
+# SUPG is required here: near the well the element Péclet number exceeds 1, and Galerkin
+# advection produced temperatures of 281–344 K (physical range 323–325 K) that drove a
+# spurious Arrhenius creep runaway
+settings: {fields: [M, H, T], gravity: [0.0, 0.0, -9.81], supg: true}
+initial:
+  stress: {type: geostatic, z_surface: 60.0, overburden_load: 22.0e6, K0: 0.7}
+  pressure: {type: hydrostatic, p_surface: 10.0e6}
+  temperature: {type: gradient, T_surface: 323.15, gradient: 0.03}
+boundaries:
+  x0: {plane: [0, 0.0]}
+  y0: {plane: [1, 0.0]}
+  bottom: {plane: [2, 0.0]}
+  top: {plane: [2, 60.0]}
+  outer: {cylinder: 200.0}
+  well_open: {cylinder: 0.1, z_range: [0.0, 20.0]}
+  well_cased: {cylinder: 0.1, z_range: [20.0, 60.0]}
+conditions:
+  - {boundary: x0, type: roller, component: x}
+  - {boundary: y0, type: roller, component: y}
+  - {boundary: bottom, type: roller, component: z}
+  - {boundary: top, type: normal_load, value: initial}
+  - {boundary: outer, type: normal_load, value: initial}
+  - {boundary: outer, type: pressure, value: initial}
+  - {boundary: outer, type: temperature, value: initial}
+  - {boundary: well_open, type: normal_load, value: initial}
+  - {boundary: well_cased, type: normal_load, value: initial}
+  - boundary: well_open
+    type: well_rate
+    r_well: 0.1
+    open_length: 20.0
+    value:
+      # 3 cycles: +Q injection 10 d, -Q withdrawal 10 d, 2 d reversals, net volume zero
+      type: piecewise
+      times: [0, 86400, 950400, 1.1232e+06, 1.9872e+06, 2.16e+06, 3.024e+06, 3.1968e+06, 4.0608e+06, 4.2336e+06, 5.0976e+06, 5.2704e+06, 6.1344e+06, 6.2208e+06]
+      values: [0, 0.002, 0.002, -0.002, -0.002, 0.002, 0.002, -0.002, -0.002, 0.002, 0.002, -0.002, -0.002, 0]
+time: {t_end: 6.912e6, dt_initial: 600.0, dt_min: 1.0, dt_max: 1.728e5, max_dgamma: 1.0e-3, dt_after_breakpoint: 3600.0}
+output: {fields: true, every: 10}
+probes:
+  - {name: well_p_Pa, type: boundary_mean, field: H, boundary: well_open}
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}
+  - {name: p_caprock_base_r5_Pa, type: point, field: H, point: [5.0, 0.5, 21.0]}
+  - {name: uz_caprock_top_r5_m, type: point, field: M, component: z, point: [5.0, 0.5, 40.0]}

@@ -1,0 +1,13 @@
+{
+  "benchmark_id": "B-M1",
+  "title": "MCC isotropic compression: virgin line \u03b5_vc = p/K + \u03c7 ln(p/p_c0)",
+  "metric": "max |p \u2212 p_ref| / p_ref over every step",
+  "value": 2.2789452192757427e-13,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "p_end_Pa": 528422.0551930948,
+    "p_c_end_Pa": 528422.0551930948
+  },
+  "duration_s": 0.1479370070001096
+}

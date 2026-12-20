@@ -1,0 +1,32 @@
+{
+  "benchmark_id": "B-03b",
+  "title": "L2a static recovery during dwell, exact (D.14)",
+  "metric": "relative error of Richardson-extrapolated value",
+  "value": 9.738283149905399e-08,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "reference": 199148.2734714558,
+    "values": [
+      199895.2344989944,
+      199521.71530749823,
+      199334.98469266563
+    ],
+    "rel_errors": [
+      0.0037507783247022254,
+      0.0018751949466233864,
+      0.0009375487818959437
+    ],
+    "orders": [
+      1.0001494135629878,
+      1.0000749241440303
+    ],
+    "steps": [
+      1200,
+      2400,
+      4800
+    ],
+    "error_if_no_flow_update_skipped": 19.085536923187664
+  },
+  "duration_s": 1.877699856999243
+}

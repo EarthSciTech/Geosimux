@@ -1,0 +1,30 @@
+# Example 1: homogeneous cube under continuous (constant) triaxial stress.
+name: cube_continuous_creep
+geometry: {type: box, lengths: [1.0, 1.0, 1.0], cells: [4, 4, 4], cell: hexahedron}
+layers:
+  - {name: caprock, material: ../materials/synthetic_caprock_L2a.yaml}
+settings: {fields: [M, H, T]}
+initial:
+  stress: {type: uniform, tensor: [[-10.0e6, 0, 0], [0, -10.0e6, 0], [0, 0, -10.0e6]]}
+  pressure: {type: uniform, value: 5.0e6}
+  temperature: {type: uniform, value: 323.15}
+boundaries:
+  x0: {plane: [0, 0.0]}
+  y0: {plane: [1, 0.0]}
+  z0: {plane: [2, 0.0]}
+  x1: {plane: [0, 1.0]}
+  y1: {plane: [1, 1.0]}
+  top: {plane: [2, 1.0]}
+conditions:
+  - {boundary: x0, type: roller, component: x}
+  - {boundary: y0, type: roller, component: y}
+  - {boundary: z0, type: roller, component: z}
+  - {boundary: x1, type: normal_load, value: 10.0e6}
+  - {boundary: y1, type: normal_load, value: 10.0e6}
+  - {boundary: top, type: normal_load, value: 25.0e6}
+  - {boundary: top, type: pressure, value: initial}
+time: {t_end: 2.592e6, dt_initial: 600.0, dt_min: 1.0, dt_max: 1.728e5, max_dgamma: 5.0e-4}
+output: {fields: true, every: 10}
+probes:
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}
+  - {name: centre_p_Pa, type: point, field: H, point: [0.5, 0.5, 0.5]}

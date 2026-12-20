@@ -1,0 +1,47 @@
+{
+  "benchmark_id": "B-40",
+  "title": "Fluid-mass and energy balance, 3D cyclic well injection/withdrawal",
+  "metric": "max cumulative |closure| or |imbalance| / largest cumulative term",
+  "value": 5.966307458922536e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "run": {
+      "accepted_steps": 53,
+      "rejected_steps": 0,
+      "n_dofs_global": 3693
+    },
+    "mode": "coarse grid, first cycle",
+    "balances": {
+      "fluid": {
+        "storage": 14.556934274521195,
+        "neumann": -24.703507574728917,
+        "dirichlet": 10.14657330020604,
+        "source": 0.0,
+        "advection": 0.0,
+        "thermoelastic": 0.0,
+        "closure": -1.8802251422478378e-12,
+        "imbalance": -1.7247769610356033e-12,
+        "largest_final_term": 24.703507574728917,
+        "largest_running_term": 462.5921165923089,
+        "closure_relative": 7.6111666999518e-14,
+        "imbalance_relative": 6.981911195477389e-14
+      },
+      "energy": {
+        "storage": -2947972.2822837085,
+        "neumann": 0.0,
+        "dirichlet": 9713278.353752231,
+        "source": 0.0,
+        "advection": -6765306.013517162,
+        "thermoelastic": 0.0,
+        "closure": 0.05795169759221608,
+        "imbalance": 0.057952405092582746,
+        "largest_final_term": 9713278.353752231,
+        "largest_running_term": 859456913.599222,
+        "closure_relative": 5.966234620449169e-09,
+        "imbalance_relative": 5.966307458922536e-09
+      }
+    }
+  },
+  "duration_s": 80.69403423300173
+}

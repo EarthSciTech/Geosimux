@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "F-D2",
+  "title": "FEM permeability factor: steady series flow through layers with k\u00d74 and k\u00d71",
+  "metric": "relative error of the interface pressure",
+  "value": 2.328306436538696e-16,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "p_interface_Pa": 1800000.0000000002,
+    "expected_Pa": 1800000.0,
+    "factor": 4.0
+  },
+  "duration_s": 0.0
+}

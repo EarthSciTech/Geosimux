@@ -1,0 +1,31 @@
+{
+  "benchmark_id": "B-01c",
+  "title": "L2b multiplicative hardening, exact (11.2)",
+  "metric": "relative error of Richardson-extrapolated value",
+  "value": 3.1404943171335234e-07,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "reference": 0.0004807360016819852,
+    "values": [
+      0.0004801013724533867,
+      0.00048041838535727076,
+      0.0004805771180321939
+    ],
+    "rel_errors": [
+      0.001320120037563483,
+      0.0006606876198229383,
+      0.0003305008346273258
+    ],
+    "orders": [
+      0.9986289023709365,
+      0.9993143962503171
+    ],
+    "steps": [
+      1200,
+      2400,
+      4800
+    ]
+  },
+  "duration_s": 8.749394709000626
+}

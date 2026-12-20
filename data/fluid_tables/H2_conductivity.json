@@ -1,0 +1,39 @@
+{
+ "fluid": "H2",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Hydrogen",
+ "source_version": "8.0.0",
+ "coolprop_output": "conductivity",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "gas (normal hydrogen)",
+ "exclusions": "no phase boundary in the range",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:22:12Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 3.6778609664160137e-07,
+  "p95_rel_error": 2.7247726108161997e-08,
+  "worst_state_p_Pa_T_K": [
+   57648472.59281955,
+   259.4
+  ]
+ },
+ "quantity": "conductivity",
+ "units": "W/(m K)",
+ "p_axis": "log",
+ "shape": [
+  81,
+  69
+ ],
+ "p_range_Pa": [
+  100000.0,
+  60000000.0
+ ],
+ "t_range_K": [
+  253.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "037db552161d107344bcfae001e9a2b17e4724106c5262c9315fd40db8c5d390"
+}

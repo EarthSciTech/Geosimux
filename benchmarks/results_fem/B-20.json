@@ -1,0 +1,16 @@
+{
+  "benchmark_id": "B-20",
+  "title": "FEM patch tests: traction, thermal strain, Biot pressure (P2, L0)",
+  "metric": "max relative nodal displacement error",
+  "value": 1.1058862159352145e-14,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "errors": {
+      "a": 1.1058862159352145e-14,
+      "b": 1.0581813203458523e-14,
+      "c": 1.0234868508263162e-14
+    }
+  },
+  "duration_s": 0.6661036590000151
+}

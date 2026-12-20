@@ -1,0 +1,31 @@
+{
+ "generator": "tools/make_shale_gas_tables.py",
+ "coolprop_version": "8.0.0",
+ "date": "2026-11-08T13:56:29.489952+00:00",
+ "pair": "CH4-CO2",
+ "resident": {
+  "CH4": 1.0
+ },
+ "injectant": {
+  "CO2": 1.0
+ },
+ "doc": " \u00a77",
+ "w": 0.525,
+ "quantity": "density",
+ "units": "kg/m3",
+ "p_axis": "log",
+ "shape": [
+  41,
+  33
+ ],
+ "p_range_Pa": [
+  1000000.0,
+  80000000.0
+ ],
+ "t_range_K": [
+  280.0,
+  440.0
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "e1e34fd8e3844290b09b62b5d652649bb3a16ec9405ee9b76cc5bd51eeb0889e"
+}

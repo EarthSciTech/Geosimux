@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "B-03d-L3",
+  "title": "Theorem E.2 reversed: back stress allows s:\u0394\u03b5^cr,dev < 0",
+  "metric": "max s:\u0394\u03b5^cr,dev over the second hold of B-03a [Pa]",
+  "value": -0.13498612668795287,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "steps_in_hold": 500,
+    "random_state_minimum": {
+      "b": {
+        "L3a": 1735.70612861075,
+        "L3b": 126.24280024291514
+      },
+      "b_prime": {
+        "L3a": -2.1094621456331257,
+        "L3b": -0.17081461810116252
+      }
+    },
+    "passed_b_as_defined": false,
+    "passed_b_prime_post_hoc": true,
+    "note": "verdict = (a) and (b\u2032); (b) as defined cannot pass (\u2016s\u2016 > \u2016X\u2016 at every point) \u00a77"
+  },
+  "duration_s": 1.0439151520004089
+}

@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-18-L3",
+  "title": "L3a/L3b intrinsic dissipation non-negative; back stress within saturation",
+  "metric": "min D_int [W/m^3]",
+  "value": 5.525390561101335e-06,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "recovering_without_flow": 568,
+    "admissibility_violations": 0,
+    "max_X_over_saturation_long_step": 0.0028725955644406014
+  },
+  "duration_s": 0.03404276600031153
+}

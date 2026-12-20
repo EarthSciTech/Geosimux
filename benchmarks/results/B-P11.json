@@ -1,0 +1,30 @@
+{
+  "benchmark_id": "B-P11",
+  "title": "Creep (L2a, L3a with back stress) + Drucker\u2013Prager: tangents vs central differences",
+  "metric": "max relative error",
+  "value": 2.2889188026625447e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "L2aP": {
+        "tangent": 2.089910062954091e-09,
+        "dstress_dT": 2.7580955305215253e-11,
+        "dstress_dp": 2.2889188026625447e-09,
+        "dvin_dstrain": 2.019247500542963e-09,
+        "dvin_dT": 8.56479554271883e-13,
+        "plastic": 1.0
+      },
+      "L3aP": {
+        "tangent": 1.1688695803112556e-09,
+        "dstress_dT": 1.497384163147584e-11,
+        "dstress_dp": 5.755374216620192e-10,
+        "dvin_dstrain": 8.668376063280539e-10,
+        "dvin_dT": 3.896672557081614e-11,
+        "plastic": 1.0
+      }
+    },
+    "plastic_in_all_cases": true
+  },
+  "duration_s": 0.17657991299984133
+}

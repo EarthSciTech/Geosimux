@@ -1,0 +1,52 @@
+# opa_hed3d_L2bA_ath: skeleton thermal expansion of Gens et al. (2007) Table 5 added (section 9.1); otherwise transversely isotropic OPA for the 3D HE-D model (section 4); derived by hand from opa_hed_L2bE
+schema_version: 1
+material_id: opa_hed3d_L2bA_ath
+description: Opalinus Clay, shaly facies, Mont Terri HE-D bedding anisotropy (3D), level L2bA
+synthetic: false
+sign_convention: tension_positive
+provenance:
+  source: "Gens et al. (2007) Geotechnique 57(2):207-228, doi:10.1680/geot.2007.57.2.207, Tables 5 and 7; creep: GRS-266 BET-7 calibration (section 5.3)"
+elastic:                     # Gens et al. (2007) Table 5: E parallel 9300, perpendicular 5800 MPa, nu 0.295
+  transverse:                # G_vh from Saint-Venant's relation 1/G = 1/E_h + 1/E_v + 2 nu_vh/E_v [CHOICE]
+    E_h: 9.3 GPa
+    E_v: 5.8 GPa
+    nu_hh: 0.295
+    nu_vh: 0.295
+    G_vh: 2.6201 GPa
+    axis: [0, 1, 0]          # bedding normal along y of the 3D model (section 6)
+density:
+  rho_s: 2700 kg/m^3
+poro:
+  K_s: 2.07334e+10 Pa          # gives the Biot coefficient 0.6 with the Reuss bulk modulus 8.29 GPa of the transverse elasticity [CHOICE]
+  phi0: 0.137
+  alpha_in: 1.0
+  permeability:
+    law: constant
+    k0: 5e-20 m^2
+fluid:                       # constants; the cases use IAPWS-95 water
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 0.0010768 Pa s
+  beta_f: 1.6e-4 1/K         # IAPWS at 15 degC; used only without fluid_density
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+  b_mu: 1736.8 K
+thermal:
+  beta_s: 4.2e-05 1/K     # volumetric, of the solid grain (Gens Table 5: 3 x 1.4e-5); storage term only
+  c_s: 840 J/(kg K)
+  lambda_s: 2.454 W/(m K)   # gives lambda_eff 2.2
+  T0: 15 degC
+  skeleton_linear:          # Gens et al. (2007) Table 5 (Auvray 2004): linear expansion of the medium
+    parallel: 1.7e-05 1/K
+    normal: 1.1e-05 1/K
+constitutive:
+  level: L2bA
+  creep:
+    A: 9.941179957e-12 1/s
+    n: 1.143136893
+    sigma_t: 0 MPa
+    Q: 0 kJ/mol
+  isotropic:
+    form: multiplicative_exponential
+    c: 1
+    r0: 0.0004067032894

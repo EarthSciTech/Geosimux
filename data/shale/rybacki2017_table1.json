@@ -1,0 +1,27 @@
+{
+ "source": "Rybacki, E., Herrmann, J., Wirth, R., Dresen, G. (2017). Creep of Posidonia Shale at Elevated Pressure and Temperature. Rock Mech Rock Eng 50(12): 3121-3140, Table 1; reproduced as Chapter 3, Table 1 of Herrmann (2019), The mechanical behavior of shales, PhD thesis, University of Potsdam, https://doi.org/10.25932/publishup-42968",
+ "doi": "10.1007/s00603-017-1295-y",
+ "doi_verified": "Crossref, 2026-11-08 (thesis DOI from the thesis title page, not verified)",
+ "transcribed": "2026-11-08 from the thesis PDF text layer (ref/papers/herrmann_diss.pdf), Posidonia Dotternhausen (DOT), primary creep eps = A t^m",
+ "columns": ["sample", "pc_MPa", "T_C", "sigma_MPa", "t_max_s", "eps_max", "m", "A_s_minus_m", "eps_rate_min_per_s", "failure"],
+ "rows": [
+  ["DOT01", 50, 100, 166, 4100, 0.1, null, null, 6.5e-6, true],
+  ["DOT02", 50, 100, 150, 168000, 0.06, 0.0659, 0.02553, null, false],
+  ["DOT03", 50, 100, 157, 2400, 0.1, null, null, 1.1e-5, true],
+  ["DOT04", 50, 100, 148, 595000, 0.07, 0.06474, 0.02738, null, false],
+  ["DOT05", 50, 50, 157, 97000, 0.09, null, null, 2.4e-7, true],
+  ["DOT06", 50, 150, 127, 430, 0.12, null, null, 8.8e-5, true],
+  ["DOT07", 50, 75, 160, 500, 0.09, null, null, 5.8e-5, true],
+  ["DOT08", 75, 100, 164, 60, 0.18, null, null, 2.6e-3, true],
+  ["DOT09", 100, 100, 169, 1500, 0.20, null, null, 4.2e-5, true],
+  ["DOT10", 200, 100, 200, 610, 0.26, null, null, 1.2e-4, true],
+  ["DOT11", 75, 100, 155, 70, 0.16, null, null, 2.0e-3, true],
+  ["DOT12", 150, 100, 205, 10700, 0.13, 0.07479, 0.06242, null, false],
+  ["DOT101", 100, 100, 111, 79000, 0.04, 0.07408, 0.01461, null, false],
+  ["DOT103", 100, 100, 152, 4700, 0.06, 0.08448, 0.02383, null, false],
+  ["DOT104", 50, 100, 154, 900, 0.06, 0.10740, 0.02420, null, false],
+  ["DOT105", 150, 100, 154, 22000, 0.05, 0.04628, 0.02349, null, false],
+  ["DOT107", 100, 200, 113, 5100, 0.05, 0.08024, 0.02006, null, false]
+ ],
+ "table3_primary": {"n1": [1.37, 0.10], "m0": [0.43, 0.26], "note": "stress exponent of the primary-creep amplitude, eps = A0 sigma^n1 exp(...) t^m (thesis Table 3); secondary creep n3 = 4.8 +- 18.3, Q3 = 73.8 +- 56.4 kJ/mol"}
+}

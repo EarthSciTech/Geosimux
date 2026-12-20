@@ -1,0 +1,45 @@
+# Example 3: three layers with different elastic, hydraulic, thermal and creep
+# properties; gravity, geostatic stress with anisotropic K0, hydrostatic pressure, geothermal
+# gradient; the reservoir layer is pressurised from one side.
+name: layered_formation
+geometry: {type: box, lengths: [100.0, 100.0, 60.0], cells: [6, 6, 6], cell: hexahedron}
+layers:
+  - {name: reservoir, material: ../materials/synthetic_reservoir.yaml, z_max: 20.0,
+     overrides: {k_ratios: [1.0, 1.0, 0.1]}}
+  - {name: caprock, material: ../materials/synthetic_caprock_L2a.yaml, z_min: 20.0, z_max: 40.0}
+  - {name: overburden, material: ../materials/synthetic_caprock_L1.yaml, z_min: 40.0,
+     overrides: {k0: 1.0e-17}}
+settings: {fields: [M, H, T], gravity: [0.0, 0.0, -9.81]}
+initial:
+  stress: {type: geostatic, z_surface: 60.0, overburden_load: 22.0e6, K0_x: 0.8, K0_y: 0.65}
+  pressure: {type: hydrostatic, p_surface: 10.0e6}
+  temperature: {type: gradient, T_surface: 323.15, gradient: 0.03}
+boundaries:
+  x0: {plane: [0, 0.0]}
+  y0: {plane: [1, 0.0]}
+  bottom: {plane: [2, 0.0]}
+  x1: {plane: [0, 100.0]}
+  y1: {plane: [1, 100.0]}
+  top: {plane: [2, 60.0]}
+  x1_reservoir: {plane: [0, 100.0], z_range: [0.0, 20.0]}
+conditions:
+  - {boundary: x0, type: roller, component: x}
+  - {boundary: y0, type: roller, component: y}
+  - {boundary: x1, type: roller, component: x}
+  - {boundary: y1, type: roller, component: y}
+  - {boundary: bottom, type: roller, component: z}
+  - {boundary: top, type: normal_load, value: initial}
+  - {boundary: top, type: pressure, value: initial}
+  - {boundary: top, type: temperature, value: initial}
+  - {boundary: bottom, type: temperature, value: initial}
+  # the reservoir face is pressurised by 5 MPa over 10 days above its hydrostatic profile
+  - boundary: x1_reservoir
+    type: pressure
+    value: initial
+    increment: {type: piecewise, times: [0.0, 8.64e5], values: [0.0, 5.0e6]}
+time: {t_end: 1.5552e7, dt_initial: 3600.0, dt_min: 1.0, dt_max: 8.64e5, max_dgamma: 1.0e-3}
+output: {fields: true, every: 10}
+probes:
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}
+  - {name: p_reservoir_mid_Pa, type: point, field: H, point: [50.0, 50.0, 10.0]}
+  - {name: p_caprock_mid_Pa, type: point, field: H, point: [50.0, 50.0, 30.0]}

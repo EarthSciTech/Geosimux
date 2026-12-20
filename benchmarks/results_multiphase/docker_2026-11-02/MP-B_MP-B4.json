@@ -1,0 +1,17 @@
+{
+ "MP-B4": {
+  "n": 100,
+  "cell_size": 0.1,
+  "predicted_column_height": 0.7195538765965102,
+  "max_Sg_in_barrier_before_breakthrough": 1.0848834546756651e-26,
+  "breakthrough": {
+   "t": 16549739.161719738,
+   "column_height": 0.6696352943103754,
+   "cell_below_pc": 7166.828901607067,
+   "first_gas_cell_z": 5.050000000000001,
+   "first_gas_cell_Sg": 0.00015176137691505625
+  },
+  "criteria": "S_g ≤ 1e-10 in the barrier before breakthrough; column height within one cell",
+  "passed": true
+ }
+}

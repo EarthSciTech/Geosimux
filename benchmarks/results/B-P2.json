@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-P2",
+  "title": "EP linear hardening, drained triaxial compression: piecewise-linear q(\u03b5_a)",
+  "metric": "max relative error of q over every step",
+  "value": 8.862982847525773e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "q_y_Pa": 26928203.2302755,
+    "tangent_modulus_Pa": 389137849.5983302,
+    "steps": 137
+  },
+  "duration_s": 0.11601930799952243
+}

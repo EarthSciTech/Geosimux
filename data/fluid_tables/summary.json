@@ -1,0 +1,310 @@
+{
+ "CO2_density": {
+  "valid_fraction": 0.9858851238161583,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 5.637357849219162e-05,
+  "p95_rel_error": 1.8954349067918717e-07,
+  "worst_state_p_Pa_T_K": [
+   8300384.078239103,
+   309.70000000000005
+  ]
+ },
+ "CO2_enthalpy": {
+  "valid_fraction": 0.9858851238161583,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 2.237193196710723e-05,
+  "p95_rel_error": 3.289595451467082e-08,
+  "worst_state_p_Pa_T_K": [
+   8300384.078239103,
+   309.70000000000005
+  ]
+ },
+ "CO2_viscosity": {
+  "valid_fraction": 0.9858851238161583,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 4.1324796802348744e-05,
+  "p95_rel_error": 1.1075890757837981e-07,
+  "worst_state_p_Pa_T_K": [
+   8300384.078239103,
+   309.70000000000005
+  ]
+ },
+ "CO2_conductivity": {
+  "valid_fraction": 0.9858851238161583,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 0.0005790992012106071,
+  "p95_rel_error": 2.4746505757267156e-07,
+  "worst_state_p_Pa_T_K": [
+   8300384.078239103,
+   309.70000000000005
+  ]
+ },
+ "CO2_heat_capacity": {
+  "valid_fraction": 0.9858851238161583,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 0.0023570713534820137,
+  "p95_rel_error": 1.2213961615035507e-06,
+  "worst_state_p_Pa_T_K": [
+   8300384.078239103,
+   309.70000000000005
+  ]
+ },
+ "H2_density": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.0588481795415032e-07,
+  "p95_rel_error": 1.0542404839678505e-07,
+  "worst_state_p_Pa_T_K": [
+   104079.0801584451,
+   274.4
+  ]
+ },
+ "H2_enthalpy": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 9.85405827320395e-09,
+  "p95_rel_error": 7.916790556285182e-09,
+  "worst_state_p_Pa_T_K": [
+   49128558.75898705,
+   259.4
+  ]
+ },
+ "H2_viscosity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.9130202163011724e-08,
+  "p95_rel_error": 1.4302064086856918e-08,
+  "worst_state_p_Pa_T_K": [
+   57648472.59281955,
+   259.4
+  ]
+ },
+ "H2_conductivity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 3.6778609664160137e-07,
+  "p95_rel_error": 2.7247726108161997e-08,
+  "worst_state_p_Pa_T_K": [
+   57648472.59281955,
+   259.4
+  ]
+ },
+ "H2_heat_capacity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.0064625155346032e-08,
+  "p95_rel_error": 1.97763463864195e-09,
+  "worst_state_p_Pa_T_K": [
+   57648472.59281955,
+   259.4
+  ]
+ },
+ "H2O_liquid_density": {
+  "valid_fraction": 0.9554655870445344,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.5402474556786817e-09,
+  "p95_rel_error": 6.773924663236294e-10,
+  "worst_state_p_Pa_T_K": [
+   413682.0402388503,
+   274.15993333333336
+  ]
+ },
+ "H2O_liquid_enthalpy": {
+  "valid_fraction": 0.9554655870445344,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.629856129499714e-07,
+  "p95_rel_error": 2.182192942635528e-08,
+  "worst_state_p_Pa_T_K": [
+   413682.0402388503,
+   274.15993333333336
+  ]
+ },
+ "H2O_liquid_viscosity": {
+  "valid_fraction": 0.9554655870445344,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 5.397366831560801e-07,
+  "p95_rel_error": 2.630668824108934e-07,
+  "worst_state_p_Pa_T_K": [
+   413682.0402388503,
+   274.15993333333336
+  ]
+ },
+ "H2O_liquid_conductivity": {
+  "valid_fraction": 0.9554655870445344,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.36749369710228e-08,
+  "p95_rel_error": 5.720852016821139e-09,
+  "worst_state_p_Pa_T_K": [
+   655641.8494179782,
+   276.1598
+  ]
+ },
+ "H2O_liquid_heat_capacity": {
+  "valid_fraction": 0.9554655870445344,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 2.4530214261352523e-08,
+  "p95_rel_error": 9.087937295243597e-09,
+  "worst_state_p_Pa_T_K": [
+   655641.8494179782,
+   276.1598
+  ]
+ },
+ "H2O_vapour_ig_enthalpy": {
+  "valid_fraction": 0.9876543209876543,
+  "failed_nodes": 4,
+  "cells": 237,
+  "max_rel_error": 4.839436596182475e-10,
+  "p95_rel_error": 2.440401801907201e-10,
+  "worst_state_p_Pa_T_K": [
+   2.82842712474619,
+   276.90981250000004
+  ]
+ },
+ "CH4_density": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 3.964796714756781e-06,
+  "p95_rel_error": 7.266213284190476e-07,
+  "worst_state_p_Pa_T_K": [
+   10656162.182396242,
+   254.4
+  ]
+ },
+ "CH4_enthalpy": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 6.665931621530062e-07,
+  "p95_rel_error": 1.4687628237917445e-07,
+  "worst_state_p_Pa_T_K": [
+   10656162.182396242,
+   254.4
+  ]
+ },
+ "CH4_viscosity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 2.5308291924112053e-06,
+  "p95_rel_error": 3.9098933630142775e-07,
+  "worst_state_p_Pa_T_K": [
+   11643688.737515101,
+   256.9
+  ]
+ },
+ "CH4_conductivity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 3.2155861796918647e-06,
+  "p95_rel_error": 3.977500581067369e-07,
+  "worst_state_p_Pa_T_K": [
+   10656162.182396242,
+   254.4
+  ]
+ },
+ "CH4_heat_capacity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 4.6548728330611474e-06,
+  "p95_rel_error": 1.1112304639549762e-06,
+  "worst_state_p_Pa_T_K": [
+   8925268.512142591,
+   256.9
+  ]
+ },
+ "CH4_fugacity_coefficient": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 8.460342333462179e-07,
+  "p95_rel_error": 2.728717698170149e-07,
+  "worst_state_p_Pa_T_K": [
+   57399269.800473735,
+   259.4
+  ]
+ },
+ "air_density": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 7.172465309767274e-07,
+  "p95_rel_error": 3.820571780048132e-07,
+  "worst_state_p_Pa_T_K": [
+   16993922.706310157,
+   269.4
+  ]
+ },
+ "air_enthalpy": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 9.539415157451973e-08,
+  "p95_rel_error": 3.402960375747137e-08,
+  "worst_state_p_Pa_T_K": [
+   13676611.040916711,
+   269.4
+  ]
+ },
+ "air_viscosity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.263640100276072e-07,
+  "p95_rel_error": 8.340925823948714e-08,
+  "worst_state_p_Pa_T_K": [
+   7946769.9167471025,
+   269.4
+  ]
+ },
+ "air_conductivity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 4.956795083123315e-07,
+  "p95_rel_error": 8.066484405045069e-08,
+  "worst_state_p_Pa_T_K": [
+   18943106.89532005,
+   271.9
+  ]
+ },
+ "air_heat_capacity": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 2.7573762657022493e-07,
+  "p95_rel_error": 8.711226091520725e-08,
+  "worst_state_p_Pa_T_K": [
+   13676611.040916711,
+   269.4
+  ]
+ },
+ "air_fugacity_coefficient": {
+  "valid_fraction": 1.0,
+  "failed_nodes": 0,
+  "cells": 400,
+  "max_rel_error": 1.971645235595954e-07,
+  "p95_rel_error": 8.478230774935439e-08,
+  "worst_state_p_Pa_T_K": [
+   18943106.89532005,
+   271.9
+  ]
+ }
+}

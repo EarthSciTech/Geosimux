@@ -1,0 +1,154 @@
+{
+  "git_commit": null,
+  "versions": {
+    "python": "3.13.16",
+    "thmcreep": "0.1.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pydantic": "2.13.5",
+    "yaml": "6.0.3",
+    "dolfinx": "0.11.0.post0",
+    "basix": "0.11.0",
+    "ufl": "2026.1.0",
+    "ffcx": "0.11.0",
+    "petsc4py": "3.25.1",
+    "mpi4py": "4.1.1",
+    "gmsh": null
+  },
+  "results": [
+    {
+      "benchmark_id": "F-00",
+      "metric": "max relative error of planar interface areas",
+      "value": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-01",
+      "metric": "max relative error of jump, displacement and stress",
+      "value": 1.052465565662944e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-02",
+      "metric": "worst |order \u2212 1| in 1/k",
+      "value": 0.0008139410299763394,
+      "tolerance": 0.05,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-03",
+      "metric": "max relative error of \u03c3\u2081 and jump over all steps",
+      "value": 4.873419486187894e-11,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-04",
+      "metric": "max of (a) relative error and (b) finest Sneddon error / 30 (normalised to the criteria)",
+      "value": 2.511787360294909e-09,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-05",
+      "metric": "relative error of the inlet/outlet flux",
+      "value": 2.4150905811939974e-12,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-06",
+      "metric": "max |p \u2212 p_ex|/p\u2081 at t_end/16, t_end/4, t_end (finest level)",
+      "value": 0.0063526685284749146,
+      "tolerance": 0.01,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-07",
+      "metric": "cumulative |closure| or |imbalance| / largest cumulative term",
+      "value": 1.3513421303989593e-10,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-08",
+      "metric": "max |\u03b8_FEM \u2212 \u03b8_Lauwerier| at x = 2.5, 5, 7.5 m and t = 1e4, 2e4, 4e4 s",
+      "value": 0.00600473735733309,
+      "tolerance": 0.05,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-09",
+      "metric": "max relative error of \u03c3\u2081 and jump over all steps",
+      "value": 3.5341385792181063e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-10",
+      "metric": "max relative error of \u03c3\u2081 and jump over all steps",
+      "value": 3.442079085558181e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-11",
+      "metric": "max |J \u2212 J_exact| / s_exact over all free nodes and steps",
+      "value": 4.301291722222665e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-12",
+      "metric": "max relative error of (a) sector translations, (b) uniform-stress field, (c) settlement",
+      "value": 6.005853231188726e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-13",
+      "metric": "max relative error of displacement and jumps, and coloured vs per-fault difference",
+      "value": 5.471694048322025e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-14",
+      "metric": "max relative error of block displacements and branch jump",
+      "value": 8.990041667200602e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-15",
+      "metric": "max relative error of block displacements and branch jump",
+      "value": 8.390705556053895e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-16",
+      "metric": "worst |order \u2212 1| in 1/\u03ba over the last two refinements",
+      "value": 0.0014680507826884126,
+      "tolerance": 0.05,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-17",
+      "metric": "max |slip \u2212 exact| at |x| \u2264 0.8a / centre slip, finest level",
+      "value": 0.012943937150288213,
+      "tolerance": 0.03,
+      "passed": true
+    },
+    {
+      "benchmark_id": "F-18",
+      "metric": "max relative difference to the LU solution (F-13 at 3 refinements, F-07 flow case)",
+      "value": 5.381971394735733e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    }
+  ],
+  "mpi_ranks": 1
+}

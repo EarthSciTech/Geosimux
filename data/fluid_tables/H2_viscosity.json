@@ -1,0 +1,39 @@
+{
+ "fluid": "H2",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Hydrogen",
+ "source_version": "8.0.0",
+ "coolprop_output": "viscosity",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "gas (normal hydrogen)",
+ "exclusions": "no phase boundary in the range",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:22:12Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 1.9130202163011724e-08,
+  "p95_rel_error": 1.4302064086856918e-08,
+  "worst_state_p_Pa_T_K": [
+   57648472.59281955,
+   259.4
+  ]
+ },
+ "quantity": "viscosity",
+ "units": "Pa s",
+ "p_axis": "log",
+ "shape": [
+  81,
+  69
+ ],
+ "p_range_Pa": [
+  100000.0,
+  60000000.0
+ ],
+ "t_range_K": [
+  253.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "9ff5f6e1313e7ecae19cdd7e43e5e192b0e72c1ccf16a51e7d9aea057c0c537a"
+}

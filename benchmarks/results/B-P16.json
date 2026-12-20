@@ -1,0 +1,24 @@
+{
+  "benchmark_id": "B-P16",
+  "title": "Nonlocal creep + Drucker\u2013Prager (L3aP, softening): fixed point = local; FD tangents",
+  "metric": "max(fixed-point stress difference / 1e-10, FD error / 1e-6)",
+  "value": 0.0008661776808800223,
+  "tolerance": 1.0,
+  "passed": true,
+  "details": {
+    "fixed_point_rel": 4.1136660971867575e-15,
+    "alpha_fixed_point": 0.004511779875980432,
+    "iterations": 5,
+    "fd": {
+      "dstress_dstrain": 1.0394976835518005e-10,
+      "dstress_dnonlocal": 1.1404973906708474e-10,
+      "dvin_dnonlocal": 8.756921907909528e-11,
+      "dsource_dstrain": 1.9037326605428197e-10,
+      "dsource_dnonlocal": 6.597801476832592e-11,
+      "dsource_dT": 8.460739885822087e-11,
+      "dsource_dp": 8.661776808800223e-10,
+      "plastic_or_growing": 1.0
+    }
+  },
+  "duration_s": 0.16883871599998201
+}

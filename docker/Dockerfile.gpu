@@ -1,0 +1,21 @@
+# Geosimux GPU image: the project image plus PyTorch with CUDA 12.8 for GPU kernels, and
+# nvmath-python with cuDSS for the GPU sparse direct solver (option linear=cudss of the
+# specimen cases). Needs an NVIDIA GPU and the NVIDIA container toolkit.
+#
+#   docker build -f docker/Dockerfile.gpu --build-arg BASE=geosimux:dev -t geosimux:gpu docker
+#   docker run --rm --gpus all geosimux:gpu python3 -c "import torch; print(torch.cuda.is_available())"
+ARG BASE=geosimux:dev
+FROM ${BASE}
+
+ENV PIP_BREAK_SYSTEM_PACKAGES=1 \
+    PIP_NO_CACHE_DIR=1
+
+# The workstation GPU is an NVIDIA RTX PRO 5000 Blackwell (compute capability 12.0): PyTorch
+# wheels built with CUDA 12.8 or later are needed (they bundle their own CUDA runtime). An earlier
+# build with CuPy downgraded NumPy below the version DOLFINx was built with, so every further
+# package is installed with NumPy and SciPy pinned to the versions of the base image.
+RUN python3 -m pip install --index-url https://download.pytorch.org/whl/cu128 torch
+RUN python3 -m pip freeze | grep -i -E "^(numpy|scipy)==" > /tmp/pins.txt \
+ && python3 -m pip install -c /tmp/pins.txt "nvmath-python[cu12]" nvidia-cudss-cu12
+
+WORKDIR /work

@@ -1,0 +1,12 @@
+{
+  "benchmark_id": "B-M5",
+  "title": "MCC reductions (p_c0 \u2192 \u221e equals L0) and plastic work \u2265 0 on compression paths",
+  "metric": "relative difference to L0",
+  "value": 0.0,
+  "tolerance": 1e-14,
+  "passed": true,
+  "details": {
+    "min_plastic_work_rate": 0.0
+  },
+  "duration_s": 1.316056996000043
+}

@@ -1,0 +1,27 @@
+# DESIGN. Mandel's problem on the quarter domain [0,a]x[0,b].
+# Benchmark B-09 (HARD GATE M2): non-monotonic centre pressure (Mandel-Cryer effect).
+# The rigid frictionless plate on top is a `rigid_plate` BC: uniform vertical displacement with a
+# prescribed resultant. The executed benchmark B-09 builds the same set-up in code
+# (verification/fem_benchmarks.py); a YAML-driven FEM runner does not exist yet.
+schema_version: 1
+kind: fem
+case_id: fem_mandel
+status: design
+benchmark_id: B-09
+description: Plane-strain Mandel problem, drained lateral face x = a.
+sign_convention: tension_positive
+processes: [M, H]
+geometry: {generator: rectangle, width: 1 m, height: 1 m, mesh_size: 0.05 m, refine_boundary: right, refine_size: 0.01 m}
+regions: [{region: domain, material: ../materials/synthetic_poroelastic.yaml}]
+boundary_conditions:
+  - {type: roller, boundary: left, component: x}
+  - {type: roller, boundary: bottom, component: y}
+  - type: rigid_plate
+    boundary: top
+    component: y
+    waveform: {type: piecewise_linear, times: [0 s, 1e-3 s], values: [0 MPa, 1 MPa]}
+  - {type: pore_pressure, boundary: right, waveform: {type: constant, value: 0 MPa}}
+initial_conditions:
+  stress: {type: uniform}
+  pore_pressure: {type: uniform, value: 0 MPa}
+time: {t_end: 30 day, dt_initial: 1e-3 s, dt_min: 1e-5 s, dt_max: 1 day, dt_after_breakpoint: 1e-3 s}

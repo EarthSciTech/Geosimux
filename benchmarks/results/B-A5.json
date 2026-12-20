@@ -1,0 +1,23 @@
+{
+  "benchmark_id": "B-A5",
+  "title": "L1A tangent and d\u03c3\u2032/dT vs central differences (TI + Hill, TI + Hosford)",
+  "metric": "max relative error",
+  "value": 6.522329558595114e-10,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "TI_Hill": {
+        "tangent": 6.301300188868421e-10,
+        "dstress_dT": 3.710105063733352e-11,
+        "creeping": 1.0
+      },
+      "TI_Hosford8": {
+        "tangent": 6.522329558595114e-10,
+        "dstress_dT": 3.94954779372732e-11,
+        "creeping": 1.0
+      }
+    }
+  },
+  "duration_s": 0.06446830100048828
+}

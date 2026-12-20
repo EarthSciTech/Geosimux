@@ -1,0 +1,12 @@
+{
+ "operator_rel_diff": {
+  "stage_i_darcy_l": 3.5353525617138734e-16,
+  "stage_i_darcy_g": 3.5353525617138734e-16,
+  "stage_i_diff": 5.921189464667165e-17,
+  "stage_i_cond": 5.921189464667165e-17,
+  "stage_i_diff_weights": 1.5053705408655423e-16,
+  "stage_i_cond_weights": 1.5053705408655423e-16
+ },
+ "criterion": "MPF-1 (Stage I mesh): operators \u2264 1e-12",
+ "passed": true
+}

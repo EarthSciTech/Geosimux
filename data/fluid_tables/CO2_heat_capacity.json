@@ -1,0 +1,48 @@
+{
+ "fluid": "CO2",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "CO2",
+ "source_version": "8.0.0",
+ "coolprop_output": "Cpmass",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "non-aqueous (gas, liquid or supercritical CO2-rich fluid; one phase by convention)",
+ "exclusions": "nodes within the liquid\u2013vapour band (T < T_c, |p \u2212 p_sat| < max(0.05 p_sat, 0.1 MPa)) and within 2 K and 1 MPa of the critical point are excluded",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:30:39Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 0.0023570713534820137,
+  "p95_rel_error": 1.2213961615035507e-06,
+  "worst_state_p_Pa_T_K": [
+   8300384.078239103,
+   309.70000000000005
+  ]
+ },
+ "midpoint_check_pseudo_critical": {
+  "cells": 400,
+  "max_rel_error": 0.001512491106883328,
+  "p95_rel_error": 2.4301653205769332e-06,
+  "worst_state_p_Pa_T_K": [
+   8087411.9204920195,
+   308.1
+  ]
+ },
+ "quantity": "heat_capacity",
+ "units": "J/(kg K)",
+ "p_axis": "log",
+ "shape": [
+  261,
+  231
+ ],
+ "p_range_Pa": [
+  100000.0,
+  60000000.0
+ ],
+ "t_range_K": [
+  273.15,
+  423.15
+ ],
+ "valid_fraction": 0.9858851238161583,
+ "sha256": "3ce9de4646b97547fff11c29377a5845ea4eb54f88a644856e4cb30b0b4df504"
+}

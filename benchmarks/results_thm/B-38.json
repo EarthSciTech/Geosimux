@@ -1,0 +1,27 @@
+{
+  "benchmark_id": "B-38",
+  "title": "Checkpoint after an accepted step and restart in a new process",
+  "metric": "max relative difference vs the uninterrupted run",
+  "value": 0.0,
+  "tolerance": 1e-14,
+  "passed": true,
+  "details": {
+    "relative_differences": {
+      "v_M": 0.0,
+      "v_H": 0.0,
+      "v_T": 0.0,
+      "s_eps_cr": 0.0,
+      "s_gamma": 0.0,
+      "s_R_st": 0.0
+    },
+    "accepted_steps_uninterrupted": 23,
+    "accepted_steps_restarted_total": 23,
+    "accepted_after_restart": 8,
+    "rejected_uninterrupted": 0,
+    "rejected_restarted_total": 0,
+    "checkpoint_after_step": 15,
+    "t_restart_s": 2400.0,
+    "bit_identical": true
+  },
+  "duration_s": 4.781186526000965
+}

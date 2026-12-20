@@ -1,0 +1,39 @@
+{
+ "fluid": "H2O_liquid",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Water",
+ "source_version": "8.0.0",
+ "coolprop_output": "conductivity",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "liquid water",
+ "exclusions": "nodes with p < 1.05 p_sat(T) (vapour side) are excluded",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:22:16Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 1.36749369710228e-08,
+  "p95_rel_error": 5.720852016821139e-09,
+  "worst_state_p_Pa_T_K": [
+   655641.8494179782,
+   276.1598
+  ]
+ },
+ "quantity": "conductivity",
+ "units": "W/(m K)",
+ "p_axis": "log",
+ "shape": [
+  91,
+  76
+ ],
+ "p_range_Pa": [
+  100000.0,
+  100000000.0
+ ],
+ "t_range_K": [
+  273.16,
+  423.15
+ ],
+ "valid_fraction": 0.9554655870445344,
+ "sha256": "69b6f6f8da687f8f14b721f1d0c04c63fa27ff11e9cc60f702ac0edeee07eff9"
+}

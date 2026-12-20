@@ -1,0 +1,13 @@
+{
+  "benchmark_id": "B-A6",
+  "title": "L1A uniaxial stress along the axis: Hill creep rate closed form",
+  "metric": "relative error of the axial creep rate",
+  "value": 1.7543479709337086e-15,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "rate_numeric": -2.9468947518461077e-10,
+    "rate_reference": -2.946894751846113e-10
+  },
+  "duration_s": 0.7495540119998623
+}

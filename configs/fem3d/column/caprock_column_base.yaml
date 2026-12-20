@@ -1,0 +1,47 @@
+# THM caprock column under cyclic pore pressure (and temperature) at its base.
+# Base configuration; the experiment script examples/fem3d/caprock_column.py sets the material
+# of the three zones (level L1 ... L3b) and the base loading (W, I or control) by overrides.
+# Uniaxial-strain column: lateral rollers on all four sides, constant vertical load on top.
+# SYNTHETIC materials only (configs/materials/synthetic_caprock_*.yaml).
+name: caprock_column_base
+geometry: {type: box, lengths: [1.0, 1.0, 30.0], cells: [1, 1, 120], cell: hexahedron}
+layers:
+  - {name: base, material: ../../materials/synthetic_caprock_L1.yaml, z_min: 0.0, z_max: 5.0}
+  - {name: lower, material: ../../materials/synthetic_caprock_L1.yaml, z_min: 5.0, z_max: 15.0}
+  - {name: upper, material: ../../materials/synthetic_caprock_L1.yaml, z_min: 15.0, z_max: 31.0}
+settings: {fields: [M, H, T]}
+initial:
+  stress: {type: uniform, tensor: [[-24.0e6, 0, 0], [0, -24.0e6, 0], [0, 0, -30.0e6]]}
+  pressure: {type: uniform, value: 12.0e6}
+  temperature: {type: uniform, value: 323.15}
+boundaries:
+  x0: {plane: [0, 0.0]}
+  x1: {plane: [0, 1.0]}
+  y0: {plane: [1, 0.0]}
+  y1: {plane: [1, 1.0]}
+  bottom: {plane: [2, 0.0]}
+  top: {plane: [2, 30.0]}
+conditions:
+  - {boundary: x0, type: roller, component: x}
+  - {boundary: x1, type: roller, component: x}
+  - {boundary: y0, type: roller, component: y}
+  - {boundary: y1, type: roller, component: y}
+  - {boundary: bottom, type: roller, component: z}
+  - {boundary: top, type: normal_load, value: 30.0e6}
+  - {boundary: top, type: pressure, value: 12.0e6}
+  - {boundary: top, type: temperature, value: 323.15}
+  # base loading: replaced by the experiment script (W: withdrawal; I: cold injection; C: control)
+  - {boundary: bottom, type: pressure, value: 12.0e6}
+  - {boundary: bottom, type: temperature, value: 323.15}
+time: {t_end: 9.2448e7, dt_initial: 3600.0, dt_min: 1.0, dt_max: 1.728e5, max_dgamma: 5.0e-4, dt_after_breakpoint: 3600.0}
+output: {fields: false, every: 1000000}
+probes:
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}
+  - {name: p_base_1m_Pa, type: point, field: H, point: [0.5, 0.5, 1.0]}
+  - {name: T_base_1m_K, type: point, field: T, point: [0.5, 0.5, 1.0]}
+  - {name: eps_cr_zz_base, type: state_mean, state: eps_cr, index: [2, 2], layer: base}
+  - {name: eps_ref_zz_base, type: state_mean, state: eps_ref, index: [2, 2], layer: base}
+  - {name: eps_cr_zz_lower, type: state_mean, state: eps_cr, index: [2, 2], layer: lower}
+  - {name: eps_cr_zz_upper, type: state_mean, state: eps_cr, index: [2, 2], layer: upper}
+  - {name: X_vm_base_Pa, type: state_vm_mean, state: X, layer: base}
+  - {name: r_base, type: state_mean, state: r, layer: base}

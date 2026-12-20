@@ -1,0 +1,37 @@
+# Material point: trapezoidal deviator cycles with dwell (spec 01 §I.3). With L1 (no state
+# variable) creep rate must be identical in every hold: the memoryless reference for S2/P5'.
+schema_version: 1
+kind: material_point
+case_id: mp_norton_cyclic
+description: L1 under 5 trapezoidal cycles of the axial stress with 1-day dwells.
+sign_convention: tension_positive
+material: ../materials/synthetic_verification.yaml
+control: {xx: stress, yy: stress, zz: stress, yz: strain, xz: strain, xy: strain}
+loading:
+  - target: stress.xx
+    waveform: {type: constant, value: -10 MPa}
+  - target: stress.yy
+    waveform: {type: constant, value: -10 MPa}
+  - target: stress.zz
+    waveform:
+      type: trapezoidal_cycle
+      low: -12 MPa
+      high: -40 MPa
+      t_ramp_up: 2 min
+      t_hold: 1 day
+      t_ramp_down: 2 min
+      t_dwell: 1 day
+      n_cycles: 5
+      t_start: 1 h
+  - target: strain.yz
+    waveform: {type: constant, value: 0}
+  - target: strain.xz
+    waveform: {type: constant, value: 0}
+  - target: strain.xy
+    waveform: {type: constant, value: 0}
+time:
+  t_end: 11 day
+  dt_initial: 1 s
+  dt_min: 1e-3 s
+  dt_max: 2 h
+  dt_after_breakpoint: 1 s

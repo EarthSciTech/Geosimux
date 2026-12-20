@@ -1,0 +1,12 @@
+{
+  "benchmark_id": "B-03d",
+  "title": "Theorem E.2 for L1: no reverse creep without back stress",
+  "metric": "min s:\u0394\u03b5^cr,dev [Pa]",
+  "value": 958.0142232451435,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "points": 2000
+  },
+  "duration_s": 0.006676351000351133
+}

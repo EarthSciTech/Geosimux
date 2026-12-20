@@ -1,0 +1,70 @@
+# Time-step sensitivity check: the named config with
+# dt_max and dt_after_breakpoint divided by 2 (or 4), no field output. Everything else unchanged.
+# Example 7: Example 6 (faulted_caprock_reactivation_L1.yaml) preceded by a 180-day
+# dwell at the initial pressure, so that the caprock starts the cycles from a creep-relaxed state;
+# six cycles instead of four. Everything else identical. Caprock level L1; twins
+# faulted_caprock_dwell_{L0,L1,L2a}.yaml. SYNTHETIC materials and fault parameters: a
+# demonstration, not a calibrated or validated site model.
+name: faulted_caprock_dwell_L1_dtquarter
+geometry:
+  type: faulted_section
+  x_breaks: [0.0, 200.0, 400.0]
+  x_cells: [8, 8]
+  x_grading: [4.0, -4.0]          # cells cluster towards the fault
+  width: 20.0
+  z_breaks: [0.0, 40.0, 100.0]    # reservoir 0–40 m, caprock 40–100 m
+  z_cells: [4, 6]
+  fault_plane: {x: 200.0, z_ref: 50.0, dip: 60.0}
+faults:
+  - name: fault
+    plane: {x: 200.0, z_ref: 50.0, dip: 60.0}
+    # joint stiffnesses of the order of 10 GPa/m; tanψ < μ (non-negative dissipation)
+    law: {kn: 1.0e10, kt: 5.0e9, friction: 0.6, cohesion: 0.0, tan_dilation: 0.05,
+          max_dilation_slip: 1.0e-3, biot: 1.0}
+    hydraulics: {a0: 1.0e-4, a_res: 1.0e-5, hydraulic_law: identity, include_heat: false}
+layers:
+  - {name: reservoir, material: ../../materials/synthetic_reservoir.yaml, z_max: 40.0}
+  - {name: caprock, material: ../../materials/synthetic_caprock_L1.yaml, z_min: 40.0}
+settings: {fields: [M, H], gravity: [0.0, 0.0, -9.81], inactive_temperature: 323.15}
+initial:
+  stress: {type: geostatic, z_surface: 100.0, overburden_load: 25.0e6, K0: 0.60}
+  pressure: {type: hydrostatic, p_surface: 10.0e6}
+  temperature: {type: uniform, value: 323.15}   # = inactive_temperature (isothermal case)
+boundaries:
+  left: {plane: [0, 0.0]}
+  right: {plane: [0, 400.0]}
+  front: {plane: [1, 0.0]}
+  back: {plane: [1, 20.0]}
+  bottom: {plane: [2, 0.0]}
+  top: {plane: [2, 100.0]}
+  left_reservoir: {plane: [0, 0.0], z_range: [0.0, 40.0]}
+  right_reservoir: {plane: [0, 400.0], z_range: [0.0, 40.0]}
+conditions:
+  - {boundary: left, type: roller, component: x}
+  - {boundary: right, type: roller, component: x}
+  - {boundary: front, type: roller, component: y}
+  - {boundary: back, type: roller, component: y}
+  - {boundary: bottom, type: roller, component: z}
+  - {boundary: top, type: normal_load, value: initial}
+  # right_reservoir: no-flow (closed reservoir; Example 5 held it at the initial pressure)
+  - boundary: left_reservoir
+    type: pressure
+    value: initial
+    # 180-day dwell at the initial pressure, then 6 cycles of 20 days: 1 d ramp to +7 MPa,
+    # 9 d hold, 1 d ramp down, 9 d hold
+    increment:
+      type: piecewise
+      times: [0, 15552000, 15638400, 16416000, 16502400, 17280000, 17366400, 18144000, 18230400, 19008000, 19094400, 19872000, 19958400, 20736000, 20822400, 21600000, 21686400, 22464000, 22550400, 23328000, 23414400, 24192000, 24278400, 25056000, 25142400, 25920000]
+      values: [0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0]
+time: {t_end: 2.5920e+07, dt_initial: 600.0, dt_min: 1.0, dt_max: 43200.0, max_dgamma: 1.0e-3,
+       dt_after_breakpoint: 900.0}
+output: {fields: false, every: 10}
+probes:
+  - {name: p_fault_caprock_Pa, type: point, field: H, point: [182.68, 10.0, 80.0]}
+  - {name: p_fault_reservoir_Pa, type: point, field: H, point: [211.55, 10.0, 30.0]}
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}
+  # slip history at the fault nodes nearest to the two pressure probe points
+  - {name: slip_fault_caprock_m, type: fault_point, fault: fault, field: slip, point: [182.68, 10.0, 80.0]}
+  - {name: slip_fault_reservoir_m, type: fault_point, fault: fault, field: slip, point: [211.55, 10.0, 30.0]}
+  - {name: tendency_fault_caprock, type: fault_point, fault: fault, field: slip_tendency, point: [182.68, 10.0, 80.0]}
+  - {name: tendency_fault_reservoir, type: fault_point, fault: fault, field: slip_tendency, point: [211.55, 10.0, 30.0]}

@@ -1,0 +1,74 @@
+{
+  "benchmark_id": "F-11",
+  "title": "Rate-dependent (Perzyna) interface: constant shear traction above the friction bound",
+  "metric": "max |J \u2212 J_exact| / s_exact over all free nodes and steps",
+  "value": 4.301291722222665e-13,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "slip_rate_exact_m_s": 1e-09,
+    "steps": [
+      {
+        "t": 1000.0,
+        "slip_fem": 0.0001609999999999995,
+        "slip_exact": 0.000161,
+        "newton": 3
+      },
+      {
+        "t": 2154.4346900318847,
+        "slip_fem": 0.0001621544346900308,
+        "slip_exact": 0.0001621544346900319,
+        "newton": 2
+      },
+      {
+        "t": 4641.588833612777,
+        "slip_fem": 0.00016464158883361044,
+        "slip_exact": 0.0001646415888336128,
+        "newton": 2
+      },
+      {
+        "t": 10000.0,
+        "slip_fem": 0.000169999999999995,
+        "slip_exact": 0.00017,
+        "newton": 2
+      },
+      {
+        "t": 21544.346900318822,
+        "slip_fem": 0.00018154434690030805,
+        "slip_exact": 0.00018154434690031884,
+        "newton": 2
+      },
+      {
+        "t": 46415.888336127726,
+        "slip_fem": 0.00020641588833610451,
+        "slip_exact": 0.00020641588833612774,
+        "newton": 2
+      },
+      {
+        "t": 100000.0,
+        "slip_fem": 0.00025999999999995,
+        "slip_exact": 0.00026000000000000003,
+        "newton": 2
+      },
+      {
+        "t": 215443.46900318822,
+        "slip_fem": 0.0003754434690030805,
+        "slip_exact": 0.0003754434690031882,
+        "newton": 2
+      },
+      {
+        "t": 464158.8833612772,
+        "slip_fem": 0.0006241588833610459,
+        "slip_exact": 0.0006241588833612772,
+        "newton": 2
+      },
+      {
+        "t": 1000000.0,
+        "slip_fem": 0.0011599999999995017,
+        "slip_exact": 0.00116,
+        "newton": 2
+      }
+    ]
+  },
+  "duration_s": 17.455097319999368
+}

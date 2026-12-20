@@ -1,0 +1,7 @@
+﻿THM-Creep Docker batch X, started 2026-11-07T18:01:02.7701005+00:00
+Docker sees 42 CPUs; using 42 workers
+X-1_lint_types_tests exit=1 UNEXPECTED (expected 0) (2026-11-07T18:01:35.7366348+00:00)
+X-2_fenicsx_all exit=0 as expected (2026-11-07T18:15:05.2748544+00:00)
+X-3_benchmarks exit=0 as expected (2026-11-07T18:15:55.1127185+00:00)
+X-4_fd3_fd4 exit=0 as expected (2026-11-07T18:26:29.0116913+00:00)
+finished 2026-11-07T18:26:29.0116913+00:00

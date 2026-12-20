@@ -1,0 +1,28 @@
+{
+  "benchmark_id": "B-32",
+  "title": "Thick-walled cylinder, stationary power-law creep (Bailey\u2013Odqvist), plane strain L1",
+  "metric": "relative L\u00b2 error of \u03c3_\u03b8\u03b8 at t_end (finest mesh)",
+  "value": 0.007882092418156733,
+  "tolerance": 0.02,
+  "passed": true,
+  "details": {
+    "hoop_relative_l2_errors": [
+      0.056787973090152925,
+      0.024622829865791583,
+      0.007882092418156733
+    ],
+    "decreasing_with_refinement": true,
+    "accepted_steps": [
+      75,
+      75,
+      76
+    ],
+    "u_r(a) at t=100 s for N = 25, 50, 100": [
+      0.0013028122354937217,
+      0.001303369896630061,
+      0.0013036526494774056
+    ],
+    "BE_time_order": 0.9798471800544242
+  },
+  "duration_s": 18.53198010399865
+}

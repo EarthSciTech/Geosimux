@@ -1,0 +1,23 @@
+{
+  "benchmark_id": "B-23",
+  "title": "Terzaghi consolidation in a 3D column, P2\u2013P1 tetrahedra",
+  "metric": "max |p \u2212 p_ex|/p\u2080 over five times (all pressure dofs)",
+  "value": 0.000209906959423457,
+  "tolerance": 0.001,
+  "passed": true,
+  "details": {
+    "errors_by_Tv": {
+      "0.01": 0.00014045234975674367,
+      "0.05": 0.00011497453420814983,
+      "0.2": 0.0001317143784668889,
+      "0.5": 0.000209906959423457,
+      "1.0": 0.00013462580447629082
+    },
+    "p0_Pa": 448247.75876120623,
+    "c_v_m2_s": 1.075794621026895e-06,
+    "n_z": 100,
+    "steps_per_decade": 2000,
+    "n_steps": 8004
+  },
+  "duration_s": 784.274280382
+}

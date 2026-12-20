@@ -1,0 +1,43 @@
+{
+  "benchmark_id": "F-14",
+  "title": "T-junction: branch ending on a fault, three independent rigid blocks",
+  "metric": "max relative error of block displacements and branch jump",
+  "value": 8.990041667200602e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "enriched": {
+      "error_rel": 8.990041667200602e-16,
+      "block_error": 7.192033333760481e-16,
+      "branch_jump_error": 8.990041667200602e-16,
+      "newton": 5,
+      "abutments": [
+        {
+          "main": 0,
+          "branch": 1,
+          "side": 1.0,
+          "entities": 2
+        }
+      ],
+      "colours": [
+        0,
+        1
+      ],
+      "ranks": 1
+    },
+    "tip": {
+      "error_rel": 0.65703626795223,
+      "block_error": 0.6396532214659874,
+      "branch_jump_error": 0.65703626795223,
+      "newton": 4,
+      "abutments": [],
+      "colours": [
+        0,
+        1
+      ],
+      "ranks": 1
+    },
+    "negative_control_fails": true
+  },
+  "duration_s": 14.694036546999996
+}

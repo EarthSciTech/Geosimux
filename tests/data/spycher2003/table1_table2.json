@@ -1,0 +1,12 @@
+{
+ "source": "Spycher, Pruess & Ennis-King (2003), Geochim. Cosmochim. Acta 67(16), 3015-3031, doi:10.1016/S0016-7037(03)00273-4, Tables 1 and 2 ('This study' rows)",
+ "extracted": "2026-11-02 from the PDF text layer; identical to the independent transcription from the page images (sec. 6.3)",
+ "table1_a_co2": {"15": 6.35e7, "25": 6.31e7, "50": 6.21e7, "75": 6.10e7, "100": 6.00e7},
+ "table1_a_co2_units": "bar cm6 K0.5 mol-2; keys are T in deg C",
+ "table2_logK0": {
+  "H2O":   {"15": -1.768, "25": -1.499, "31": -1.348, "40": -1.133, "50": -0.910, "75": -0.417, "100": -0.006},
+  "CO2_g": {"15": 1.372, "25": 1.481, "31": 1.541, "40": 1.623, "50": 1.705, "75": 1.861, "100": 1.948},
+  "CO2_l": {"15": 1.362, "25": 1.477, "31": 1.541, "40": null, "50": null, "75": null, "100": null}
+ },
+ "table2_keys": "T in deg C, log10 K0 at 1 bar"
+}

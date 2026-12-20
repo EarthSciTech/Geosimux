@@ -1,0 +1,46 @@
+{
+  "benchmark_id": "F-17",
+  "title": "Frictional sliding crack (plane strain) against the elliptical slip solution (B-17a)",
+  "metric": "max |slip \u2212 exact| at |x| \u2264 0.8a / centre slip, finest level",
+  "value": 0.012943937150288213,
+  "tolerance": 0.03,
+  "passed": true,
+  "details": {
+    "n4": {
+      "error": 0.05147328304252303,
+      "centre_slip_m": 0.0004792428361762576,
+      "centre_slip_exact_m": 0.0005,
+      "max_normal_jump_rel": 1.2760625701829749e-17,
+      "newton": 3
+    },
+    "n8": {
+      "error": 0.024154206214592466,
+      "centre_slip_m": 0.0004923425221518808,
+      "centre_slip_exact_m": 0.0005,
+      "max_normal_jump_rel": 2.584710096193032e-17,
+      "newton": 3
+    },
+    "n16": {
+      "error": 0.012943937150288213,
+      "centre_slip_m": 0.000496550038206837,
+      "centre_slip_exact_m": 0.0005,
+      "max_normal_jump_rel": 5.775595658577326e-17,
+      "newton": 3
+    },
+    "levels": [
+      4,
+      8,
+      16
+    ],
+    "errors": [
+      0.05147328304252303,
+      0.024154206214592466,
+      0.012943937150288213
+    ],
+    "orders": [
+      1.0915493607940532,
+      0.8999979340753274
+    ]
+  },
+  "duration_s": 58.72465870900032
+}

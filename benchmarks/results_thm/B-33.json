@@ -1,0 +1,21 @@
+{
+  "benchmark_id": "B-33",
+  "title": "Undrained creep compaction (C3, C4): FEM vs independent point integration",
+  "metric": "max relative difference of p, \u03b5, \u03c6 \u2212 \u03c60, \u03b3",
+  "value": 1.7769512654263358e-13,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "relative": {
+      "p": 6.404431528607292e-14,
+      "strain": 2.3820650335476355e-14,
+      "phi": 1.7769512654263358e-13,
+      "gamma": 2.3795932455101092e-14
+    },
+    "p_final_Pa": 22336275.565123484,
+    "p_undrained_initial_Pa": 8525296.01722282,
+    "phi_final": 0.09898471474704006,
+    "gamma_final": 0.02332799999999916
+  },
+  "duration_s": 4.25310748999982
+}

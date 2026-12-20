@@ -1,0 +1,20 @@
+{
+  "12": {
+    "rho_fem_m": 1.5054470778191087,
+    "rho_hill_m": 1.498690115591352,
+    "sigma_r_max_error_over_p": 0.019420505617014586,
+    "passed": true
+  },
+  "24": {
+    "rho_fem_m": 1.5003638595300444,
+    "rho_hill_m": 1.498690115591352,
+    "sigma_r_max_error_over_p": 0.01806588511948453,
+    "passed": true
+  },
+  "48": {
+    "rho_fem_m": 1.5063010818976208,
+    "rho_hill_m": 1.498690115591352,
+    "sigma_r_max_error_over_p": 0.017732574680966676,
+    "passed": true
+  }
+}

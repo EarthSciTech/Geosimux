@@ -1,0 +1,17 @@
+{
+ "benchmark_id": "B-17",
+ "ours_n": 16,
+ "porepy_n": 32,
+ "porepy_cells": 22500,
+ "ours_vs_porepy": 0.03551375685304393,
+ "ours_vs_exact": 0.012943937150288213,
+ "porepy_vs_exact": 0.02389062533232221,
+ "porepy_levels": {
+  "16": 0.048589220967863826,
+  "32": 0.02389062533232221
+ },
+ "centre_slip_ours_m": 0.0004965500382067982,
+ "centre_slip_porepy_m": 0.0005065761722218428,
+ "centre_slip_exact_m": 0.0005,
+ "passed": true
+}

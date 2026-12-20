@@ -1,0 +1,27 @@
+{
+  "benchmark_id": "F-02",
+  "title": "Limits: no-fracture (k \u2192 \u221e) and zero-slip (sub-frictional load \u2261 elastic interface)",
+  "metric": "worst |order \u2212 1| in 1/k",
+  "value": 0.0008139410299763394,
+  "tolerance": 0.05,
+  "passed": true,
+  "details": {
+    "k": [
+      100000000000.0,
+      1000000000000.0,
+      10000000000000.0
+    ],
+    "relative_difference_to_continuous": [
+      0.18076970802649064,
+      0.018043123241640598,
+      0.0018039004541895495
+    ],
+    "orders": [
+      1.0008139410299763,
+      1.000099147621804
+    ],
+    "zero_slip_difference": 0.0,
+    "max_mode_frictional_run": 1.0
+  },
+  "duration_s": 59.181835523000245
+}

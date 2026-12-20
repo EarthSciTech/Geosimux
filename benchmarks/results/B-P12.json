@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-P12",
+  "title": "Creep + Drucker\u2013Prager that never yields equals the creep level (L2a, L3a)",
+  "metric": "max relative stress difference",
+  "value": 0.0,
+  "tolerance": 1e-14,
+  "passed": true,
+  "details": {
+    "errors": {
+      "L2a": 0.0,
+      "L3a": 0.0
+    }
+  },
+  "duration_s": 0.5183653239992054
+}

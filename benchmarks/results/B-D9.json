@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-D9",
+  "title": "Gradient damage, local limit (\u0113 = \u03b5_eq), uniaxial tension: closed form",
+  "metric": "max |\u03c3 \u2212 \u03c3_ref| / f_t over every step",
+  "value": 4.845787771046162e-15,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "kappa0": 0.0002666666666666667,
+    "kappa_s": 0.004,
+    "D_end": 0.9999727609650916
+  },
+  "duration_s": 0.25506490299994766
+}

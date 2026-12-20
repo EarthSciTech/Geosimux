@@ -1,0 +1,12 @@
+{
+  "benchmark_id": "B-A4",
+  "title": "L1A with isotropic stiffness and isotropic Hill equals L1",
+  "metric": "max relative stress difference over a drained triaxial creep path",
+  "value": 8.260142396640285e-14,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "gamma_end": 0.0037205226554431125
+  },
+  "duration_s": 0.5534853290000683
+}

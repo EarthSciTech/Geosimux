@@ -1,0 +1,22 @@
+# DESIGN (3D). Lamé hollow sphere octant, elastic (L0). Benchmark B-21.
+schema_version: 1
+kind: fem
+case_id: fem_lame_sphere
+status: design
+benchmark_id: B-21
+description: Internal pressure on a hollow sphere octant with symmetry rollers.
+sign_convention: tension_positive
+processes: [M]
+geometry: {generator: sphere_octant, radius: 2 m, r_inner: 1 m, mesh_size: 0.1 m, cell_type: tetrahedron, mesher: gmsh}
+regions: [{region: domain, material: ../materials/synthetic_poroelastic.yaml}]
+discretisation: {hypothesis: three_dimensional}
+boundary_conditions:
+  - {type: roller, boundary: symmetry_x, component: x}
+  - {type: roller, boundary: symmetry_y, component: y}
+  - {type: roller, boundary: symmetry_z, component: z}
+  - type: normal_compressive_load
+    boundary: inner
+    waveform: {type: piecewise_linear, times: [0 s, 1 s], values: [0 MPa, 10 MPa]}
+initial_conditions:
+  stress: {type: uniform}
+time: {t_end: 1 s, dt_initial: 1 s, dt_min: 1 s, dt_max: 1 s}

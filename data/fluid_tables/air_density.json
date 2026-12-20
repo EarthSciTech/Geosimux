@@ -1,0 +1,39 @@
+{
+ "fluid": "air",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Air",
+ "source_version": "8.1.0",
+ "coolprop_output": "Dmass",
+ "derivatives": "exact (EOS)",
+ "phase": "gas (dry air as a pseudo-pure fluid; Lemmon et al. 2000, doi:10.1063/1.1285884)",
+ "exclusions": "no phase boundary in the range (T > T_c = 132.5 K)",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-29T20:41:44Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 7.172465309767274e-07,
+  "p95_rel_error": 3.820571780048132e-07,
+  "worst_state_p_Pa_T_K": [
+   16993922.706310157,
+   269.4
+  ]
+ },
+ "quantity": "density",
+ "units": "kg/m3",
+ "p_axis": "log",
+ "shape": [
+  71,
+  63
+ ],
+ "p_range_Pa": [
+  10000.0,
+  20000000.0
+ ],
+ "t_range_K": [
+  268.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "539a8e9da50f7cf2f79f01205632087c5d121d5d50da21f18d58ad61ab84f6e2"
+}

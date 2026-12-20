@@ -1,0 +1,26 @@
+{
+  "benchmark_id": "B-25",
+  "title": "Dimensional reduction: 2D plane strain vs one-layer 3D extrusion (THM, L0 and L2a)",
+  "metric": "max relative difference of u, p, T, internal variables and porosity",
+  "value": 1.1232256411955713e-12,
+  "tolerance": 1e-09,
+  "passed": true,
+  "details": {
+    "a_poroelastic_L0": {
+      "M": 9.00863078101939e-15,
+      "H": 2.9661640892344887e-15,
+      "T": 1.9907341866198862e-14,
+      "porosity": 1.1232256411955713e-12
+    },
+    "b_creep_L2a": {
+      "M": 6.929865190296549e-15,
+      "H": 1.4387035942289453e-15,
+      "T": 1.9910259961548387e-14,
+      "eps_cr": 1.2270911515229873e-14,
+      "gamma": 1.1911360514387292e-14,
+      "R_st": 8.575539414416433e-15,
+      "porosity": 5.891635548996212e-13
+    }
+  },
+  "duration_s": 32.551990784000736
+}

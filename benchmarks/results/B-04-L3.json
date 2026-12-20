@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "B-04-L3",
+  "title": "L3a/L3b consistent tangent and d\u03c3'/dT vs central FD",
+  "metric": "max relative error",
+  "value": 7.421815299696987e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "per_model": {
+      "L3a": 7.421815299696987e-09,
+      "L3b": 2.973143389854976e-09
+    },
+    "active_points": {
+      "L3a": 200,
+      "L3b": 200
+    },
+    "note": "complex step: B-04-CS"
+  },
+  "duration_s": 0.04270993099999032
+}

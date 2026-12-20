@@ -1,0 +1,39 @@
+{
+ "generator": "tools/make_shale_gas_tables.py",
+ "coolprop_version": "8.0.0",
+ "date": "2026-11-08T22:12:18.379071+00:00",
+ "pair": "R-CO2",
+ "resident": {
+  "CO2": 0.005760267594123267,
+  "CH4": 0.6638900739168769,
+  "C3H8": 0.3270598233080197,
+  "nC6H14": 0.0026699737568914475,
+  "nC10H22": 0.000619861424088688
+ },
+ "injectant": {
+  "CO2": 1.0
+ },
+ "doc": " \u00a79",
+ "phase": "PR stability, CoolProp flash (gas imposed as fallback)",
+ "w": 0.0,
+ "phase_stats": {
+  "gas_fallback": 55
+ },
+ "quantity": "density",
+ "units": "kg/m3",
+ "p_axis": "log",
+ "shape": [
+  41,
+  33
+ ],
+ "p_range_Pa": [
+  1000000.0,
+  80000000.0
+ ],
+ "t_range_K": [
+  280.0,
+  440.0
+ ],
+ "valid_fraction": 0.9083518107908352,
+ "sha256": "0b38aa23a70a842d9dbec9bf99b5b4565cdf32ff088f05521a8b901c520ff9f1"
+}

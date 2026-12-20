@@ -1,0 +1,39 @@
+{
+ "fluid": "H2O_vapour_ig",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Water",
+ "source_version": "8.0.0",
+ "coolprop_output": "Hmass",
+ "derivatives": "exact (EOS)",
+ "phase": "water vapour at very low pressure (\u2248 ideal gas): vapour enthalpy h_v(T) \u00a73.7",
+ "exclusions": "the table is used at its lowest pressure only; the p dependence is \u2248 0",
+ "failed_nodes": 4,
+ "generated_utc": "2026-11-02T09:22:18Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 237,
+  "max_rel_error": 4.839436596182475e-10,
+  "p95_rel_error": 2.440401801907201e-10,
+  "worst_state_p_Pa_T_K": [
+   2.82842712474619,
+   276.90981250000004
+  ]
+ },
+ "quantity": "enthalpy",
+ "units": "J/kg",
+ "p_axis": "log",
+ "shape": [
+  4,
+  81
+ ],
+ "p_range_Pa": [
+  0.5,
+  4.0
+ ],
+ "t_range_K": [
+  273.16,
+  473.15
+ ],
+ "valid_fraction": 0.9876543209876543,
+ "sha256": "2e4cd3bcda1d2efa5a829176e645c9939723488c51127877bb0ed573c8b8f370"
+}

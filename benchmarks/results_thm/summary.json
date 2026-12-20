@@ -1,0 +1,196 @@
+{
+  "git_commit": null,
+  "versions": {
+    "python": "3.13.16",
+    "thmcreep": "0.1.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pydantic": "2.13.5",
+    "yaml": "6.0.3",
+    "dolfinx": "0.11.0.post0",
+    "basix": "0.11.0",
+    "ufl": "2026.1.0",
+    "ffcx": "0.11.0",
+    "petsc4py": "3.25.1",
+    "mpi4py": "4.1.1",
+    "gmsh": null
+  },
+  "results": [
+    {
+      "benchmark_id": "B-24",
+      "metric": "observed L\u00b2 displacement order (finest pair)",
+      "value": 2.0024551061008675,
+      "tolerance": 1.9,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-25",
+      "metric": "max relative difference of u, p, T, internal variables and porosity",
+      "value": 1.1232256411955713e-12,
+      "tolerance": 1e-09,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-26",
+      "metric": "max |u| / (\u03c3_c L / E)",
+      "value": 0.0,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-27",
+      "metric": "smallest margin of the observed orders over the required order",
+      "value": 0.18775843243390522,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-28",
+      "metric": "max relative difference (strain, internal variables) over points and steps",
+      "value": 1.5306614610860166e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-29",
+      "metric": "max relative difference (strain, \u03b3, R_st, \u03b5^cr) over points and steps",
+      "value": 2.5582449529811638e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-30",
+      "metric": "smallest observed Taylor remainder order over blocks and cases",
+      "value": 1.999305807616693,
+      "tolerance": 1.9,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-31",
+      "metric": "bit-identical restoration and retry (1 = yes)",
+      "value": 1.0,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-32",
+      "metric": "relative L\u00b2 error of \u03c3_\u03b8\u03b8 at t_end (finest mesh)",
+      "value": 0.007882092418156733,
+      "tolerance": 0.02,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-33",
+      "metric": "max relative difference of p, \u03b5, \u03c6 \u2212 \u03c60, \u03b3",
+      "value": 1.7769512654263358e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-34",
+      "metric": "max |p \u2212 p_Thiem|/(p_e \u2212 p_w)",
+      "value": 0.0001505277060482651,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-35",
+      "metric": "SUPG observed order (finest pair) vs the exact profile",
+      "value": 1.952676597173096,
+      "tolerance": 1.8,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-36",
+      "metric": "relative mismatch of stored heat and integrated dissipation",
+      "value": 1.1896388733855455e-12,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-37",
+      "metric": "max relative difference (u, p, T, \u03b5_cr, \u03b3, R_st)",
+      "value": 9.7613722793793e-15,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-38",
+      "metric": "max relative difference vs the uninterrupted run",
+      "value": 0.0,
+      "tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-39",
+      "title": "FGMRES + field split (GAMG/ILU, fixed-stress P) vs LU, 3D coupled creep",
+      "metric": "max relative difference in u, p, T",
+      "value": 1.1176815112726466e-15,
+      "tolerance": 1e-06,
+      "passed": true,
+      "details": {
+        "n=3": {
+          "dofs": 1157,
+          "relative_difference": {
+            "M": 5.837772405646319e-16,
+            "H": 2.903161272569237e-16,
+            "T": 5.588407556363233e-16
+          },
+          "wall_s_lu": 3.17790773500019,
+          "wall_s_fieldsplit": 3.8374269840001034,
+          "newton_iterations_lu": 30,
+          "newton_iterations_fieldsplit": 30,
+          "krylov_iterations_per_newton": 40.0
+        },
+        "n=4": {
+          "dofs": 2437,
+          "relative_difference": {
+            "M": 4.451887234315508e-16,
+            "H": 1.4514917441216179e-16,
+            "T": 1.1176815112726466e-15
+          },
+          "wall_s_lu": 9.307714189999842,
+          "wall_s_fieldsplit": 9.714907431000029,
+          "newton_iterations_lu": 30,
+          "newton_iterations_fieldsplit": 30,
+          "krylov_iterations_per_newton": 43.6
+        },
+        "n=6": {
+          "dofs": 7277,
+          "relative_difference": {
+            "M": 4.54292831891233e-16,
+            "H": 1.4514110369507504e-16,
+            "T": 7.451210075150977e-16
+          },
+          "wall_s_lu": 60.46227764900004,
+          "wall_s_fieldsplit": 36.13792733700029,
+          "newton_iterations_lu": 30,
+          "newton_iterations_fieldsplit": 30,
+          "krylov_iterations_per_newton": 55.166666666666664
+        }
+      },
+      "duration_s": 124.63619476399981
+    },
+    {
+      "benchmark_id": "B-40",
+      "metric": "max cumulative |closure| or |imbalance| / largest cumulative term",
+      "value": 5.966307458922536e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-41",
+      "metric": "max_t \u2016p_split \u2212 p_mono\u2016\u221e / max|p|",
+      "value": 5.962157336713638e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-37-MPI4",
+      "metric": "max relative difference (u, p, T, \u03b5_cr, \u03b3, R_st)",
+      "value": 1.2703076193043426e-14,
+      "tolerance": 1e-08,
+      "passed": true
+    }
+  ]
+}

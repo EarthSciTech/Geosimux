@@ -1,0 +1,53 @@
+# SYNTHETIC clay-rich caprock with creep hardening and static recovery (level L2a).
+# Round numbers of a plausible order for a clay-rich seal, for the 3D demonstration
+# examples only. These values do NOT describe any real rock and must never be cited as such.
+schema_version: 1
+material_id: synthetic_caprock_L2a
+description: Synthetic clay-rich caprock, Norton creep with Voce hardening and static recovery.
+synthetic: true
+sign_convention: tension_positive
+provenance:
+  source: synthetic, for demonstration only
+elastic:
+  K_d: 5 GPa
+  G: 2.5 GPa
+density:
+  rho_s: 2650 kg/m^3
+poro:
+  K_s: 25 GPa            # alpha = 1 - K_d/K_s = 0.8
+  phi0: 0.15
+  alpha_in: 1.0
+  permeability:
+    law: exponential
+    k0: 1e-19 m^2
+    c_k: 30
+fluid:
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 5e-4 Pa s
+  beta_f: 3e-4 1/K
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+  b_mu: 1800 K
+thermal:
+  beta_s: 4.5e-5 1/K     # volumetric
+  c_s: 900 J/(kg K)
+  lambda_s: 1.6 W/(m K)
+  T0: 50 degC
+constitutive:
+  level: L2a
+  creep:
+    A: 2e-12 1/s
+    n: 3
+    sigma_t: 0 MPa
+    Q: 40 kJ/mol
+  volumetric:
+    form: constant
+    beta_c: -0.05
+  isotropic:
+    form: additive_voce
+    R0: 0 MPa
+    R_sat: 4 MPa
+    h_R: 2 GPa
+    tau_R: 60 day
+    Q_R: 30 kJ/mol

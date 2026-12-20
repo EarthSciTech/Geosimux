@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-M3",
+  "title": "MCC drained triaxial compression reaches the critical state",
+  "metric": "max(|q/p \u2212 M|/M, |p_c \u2212 2p|/(2p)) at \u03b5_a = 20 %",
+  "value": 0.0005518918535645234,
+  "tolerance": 0.001,
+  "passed": true,
+  "details": {
+    "p_Pa": 149958.61952975765,
+    "q_Pa": 149875.8585892674,
+    "p_c_Pa": 299751.7628536237
+  },
+  "duration_s": 7.20226779999939
+}

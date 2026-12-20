@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-04",
+  "title": "L1 consistent tangent and d\u03c3'/dT vs central FD",
+  "metric": "max relative error",
+  "value": 2.6150660715796082e-08,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "tangent": 2.6150660715796082e-08,
+    "dstress_dT": 7.387019894197228e-10,
+    "active_points": 200,
+    "note": "complex-step verification at the spec target 1e-8: B-04-CS"
+  },
+  "duration_s": 0.007976059000611713
+}

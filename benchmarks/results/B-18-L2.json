@@ -1,0 +1,12 @@
+{
+  "benchmark_id": "B-18-L2",
+  "title": "L2a/L2b intrinsic dissipation non-negative, incl. pure static recovery",
+  "metric": "min D_int [W/m^3]",
+  "value": 0.0,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "recovering_without_flow": 1334
+  },
+  "duration_s": 0.010455820000061067
+}

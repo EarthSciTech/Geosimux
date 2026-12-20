@@ -1,0 +1,12 @@
+{
+  "benchmark_id": "B-P10",
+  "title": "Generic creep + Drucker\u2013Prager return with an L1 base equals level L1P",
+  "metric": "max relative stress difference over a drained triaxial path",
+  "value": 2.5413900906739453e-12,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "alpha_end": 0.011540324571368632
+  },
+  "duration_s": 1.0654865400001654
+}

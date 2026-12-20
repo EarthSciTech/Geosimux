@@ -1,0 +1,44 @@
+{
+  "benchmark_id": "B-M6",
+  "title": "Nonlocal MCC (wet and dry side): fixed point = local; FD tangents",
+  "metric": "max(fixed-point stress difference / 1e-10, FD error / 1e-6)",
+  "value": 0.00038728302122220584,
+  "tolerance": 1.0,
+  "passed": true,
+  "details": {
+    "cases": {
+      "wet_side": {
+        "fixed_point_rel": 9.54387111978364e-15,
+        "evc_fixed_point": 0.011141027558252772,
+        "iterations": 6,
+        "fd": {
+          "dstress_dstrain": 1.5451690108688068e-10,
+          "dstress_dnonlocal": 3.977125906643224e-11,
+          "dvin_dnonlocal": 7.741474909534951e-11,
+          "dsource_dstrain": 3.385093080281907e-10,
+          "dsource_dnonlocal": 5.489663649384838e-11,
+          "dsource_dT": 6.799260601645591e-11,
+          "dsource_dp": 1.8041168378383786e-11,
+          "plastic_or_growing": 1.0
+        }
+      },
+      "dry_side": {
+        "fixed_point_rel": 4.586478405653838e-16,
+        "evc_fixed_point": 0.009883064014190772,
+        "iterations": 5,
+        "fd": {
+          "dstress_dstrain": 3.872830212222058e-10,
+          "dstress_dnonlocal": 1.8816733296734427e-11,
+          "dvin_dnonlocal": 7.107910178098813e-11,
+          "dsource_dstrain": 1.2206315687772492e-10,
+          "dsource_dnonlocal": 7.107910178098813e-11,
+          "dsource_dT": 2.9701333666820496e-11,
+          "dsource_dp": 1.617084513021727e-11,
+          "plastic_or_growing": 1.0
+        }
+      }
+    },
+    "plastic_in_all_cases": true
+  },
+  "duration_s": 0.09393395199992938
+}

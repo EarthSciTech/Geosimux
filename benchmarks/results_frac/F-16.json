@@ -1,0 +1,28 @@
+{
+  "benchmark_id": "F-16",
+  "title": "T-junction in stick: stiff-branch limit equals the model without the branch",
+  "metric": "worst |order \u2212 1| in 1/\u03ba over the last two refinements",
+  "value": 0.0014680507826884126,
+  "tolerance": 0.05,
+  "passed": true,
+  "details": {
+    "kappas": [
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "differences": [
+      0.10323678232900556,
+      0.010645524093696122,
+      0.0010681570174090882,
+      0.00010685268046652335
+    ],
+    "orders": [
+      0.9866674128358188,
+      0.9985319492173116,
+      0.9998496768078026
+    ]
+  },
+  "duration_s": 391.9052962580008
+}

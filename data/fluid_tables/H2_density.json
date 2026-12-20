@@ -1,0 +1,39 @@
+{
+ "fluid": "H2",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Hydrogen",
+ "source_version": "8.0.0",
+ "coolprop_output": "Dmass",
+ "derivatives": "exact (EOS)",
+ "phase": "gas (normal hydrogen)",
+ "exclusions": "no phase boundary in the range",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:22:11Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 1.0588481795415032e-07,
+  "p95_rel_error": 1.0542404839678505e-07,
+  "worst_state_p_Pa_T_K": [
+   104079.0801584451,
+   274.4
+  ]
+ },
+ "quantity": "density",
+ "units": "kg/m3",
+ "p_axis": "log",
+ "shape": [
+  81,
+  69
+ ],
+ "p_range_Pa": [
+  100000.0,
+  60000000.0
+ ],
+ "t_range_K": [
+  253.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "0d313293178ac39341658e62f62fad98ab085cc0c84ffa09afc15157ead0905f"
+}

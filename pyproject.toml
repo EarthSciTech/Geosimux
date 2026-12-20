@@ -1,0 +1,103 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geosimux"
+dynamic = ["version"]
+description = "Coupled thermo-hydro-mechanical finite element framework for continuous and cyclic creep in intact and fractured rock"
+readme = "README.md"
+license = { text = "MIT" }  # table form: works with the setuptools in the Docker image and in newer ones
+requires-python = ">=3.12"
+authors = [{ name = "Amirsaman Rezaeyan" }]
+keywords = ["geomechanics", "creep", "poromechanics", "THM", "FEniCSx", "finite elements"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Intended Audience :: Science/Research",
+]
+# Core dependencies are deliberately pure-Python/NumPy so that the constitutive layer,
+# the material-point driver and the configuration system install and test anywhere.
+# FEniCSx (DOLFINx 0.11.0, Basix 0.11, FFCx 0.11, UFL 2026.1), petsc4py, mpi4py and gmsh
+# are NOT pip dependencies: they come from the pinned container or conda environment
+# (see docs/INSTALL.md). Listing them here would make pip try to build DOLFINx from source.
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.11",
+    "pydantic>=2.7,<3",
+    "pyyaml>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/EarthSciTech/Geosimux"
+
+[project.optional-dependencies]
+test = ["pytest>=9.0", "pytest-xdist>=3.5"]
+lint = ["ruff>=0.6", "mypy>=1.10", "types-PyYAML"]
+plot = ["matplotlib>=3.8"]
+# External-operator mechanism for FEniCSx tangents (spec 01 §H.3); version matches DOLFINx 0.11.
+extop = ["dolfinx-external-operator==0.11.0"]
+dev = ["geosimux[test,lint,plot]"]
+
+[project.scripts]
+geosimux-mp = "geosimux.driver.cli:main"
+geosimux-check-env = "geosimux.environment:main"
+geosimux-benchmarks = "geosimux.verification.run_benchmarks:main"
+geosimux-phase1 = "geosimux.experiments.phase1:main"
+geosimux-thm = "geosimux.driver.fem3d:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "geosimux._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+geosimux = ["py.typed", "fluids/data/*.json"]
+
+[tool.pytest.ini_options]
+minversion = "9.0"
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+markers = [
+    "fenicsx: requires DOLFINx 0.11 / PETSc / Gmsh (run inside the pinned container or conda env)",
+    "benchmark: executes a registered verification benchmark",
+    "slow: long-running test",
+]
+filterwarnings = [
+    "error::RuntimeWarning:geosimux.*",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY", "SIM", "RUF"]
+ignore = [
+    "RUF001", "RUF002", "RUF003",  # Greek letters and maths symbols are intentional in docstrings
+    "E741",                        # 'I' is the identity tensor by convention
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["geosimux"]
+
+[tool.mypy]
+python_version = "3.12"
+warn_unused_ignores = true
+warn_redundant_casts = true
+disallow_untyped_defs = true
+no_implicit_optional = true
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = ["dolfinx.*", "ufl.*", "basix.*", "ffcx.*", "petsc4py.*", "mpi4py.*", "gmsh", "scipy.*", "yaml", "h5py"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["geosimux.fem.*", "geosimux.geometry.*", "geosimux.environment"]
+disallow_untyped_defs = false

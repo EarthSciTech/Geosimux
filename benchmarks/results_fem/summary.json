@@ -1,0 +1,132 @@
+{
+  "git_commit": null,
+  "versions": {
+    "python": "3.13.16",
+    "thmcreep": "0.1.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pydantic": "2.13.5",
+    "yaml": "6.0.3",
+    "dolfinx": "0.11.0.post0",
+    "basix": "0.11.0",
+    "ufl": "2026.1.0",
+    "ffcx": "0.11.0",
+    "petsc4py": "3.25.1",
+    "mpi4py": "4.1.1",
+    "gmsh": null
+  },
+  "results": [
+    {
+      "benchmark_id": "B-20",
+      "metric": "max relative nodal displacement error",
+      "value": 1.1058862159352145e-14,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-05",
+      "metric": "observed L\u00b2 displacement order (finest pair)",
+      "value": 2.0179731208343714,
+      "tolerance": 1.9,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-07",
+      "metric": "observed time order (finest pair)",
+      "value": 0.9997530011089644,
+      "tolerance": 0.1,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-08",
+      "metric": "max |p \u2212 p_ex|/p\u2080 over five times",
+      "value": 0.0002071518491637688,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-09",
+      "metric": "max |p \u2212 p_ex|/p\u2080 over five times",
+      "value": 0.0018927602628811798,
+      "tolerance": 0.01,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-20-3D",
+      "metric": "max relative nodal displacement error",
+      "value": 6.911788849595089e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-21",
+      "metric": "observed L\u00b2 displacement order (finest pair, worse cell type)",
+      "value": 2.001267870366761,
+      "tolerance": 1.9,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-22",
+      "metric": "observed time order (finest pair)",
+      "value": 0.9849033855909857,
+      "tolerance": 0.1,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-23",
+      "metric": "max |p \u2212 p_ex|/p\u2080 over five times (all pressure dofs)",
+      "value": 0.000209906959423457,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-10",
+      "metric": "max |p \u2212 p_ref|/p\u2080 along the x-axis over five times",
+      "value": 0.0061329555293095465,
+      "tolerance": 0.02,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-10-MPI",
+      "metric": "max |p_parallel \u2212 p_serial|/p\u2080",
+      "value": 1.1443096975033934e-15,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-06",
+      "metric": "|SCF \u2212 3|/3 on the finest mesh",
+      "value": 0.0009381707198719743,
+      "tolerance": 0.01,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-13",
+      "metric": "max |p_obs \u2212 p_th|/p_th on the finest pair",
+      "value": 0.07780489474585872,
+      "tolerance": 0.1,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-14",
+      "metric": "max |p_obs \u2212 1| on the finest triple",
+      "value": 0.016273002529293423,
+      "tolerance": 0.1,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-11",
+      "metric": "max(\u0394T error/1e-2, p error/2e-2) at three radii and two times",
+      "value": 0.9347406572462155,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-10-MPI4",
+      "metric": "max |p_parallel \u2212 p_serial|/p\u2080",
+      "value": 7.781305943023074e-16,
+      "tolerance": 1e-08,
+      "passed": true
+    }
+  ]
+}

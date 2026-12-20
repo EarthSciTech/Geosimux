@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-01a",
+  "title": "L1 constant-stress pure-shear creep",
+  "metric": "relative error \u03b3(t_end)",
+  "value": 1.0327021834282106e-13,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "gamma_num": 1.6835533849567743,
+    "gamma_ref": 1.6835533849569482,
+    "steps": 48
+  },
+  "duration_s": 0.10669091799991293
+}

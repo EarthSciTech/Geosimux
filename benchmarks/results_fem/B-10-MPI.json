@@ -1,0 +1,34 @@
+{
+  "benchmark_id": "B-10-MPI",
+  "title": "Cryer's sphere on 1 and 2 MPI ranks (reduced resolution)",
+  "metric": "max |p_parallel \u2212 p_serial|/p\u2080",
+  "value": 1.1443096975033934e-15,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "differences": {
+      "centre_history": 5.492686548016288e-16,
+      "profile_0.01": 1.1443096975033934e-15,
+      "profile_0.05": 3.6617910320108586e-16,
+      "profile_0.1": 5.034962669014931e-16,
+      "profile_0.5": 1.9739342281933535e-16,
+      "profile_1.0": 1.1393927417719334e-16
+    },
+    "same_axis_dofs": true,
+    "ranks": [
+      1,
+      2
+    ],
+    "resolution": {
+      "n": 4,
+      "n_r": 4,
+      "steps_per_decade": 45
+    },
+    "wall_s": {
+      "1": 35.910380540999995,
+      "2": 23.636048527000185
+    },
+    "centre_peak_over_p0_serial": 1.1226275356771658
+  },
+  "duration_s": 59.55167097000026
+}

@@ -1,0 +1,14 @@
+{
+ "converged": true,
+ "energy_J_per_m2": 793.2852258804393,
+ "peak_Pa": 2368283.762016757,
+ "final_over_peak": 0.000135609985181698,
+ "D_weak": 0.9999989999892213,
+ "D_intact_max": 0.8381033035532449,
+ "h_m": 0.03125,
+ "accepted_steps": 458,
+ "rejected_steps": 76,
+ "n": 8,
+ "eta_d": 0.02,
+ "steps": 400
+}

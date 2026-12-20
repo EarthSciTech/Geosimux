@@ -1,0 +1,83 @@
+{
+ "CO2": {
+  "fluid": "CO2",
+  "states": 56,
+  "excluded_band": 0,
+  "excluded_table_cells": 1,
+  "compared": 55,
+  "density": {
+   "max_rel_error": 4.650658250199651e-06,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "viscosity": {
+   "max_rel_error": 2.6248715941823502e-05,
+   "tolerance": 0.002,
+   "passed": true
+  },
+  "conductivity": {
+   "max_rel_error": 5.956069074030839e-06
+  },
+  "enthalpy_differences_compared": 51,
+  "enthalpy": {
+   "max_rel_error": 1.7715796291817602e-05,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "passed": true
+ },
+ "H2": {
+  "fluid": "H2",
+  "states": 28,
+  "excluded_band": 0,
+  "excluded_table_cells": 0,
+  "compared": 28,
+  "density": {
+   "max_rel_error": 4.58072322173801e-06,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "viscosity": {
+   "max_rel_error": 3.820215524028692e-06,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "conductivity": {
+   "max_rel_error": 3.5997556275682735e-06
+  },
+  "enthalpy_differences_compared": 15,
+  "enthalpy": {
+   "max_rel_error": 5.590237655068187e-05,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "passed": true
+ },
+ "H2O": {
+  "fluid": "H2O",
+  "states": 28,
+  "excluded_band": 0,
+  "excluded_table_cells": 0,
+  "compared": 28,
+  "density": {
+   "max_rel_error": 4.965110850454275e-06,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "viscosity": {
+   "max_rel_error": 1.8182924089422668e-06,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "conductivity": {
+   "max_rel_error": 8.012730858511209e-07
+  },
+  "enthalpy_differences_compared": 19,
+  "enthalpy": {
+   "max_rel_error": 6.361121016025378e-05,
+   "tolerance": 0.001,
+   "passed": true
+  },
+  "passed": true
+ }
+}

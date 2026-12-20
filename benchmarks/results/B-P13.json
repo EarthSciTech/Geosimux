@@ -1,0 +1,19 @@
+{
+  "benchmark_id": "B-P13",
+  "title": "MC triaxial compression (right edge) and extension (left edge) strengths",
+  "metric": "max |\u03c3_axial \u2212 \u03c3_ref| / c\u2080",
+  "value": 3.725290298461914e-15,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "compression_Pa": [
+      -36928203.23027552,
+      -36928203.23027551
+    ],
+    "extension_Pa": [
+      -1023932.2565748313,
+      -1023932.25657483
+    ]
+  },
+  "duration_s": 0.47342370099977416
+}

@@ -1,0 +1,39 @@
+{
+ "fluid": "CH4",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Methane",
+ "source_version": "8.1.0",
+ "coolprop_output": "viscosity",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "gas (methane; Setzmann & Wagner 1991 reference equation, doi:10.1063/1.555898)",
+ "exclusions": "no phase boundary in the range (T > T_c = 190.6 K)",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-29T20:27:10Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 2.5308291924112053e-06,
+  "p95_rel_error": 3.9098933630142775e-07,
+  "worst_state_p_Pa_T_K": [
+   11643688.737515101,
+   256.9
+  ]
+ },
+ "quantity": "viscosity",
+ "units": "Pa s",
+ "p_axis": "log",
+ "shape": [
+  81,
+  69
+ ],
+ "p_range_Pa": [
+  50000.0,
+  60000000.0
+ ],
+ "t_range_K": [
+  253.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "bc9eaef4e1dc2396a108f1aab82cf84509f22565755073764ff0ea9036cf73bb"
+}

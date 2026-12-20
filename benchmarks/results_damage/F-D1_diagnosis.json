@@ -1,0 +1,48 @@
+{
+  "benchmark_id": "F-D1",
+  "passed": false,
+  "criterion": "energy per area within 3 % of G_f for n = 4, 8, 16 (crack band); negative control > 30 % off (\u00a75)",
+  "setup": {
+    "L_m": 0.25,
+    "G_f_J_per_m2": 200.0,
+    "f_t_Pa": 2000000.0,
+    "weak_cell_f_t": "0.95 f_t (bottom cell)",
+    "u_end_m": 0.0012,
+    "u_degree": 2,
+    "quadrature_points_per_cell": 27
+  },
+  "runs_n4": [
+    {
+      "variant": "pointwise damage, rate-independent, fixed steps 2.5e-4",
+      "result": "Newton failure (SNES reason -5) at t = 0.06552, just after initiation; D in the weak cell 0.11-0.27 across its 27 points (sub-cell localisation)"
+    },
+    {
+      "variant": "element-wise damage, rate-independent, adaptive steps",
+      "result": "TimeStepTooSmall at t = 0.06157 (damage initiation in the weak cell)"
+    },
+    {
+      "variant": "element-wise, eta_D = 0.02 (2 % of the loading time), 400 steps",
+      "converged": true,
+      "energy_J_per_m2": 567.45,
+      "energy_over_G_f": 2.84,
+      "peak_Pa": 2302000.0,
+      "D_intact_max": 0.778,
+      "accepted": 487,
+      "rejected": 77,
+      "wall_s": 46
+    },
+    {
+      "variant": "element-wise, eta_D = 0.002, 400 steps (adaptive cuts)",
+      "converged": true,
+      "energy_J_per_m2": 267.01,
+      "energy_over_G_f": 1.34,
+      "peak_Pa": 2006000.0,
+      "D_intact_max": 0.1445,
+      "accepted": 3305,
+      "rejected": 840,
+      "wall_s": 409
+    }
+  ],
+  "n8_n16": "not run (the n = 4 case already fails the criterion)",
+  "diagnosis": "With P2 displacements and 27-point quadrature, local damage localises below the cell size and bifurcates inside the cell; the pointwise tangent cannot represent the cell-level coupling of element-wise damage; viscous regularisation restores convergence but its overstress damages the intact cells, so the dissipated energy exceeds G_f (2.84 and 1.34 G_f at eta_D = 0.02 and 0.002)."
+}

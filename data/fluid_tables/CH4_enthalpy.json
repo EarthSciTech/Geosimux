@@ -1,0 +1,39 @@
+{
+ "fluid": "CH4",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Methane",
+ "source_version": "8.1.0",
+ "coolprop_output": "Hmass",
+ "derivatives": "exact (EOS)",
+ "phase": "gas (methane; Setzmann & Wagner 1991 reference equation, doi:10.1063/1.555898)",
+ "exclusions": "no phase boundary in the range (T > T_c = 190.6 K)",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-29T20:27:09Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 6.665931621530062e-07,
+  "p95_rel_error": 1.4687628237917445e-07,
+  "worst_state_p_Pa_T_K": [
+   10656162.182396242,
+   254.4
+  ]
+ },
+ "quantity": "enthalpy",
+ "units": "J/kg",
+ "p_axis": "log",
+ "shape": [
+  81,
+  69
+ ],
+ "p_range_Pa": [
+  50000.0,
+  60000000.0
+ ],
+ "t_range_K": [
+  253.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "72e1d350543f7e930ba9f811e113f9e6956b516c132bdff4c1ef641c1ac84691"
+}

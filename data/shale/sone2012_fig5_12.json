@@ -1,0 +1,263 @@
+{
+ "source": "Sone (2012) thesis, Fig. 5.12 (PDF page 178): average B, n per sample",
+ "digitised_by": "THM-Creep project, 2026-11-08, 400 dpi, colour/shape classification; frame x 0..8e-5 /MPa, y 0..0.08",
+ "uncertainty": "about \u00b10.05e-5 /MPa in B and \u00b10.001 in n from the marker size; hollow olive markers (Eagle Ford-2) were split by anti-aliasing and merged; one hollow olive marker (B \u2248 4.4e-5, n \u2248 0.066) was not detected; a red triangle partly hidden under an olive triangle near B = 2.0e-5, n = 0.044 is not separated",
+ "markers": [
+  {
+   "group": "Bn",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.238611713665944e-05,
+   "n": 0.016352305774823432,
+   "components": 1
+  },
+  {
+   "group": "Bn",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.3803326102675346e-05,
+   "n": 0.013793103448275864,
+   "components": 1
+  },
+  {
+   "group": "Bn",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 3.667389732465655e-05,
+   "n": 0.01947652679684254,
+   "components": 1
+  },
+  {
+   "group": "Bn",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 4.0723065798987715e-05,
+   "n": 0.017382633984212713,
+   "components": 1
+  },
+  {
+   "group": "Bn",
+   "orientation": "horizontal",
+   "subgroup": 2,
+   "B_per_MPa": 1.5907447577729577e-05,
+   "n": 0.009372663066057333,
+   "components": 1
+  },
+  {
+   "group": "Bn",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 1.697758496023138e-05,
+   "n": 0.020074781886165353,
+   "components": 1
+  },
+  {
+   "group": "Bn",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 1.547360809833695e-05,
+   "n": 0.012862484420440384,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 1.9638467100506146e-05,
+   "n": 0.04304113003739095,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.1200289226319595e-05,
+   "n": 0.03383464894058995,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 3.8467100506146065e-05,
+   "n": 0.07481512255920234,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 3.334779464931309e-05,
+   "n": 0.04845866223514749,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 3.731019522776573e-05,
+   "n": 0.04832571665974242,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 6.322487346348518e-05,
+   "n": 0.04553385957623598,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "horizontal",
+   "subgroup": 2,
+   "B_per_MPa": 1.7816341287057124e-05,
+   "n": 0.03665974241794766,
+   "components": 1
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 3.081706435285611e-05,
+   "n": 0.06451184046530951,
+   "components": 2
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 2.3745480838756328e-05,
+   "n": 0.06163689239717491,
+   "components": 2
+  },
+  {
+   "group": "Ef",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 3.434562545191613e-05,
+   "n": 0.04019941836310761,
+   "components": 2
+  },
+  {
+   "group": "FSJ",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.4295010845986985e-05,
+   "n": 0.04895720814291649,
+   "components": 1
+  },
+  {
+   "group": "FSJ",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.391901663051338e-05,
+   "n": 0.03845450768591608,
+   "components": 1
+  },
+  {
+   "group": "FSJ",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.461315979754158e-05,
+   "n": 0.03320315745741587,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "horizontal",
+   "subgroup": 1,
+   "B_per_MPa": 2.160520607375271e-05,
+   "n": 0.031076028250934775,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 5.0585683297180045e-05,
+   "n": 0.058662235147486495,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 4.824295010845987e-05,
+   "n": 0.057631906938097215,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 5.373825018076646e-05,
+   "n": 0.056169505608641465,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 5.4056399132321044e-05,
+   "n": 0.04902368093061903,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 1,
+   "B_per_MPa": 5.7874186550976146e-05,
+   "n": 0.03596177814707104,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "horizontal",
+   "subgroup": 2,
+   "B_per_MPa": 1.5733911785972523e-05,
+   "n": 0.029580390527627756,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "horizontal",
+   "subgroup": 2,
+   "B_per_MPa": 1.700650759219089e-05,
+   "n": 0.020972164520149567,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 2.270426608821403e-05,
+   "n": 0.046763606148732866,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 2.0419378163412872e-05,
+   "n": 0.04041545492314084,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 2.6579898770788144e-05,
+   "n": 0.03403406730369755,
+   "components": 1
+  },
+  {
+   "group": "Hv",
+   "orientation": "vertical",
+   "subgroup": 2,
+   "B_per_MPa": 2.8257411424439626e-05,
+   "n": 0.026921479019526382,
+   "components": 1
+  }
+ ]
+}

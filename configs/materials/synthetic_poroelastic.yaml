@@ -1,0 +1,37 @@
+# SYNTHETIC verification material, poro-thermo-ELASTIC (level L0): the elastic twin of
+# synthetic_verification.yaml for benchmarks whose closed forms assume no creep
+# (B-05 Lamé, B-08 Terzaghi, B-09 Mandel). Same elastic, poro, fluid and thermal properties.
+# These values do NOT describe any real rock and must never be cited as such.
+schema_version: 1
+material_id: synthetic_verification_L0
+description: Synthetic poro-thermo-elastic solid without creep (level L0).
+synthetic: true
+sign_convention: tension_positive
+provenance:
+  source: synthetic, for verification only
+elastic:
+  K_d: 10 GPa
+  G: 6 GPa
+density:
+  rho_s: 2600 kg/m^3
+poro:
+  K_s: 40 GPa            # gives alpha = 1 - K_d/K_s = 0.75
+  phi0: 0.10
+  alpha_in: 1.0
+  permeability:
+    law: kozeny_carman
+    k0: 1e-19 m^2
+fluid:
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 1e-3 Pa s
+  beta_f: 2e-4 1/K
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+thermal:
+  beta_s: 3e-5 1/K       # volumetric
+  c_s: 900 J/(kg K)
+  lambda_s: 2.0 W/(m K)
+  T0: 20 degC
+constitutive:
+  level: L0

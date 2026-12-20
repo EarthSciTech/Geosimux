@@ -1,0 +1,41 @@
+# Geosimux reproducible environment (Linux x86-64 / aarch64, macOS; on Windows use WSL2 —
+# conda-forge FEniCSx for native Windows is beta and ships without PETSc; docs/INSTALL.md).
+#
+#   conda env create -f environment.yml      # or: mamba env create -f environment.yml
+#   conda activate geosimux
+#   geosimux-check-env --strict
+#
+# Pins follow the DOLFINx 0.11.0 python/pyproject.toml (fenics-basix/ffcx >=0.11.0,<0.12.0;
+# fenics-ufl >=2026.1.0,<2026.2.0). After the first successful
+# `geosimux-check-env --strict`, freeze the solved environment:
+#   conda list --explicit > conda-linux-64.lock      (see docs/INSTALL.md §4)
+name: geosimux
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  # --- FEniCSx 0.11 stack (all from conda-forge; never mix with pip-installed FEniCSx)
+  - fenics-dolfinx=0.11
+  - fenics-basix=0.11
+  - fenics-ffcx=0.11
+  - fenics-ufl=2026.1
+  - petsc4py            # real, double-precision build is the conda-forge default
+  - mpich
+  - mpi4py
+  - python-gmsh=4.15
+  # --- scientific Python
+  - numpy>=2.0
+  - scipy>=1.11
+  - pydantic>=2.7,<3
+  - pyyaml>=6.0
+  - matplotlib>=3.8
+  # --- development
+  - pytest>=9.0
+  - ruff
+  - mypy
+  - types-pyyaml
+  - pre-commit
+  - pip
+  - pip:
+      - --editable .

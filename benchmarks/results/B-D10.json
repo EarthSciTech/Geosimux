@@ -1,0 +1,30 @@
+{
+  "benchmark_id": "B-D10",
+  "title": "Gradient damage: d\u03c3\u2032/d\u03b5, d\u03c3\u2032/d\u0113, d\u03b5_eq/d\u03b5, d\u03b5_eq/dT, d\u03b5_eq/dp vs central differences",
+  "metric": "max relative error",
+  "value": 8.647389770076231e-11,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "L0": {
+        "dstress_dstrain": 5.308545535046587e-12,
+        "dstress_dnonlocal": 4.9153855282705914e-11,
+        "dequivalent_dstrain": 2.0612242303756536e-11,
+        "dequivalent_dT": 4.537184356311728e-11,
+        "dequivalent_dp": 0.0,
+        "dD": 0.5470917887984235
+      },
+      "L1": {
+        "dstress_dstrain": 1.5839499838831828e-11,
+        "dstress_dnonlocal": 8.647389770076231e-11,
+        "dequivalent_dstrain": 3.143981014594732e-11,
+        "dequivalent_dT": 2.503383089045017e-11,
+        "dequivalent_dp": 0.0,
+        "dD": 0.5470917887984235
+      }
+    },
+    "damage_growing_in_all_cases": true
+  },
+  "duration_s": 0.019433976999607694
+}

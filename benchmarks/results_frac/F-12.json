@@ -1,0 +1,43 @@
+{
+  "benchmark_id": "F-12",
+  "title": "Crossing faults (junction enrichment), fault core and damage zone, parallel equivalence",
+  "metric": "max relative error of (a) sector translations, (b) uniform-stress field, (c) settlement",
+  "value": 6.005853231188726e-13,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "junctions": [
+      {
+        "field": "J1_2",
+        "intersection_entities": 2
+      }
+    ],
+    "a": {
+      "error_rel": 6.924751077401171e-16,
+      "newton": 4,
+      "J12_exact_m": [
+        0.0003000000000000001,
+        0.00030000000000000003,
+        -0.00030000000000000014
+      ]
+    },
+    "b": {
+      "error_rel": 6.005853231188726e-13,
+      "newton": 2,
+      "max_abs_J12_m": 3.64158750621164e-19
+    },
+    "c": {
+      "settlement_exact_m": 0.0019222222222222223,
+      "error_rel": 1.240878787006531e-15,
+      "zone_volumes_m3": {
+        "core": 0.05000000000000002,
+        "damage": 0.09999999999999998,
+        "host": 0.35
+      },
+      "zone_volume_error_rel": 2.7755575615628914e-17,
+      "newton": 2
+    },
+    "ranks": 1
+  },
+  "duration_s": 93.30883947100028
+}

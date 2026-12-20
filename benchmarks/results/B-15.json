@@ -1,0 +1,13 @@
+{
+  "benchmark_id": "B-15",
+  "title": "state restoration after rejected step",
+  "metric": "checksum identical and read-only",
+  "value": 1.0,
+  "tolerance": 1.0,
+  "passed": true,
+  "details": {
+    "checksum": "b7660c03e179e505565825c2697ff3779e0bf9cba1980a16158c39098fe93f80",
+    "read_only": true
+  },
+  "duration_s": 0.009546496999973897
+}

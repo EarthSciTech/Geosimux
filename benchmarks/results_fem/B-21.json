@@ -1,0 +1,55 @@
+{
+  "benchmark_id": "B-21",
+  "title": "Lam\u00e9 hollow sphere octant (Q2 hexahedra, P2 tetrahedra)",
+  "metric": "observed L\u00b2 displacement order (finest pair, worse cell type)",
+  "value": 2.001267870366761,
+  "tolerance": 1.9,
+  "passed": true,
+  "details": {
+    "hexahedron": {
+      "levels_n": [
+        2,
+        4,
+        8
+      ],
+      "relative_l2_errors": [
+        0.05225808398310984,
+        0.012987445775745184,
+        0.0032352385464936625
+      ],
+      "orders": [
+        2.0085365042201677,
+        2.0051737290374234
+      ],
+      "inner_hoop_stress_relative_errors": [
+        0.09584762470226897,
+        0.03425428157459411,
+        0.010300648627318906
+      ],
+      "passed": true
+    },
+    "tetrahedron": {
+      "levels_n": [
+        2,
+        4,
+        8
+      ],
+      "relative_l2_errors": [
+        0.025931229525984176,
+        0.006463332187222961,
+        0.001614413642955443
+      ],
+      "orders": [
+        2.004340566119076,
+        2.001267870366761
+      ],
+      "inner_hoop_stress_relative_errors": [
+        0.008930508211169466,
+        0.0027395808106795883,
+        0.0007398472304001264
+      ],
+      "passed": true
+    }
+  },
+  "duration_s": 432.01234952999994
+}

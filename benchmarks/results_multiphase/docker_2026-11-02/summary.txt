@@ -1,0 +1,18 @@
+﻿THM-Creep Docker Stage B check, started 2026-11-02T14:46:48.6589856+00:00
+B1_pytest_core exit=0 as expected
+B2_pytest_stage_b exit=0 as expected
+B3_lint_types exit=1 UNEXPECTED (expected 0)
+MP-B1 exit=1 as expected
+MP-B2 exit=0 as expected
+MP-B3 exit=1 as expected
+MP-B4 exit=0 as expected
+MP-B6 exit=0 as expected
+MP-B8 exit=0 as expected
+MP-B10 exit=0 as expected
+MP-B10-mech exit=0 as expected
+MP-B11 exit=0 as expected
+MP-B12 exit=1 as expected
+MP-B5 exit=0 as expected
+MP-B9 exit=0 as expected
+B_compare exit=1 UNEXPECTED (expected 0)
+finished 2026-11-02T15:02:11.4572402+00:00

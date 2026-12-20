@@ -1,0 +1,339 @@
+{
+ "MP-A3": {
+  "identity_S0": {
+   "states": 28,
+   "max_abs_density_difference": 0.0,
+   "max_abs_viscosity_difference": 0.0,
+   "passed": true
+  },
+  "bw_eq27a_vs_iapws95": {
+   "n": 28,
+   "mean_abs": 0.0015201392273531875,
+   "max_abs": 0.002734583552092884,
+   "note": "characterisation, no criterion"
+  },
+  "monotone_in_salinity": {
+   "density_increasing": true,
+   "viscosity_increasing": true,
+   "passed": true
+  },
+  "reference_state_10MPa_50C": {
+   "m=0": {
+    "S": 0.0,
+    "density_kg_m3": 992.3080019030939,
+    "viscosity_Pa_s": 0.0005485379840219299
+   },
+   "m=1": {
+    "S": 0.055213332829447105,
+    "density_kg_m3": 1030.4690314733264,
+    "viscosity_Pa_s": 0.0006873300060096528
+   },
+   "m=2": {
+    "S": 0.10464866413580688,
+    "density_kg_m3": 1066.0566424864342,
+    "viscosity_Pa_s": 0.0007644414938202847
+   },
+   "m=3": {
+    "S": 0.14916788619269647,
+    "density_kg_m3": 1099.2534084648003,
+    "viscosity_Pa_s": 0.0008356166050892826
+   },
+   "m=4": {
+    "S": 0.1894695888989755,
+    "density_kg_m3": 1130.2436440435679,
+    "viscosity_Pa_s": 0.0009126092789175413
+   },
+   "m=5": {
+    "S": 0.22612598668936698,
+    "density_kg_m3": 1159.2051669346438,
+    "viscosity_Pa_s": 0.000993493583376618
+   },
+   "m=6": {
+    "S": 0.2596102588402535,
+    "density_kg_m3": 1186.3051469220113,
+    "viscosity_Pa_s": 0.0010721168611980438
+   }
+  },
+  "passed": true
+ },
+ "MP-A4": {
+  "a_logK0": {
+   "n": 17,
+   "max_abs": 0.001174999999999926,
+   "tolerance": 0.01,
+   "passed": true
+  },
+  "b_a_co2": {
+   "max_rel": 0.0007422705314009681,
+   "tolerance": 0.01,
+   "passed": true
+  },
+  "c_rk_z": {
+   "n": 9311,
+   "mean_abs": 0.011675718354808948,
+   "max_abs": 0.4599330838215647,
+   "fraction_within_5pct": 0.9966706046611534,
+   "tolerance_mean": 0.015,
+   "tolerance_fraction": 0.95,
+   "passed": true
+  },
+  "d_rk_phi": {
+   "n": 944,
+   "mean_abs": 0.004796065339657944,
+   "max_abs": 0.009856900920080847,
+   "tolerance_mean": 0.01,
+   "tolerance_max": 0.025,
+   "passed": true
+  },
+  "e_appendixA": {
+   "rows": 277,
+   "x_CO2": {
+    "n": 185,
+    "mean_abs": 0.019686152885136726,
+    "max_abs": 0.29007053669793836,
+    "tolerance_mean": 0.03
+   },
+   "y_H2O": {
+    "n": 188,
+    "mean_abs": 0.06539568999352796,
+    "max_abs": 0.668552806227275,
+    "tolerance_mean": 0.08
+   },
+   "excluded_near_saturation_or_range": 24,
+   "passed": true
+  },
+  "f_brine": {
+   "max_rel_identity_m0": 3.219646771412954e-15,
+   "tolerance": 1e-13,
+   "salting_out_monotone": true,
+   "passed": true
+  },
+  "passed": true
+ },
+ "MP-A5": {
+  "a_pure_water": {
+   "n": 36,
+   "mean_abs": 0.032601613791694455,
+   "max_abs": 0.17620140419724373,
+   "tolerance_mean": 0.02,
+   "tolerance_max": 0.05,
+   "passed": false
+  },
+  "b_brine": {
+   "n": 72,
+   "mean_abs": 0.024645120870162244,
+   "max_abs": 0.055936171061443885,
+   "tolerance_mean": 0.03,
+   "tolerance_max": 0.06,
+   "by_molality": {
+    "m=1": {
+     "n": 24,
+     "mean_abs": 0.02724511298753017,
+     "max_abs": 0.055936171061443885
+    },
+    "m=3": {
+     "n": 24,
+     "mean_abs": 0.025512698710804704,
+     "max_abs": 0.0498666826206462
+    },
+    "m=5": {
+     "n": 24,
+     "mean_abs": 0.021177550912151857,
+     "max_abs": 0.048342789133977604
+    }
+   },
+   "passed": true
+  },
+  "c_brine_298K": {
+   "n": 24,
+   "mean_abs": 0.053296135150131076,
+   "max_abs": 0.17380657390819998,
+   "extend_brine_range_to_298K_if_max_le": 0.06,
+   "extend": false
+  },
+  "out_of_range_398_423K": {
+   "n": 64,
+   "mean_abs": 0.14742290070884015,
+   "max_abs": 0.7386088351129068
+  },
+  "a_supplement_10_200bar": {
+   "n": 32,
+   "mean_abs": 0.028210506253188643,
+   "max_abs": 0.04681456665193373
+  },
+  "supplement_vs_measured_table4": {
+   "pure_water": {
+    "n": 6,
+    "mean_abs": 0.025889926507979815,
+    "max_abs": 0.07017652100213834
+   },
+   "brine": {
+    "n": 31,
+    "mean_abs": 0.01965808157697835,
+    "max_abs": 0.07341761085858778
+   },
+   "source_reports_AAD": {
+    "pure_water": 0.005,
+    "brine": 0.02
+   },
+   "note": "the source's AADs are against its full fitting data set (IUPAC + Table 4)"
+  },
+  "d_water_content": {
+   "n": 220,
+   "mean_abs": 0.0038952414724757758,
+   "max_abs": 0.008927757447264817,
+   "tolerance_max": 0.03,
+   "passed": true,
+   "2_to_9_bar": {
+    "n": 32,
+    "mean_abs": 0.006687141998017312,
+    "max_abs": 0.019769524140933248
+   },
+   "out_of_sample_398_423K": {
+    "n": 110,
+    "mean_abs": 0.04879694099153852,
+    "max_abs": 0.1451010682678595
+   }
+  },
+  "passed": false
+ },
+ "MP-A6": {
+  "CO2 X_l m=0": {
+   "max_rel_dp": 7.1452522410958215e-09,
+   "max_rel_dT": 3.380952062857729e-08
+  },
+  "CO2 X_g^w m=0": {
+   "max_rel_dp": 4.2004612571576006e-08,
+   "max_rel_dT": 2.161306868111197e-08
+  },
+  "H2 X_l m=0": {
+   "max_rel_dp": 2.9401207236819396e-09,
+   "max_rel_dT": 8.404544315422822e-08
+  },
+  "H2 X_g^w m=0": {
+   "max_rel_dp": 4.3290907204874657e-10,
+   "max_rel_dT": 1.3958686760316556e-10
+  },
+  "brine density m=0": {
+   "max_rel_dp": 2.3607749253605532e-07,
+   "max_rel_dT": 2.6838861570850595e-09
+  },
+  "brine viscosity m=0": {
+   "max_rel_dp": 2.3111559961401362e-07,
+   "max_rel_dT": 1.227831591083687e-10
+  },
+  "CO2 X_l m=2": {
+   "max_rel_dp": 6.113784749416497e-09,
+   "max_rel_dT": 5.289475172289694e-07
+  },
+  "CO2 X_g^w m=2": {
+   "max_rel_dp": 1.4240746249034475e-07,
+   "max_rel_dT": 2.2389841150448394e-08
+  },
+  "H2 X_l m=2": {
+   "max_rel_dp": 3.045886513937844e-09,
+   "max_rel_dT": 6.199046070624046e-07
+  },
+  "H2 X_g^w m=2": {
+   "max_rel_dp": 4.09426278542685e-10,
+   "max_rel_dT": 1.307846937111856e-10
+  },
+  "brine density m=2": {
+   "max_rel_dp": 1.7795046443878106e-07,
+   "max_rel_dT": 3.29376492557409e-09
+  },
+  "brine viscosity m=2": {
+   "max_rel_dp": 1.7433235351713832e-07,
+   "max_rel_dT": 1.6975159940924082e-10
+  },
+  "worst": 6.199046070624046e-07,
+  "tolerance": 1e-06,
+  "passed": true
+ },
+ "MP-A7": {
+  "CO2": {
+   "balance": 1.6653345369377348e-16,
+   "sum_x": 2.220446049250313e-16,
+   "salt_ratio": 4.440892098500626e-16,
+   "threshold": 0.0,
+   "saturation_in_0_1": true,
+   "passed": true
+  },
+  "H2": {
+   "balance": 1.6653345369377348e-16,
+   "sum_x": 2.220446049250313e-16,
+   "salt_ratio": 4.440892098500626e-16,
+   "threshold": 0.0,
+   "saturation_in_0_1": true,
+   "passed": true
+  },
+  "tolerance": 1e-12,
+  "passed": true
+ },
+ "MP-A9": {
+  "CO2": {
+   "max_y_H2O": 0.9927321760003947,
+   "density": {
+    "n": 1790,
+    "mean_abs": 0.03194043375092849,
+    "max_abs": 0.5873189734480413,
+    "fraction_above_1pct": 0.5804469273743017,
+    "largest_p_with_effect_above_1pct_Pa": 60000000.0,
+    "p_ge_5MPa": {
+     "n": 683,
+     "mean_abs": 0.011141159078218416,
+     "max_abs": 0.02535536360843238
+    }
+   },
+   "viscosity": {
+    "n": 1790,
+    "mean_abs": 0.014883214399619723,
+    "max_abs": 0.32656356072641923,
+    "fraction_above_1pct": 0.3743016759776536,
+    "largest_p_with_effect_above_1pct_Pa": 60000000.0,
+    "p_ge_5MPa": {
+     "n": 683,
+     "mean_abs": 0.010461846583380468,
+     "max_abs": 0.036904121398554035
+    }
+   }
+  },
+  "H2": {
+   "max_y_H2O": 0.5197604650846284,
+   "density": {
+    "n": 1800,
+    "mean_abs": 0.29080498613674977,
+    "max_abs": 4.127667263541532,
+    "fraction_above_1pct": 0.8938888888888888,
+    "largest_p_with_effect_above_1pct_Pa": 20000000.0,
+    "p_ge_5MPa": {
+     "n": 540,
+     "mean_abs": 0.030153121651097067,
+     "max_abs": 0.1610366217460777
+    }
+   },
+   "viscosity": {
+    "n": 1800,
+    "mean_abs": 0.03878276053409892,
+    "max_abs": 0.2226490170102795,
+    "fraction_above_1pct": 0.6072222222222222,
+    "largest_p_with_effect_above_1pct_Pa": 18498294.554434672,
+    "p_ge_5MPa": {
+     "n": 540,
+     "mean_abs": 0.005940304683103184,
+     "max_abs": 0.0324081661952389
+    }
+   }
+  },
+  "neglect_accepted": false,
+  "mixing_rule_checks": {
+   "y0_equals_pure_gas": 0.0,
+   "y1_equals_ideal_vapour_density": 2.220446049250313e-16,
+   "wilke_identical_components": 2.220446049250313e-16,
+   "tolerance": 1e-14,
+   "passed": true
+  },
+  "passed": true,
+  "note": "effects reported; neglect accepted only if all \u2264 1 % (\u00a78 MP-A9)"
+ }
+}

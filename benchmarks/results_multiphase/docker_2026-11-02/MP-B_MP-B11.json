@@ -1,0 +1,8 @@
+{
+ "MP-B11": {
+  "criterion": "relative differences ≤ 1e-10",
+  "mirror": 4.657385588302532e-14,
+  "mpi2": 6.522560269672795e-14,
+  "passed": true
+ }
+}

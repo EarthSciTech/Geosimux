@@ -1,0 +1,42 @@
+# SYNTHETIC verification material. Round numbers chosen for numerical coverage.
+# These values do NOT describe any real rock and must never be cited as such.
+schema_version: 1
+material_id: synthetic_verification_L1
+description: Synthetic poro-thermo-elastic solid with Norton-Perzyna creep (level L1).
+synthetic: true
+sign_convention: tension_positive
+provenance:
+  source: synthetic, for verification only
+elastic:
+  K_d: 10 GPa
+  G: 6 GPa
+density:
+  rho_s: 2600 kg/m^3
+poro:
+  K_s: 40 GPa            # gives alpha = 1 - K_d/K_s = 0.75
+  phi0: 0.10
+  alpha_in: 1.0
+  permeability:
+    law: kozeny_carman
+    k0: 1e-19 m^2
+fluid:
+  K_f: 2.2 GPa
+  rho_f0: 1000 kg/m^3
+  mu_f0: 1e-3 Pa s
+  beta_f: 2e-4 1/K
+  c_f: 4180 J/(kg K)
+  lambda_f: 0.6 W/(m K)
+thermal:
+  beta_s: 3e-5 1/K       # volumetric
+  c_s: 900 J/(kg K)
+  lambda_s: 2.0 W/(m K)
+  T0: 20 degC
+constitutive:
+  level: L1
+  creep:
+    A: 1e-14 1/s          # gives ~2.7e-10 1/s at q = 30 MPa: slow, realistic-order creep
+    n: 3
+    sigma_t: 0 MPa
+    Q: 50 kJ/mol
+  volumetric:
+    form: none

@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "B-35",
+  "title": "Steady heat advection\u2013diffusion through a 3D column (C8, SUPG)",
+  "metric": "SUPG observed order (finest pair) vs the exact profile",
+  "value": 1.952676597173096,
+  "tolerance": 1.8,
+  "passed": true,
+  "details": {
+    "galerkin_vs_discrete_1d_reference": 6.821210263296962e-14,
+    "supg_errors_n20_40_80": [
+      0.051941815053754684,
+      0.014669258597962198,
+      0.0037896049330072403
+    ],
+    "supg_orders": [
+      1.8241004710991313,
+      1.952676597173096
+    ],
+    "registered_first_run_errors": {
+      "supg_element_pe_1": 0.12586750126098992,
+      "galerkin_element_pe_0.5": 0.03454610672647505
+    }
+  },
+  "duration_s": 14.599409920003382
+}

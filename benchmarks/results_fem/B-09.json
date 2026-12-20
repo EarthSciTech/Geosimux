@@ -1,0 +1,47 @@
+{
+  "benchmark_id": "B-09",
+  "title": "Mandel's problem, rigid frictionless plate, monolithic P2\u2013P1 (hard gate M2)",
+  "metric": "max |p \u2212 p_ex|/p\u2080 over five times",
+  "value": 0.0018927602628811798,
+  "tolerance": 0.01,
+  "passed": true,
+  "details": {
+    "errors_by_ct_over_a2": {
+      "0.01": 0.0008510731742602773,
+      "0.05": 0.0009429869960706035,
+      "0.1": 0.0005111091922901008,
+      "0.5": 0.0018927602628811798,
+      "1.0": 0.0014079474976977896
+    },
+    "second_reference": "reduced 1D system, exact in time, 2000 linear elements",
+    "reduced_vs_series_by_ct_over_a2": {
+      "0.01": 8.031259606688664e-07,
+      "0.05": 1.6607829719385003e-07,
+      "0.1": 8.343087447352114e-08,
+      "0.5": 3.5264900803317266e-08,
+      "1.0": 2.0166409433097046e-08
+    },
+    "fem_vs_reduced_by_ct_over_a2": {
+      "0.01": 0.0008507332682761785,
+      "0.05": 0.0009430019086758906,
+      "0.1": 0.0005111926231645742,
+      "0.5": 0.0018927624381542168,
+      "1.0": 0.0014079564968950875
+    },
+    "p0_Pa": 287807.43066457356,
+    "c_m2_s": 1.075794621026895e-06,
+    "centre_peak_over_p0": 1.034059026080849,
+    "centre_peak_over_p0_exact": 1.0342277524041268,
+    "peak_error_over_p0": 0.00016872632327764474,
+    "mandel_cryer_effect": true,
+    "n": 32,
+    "grading": 1.0,
+    "steps_per_decade": 200,
+    "n_steps": 1003,
+    "max_residual_inf_after_superposition": 4.558387445285916e-09,
+    "B": 0.6358381502890174,
+    "nu": 0.25,
+    "nu_u": 0.3579277864992151
+  },
+  "duration_s": 58.437457540000025
+}

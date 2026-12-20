@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-D1",
+  "title": "L0 + tensile damage, uniaxial tension: exponential softening closed form",
+  "metric": "max |\u03c3 \u2212 \u03c3_ref| / f_t over every step",
+  "value": 6.239133654162288e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "kappa0": 0.0002666666666666667,
+    "kappa_f_minus_kappa0": 0.00036666666666666667,
+    "D_end": 0.9999720447810081
+  },
+  "duration_s": 0.20516564500030654
+}

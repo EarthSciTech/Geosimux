@@ -1,0 +1,50 @@
+{
+ "a_gas_absent": {
+  "max_dp_Pa": 0.0,
+  "max_du_m": 0.0,
+  "max_Sg": 0.0
+ },
+ "b_terzaghi": {
+  "n": 200,
+  "steps_per_decade": 2000,
+  "errors_by_Tv": {
+   "0.01": 0.00015090669663663387,
+   "0.05": 0.00011804793200314827,
+   "0.2": 0.00013046795489745827,
+   "0.5": 0.0002106001645126635,
+   "1.0": 0.00013606090427022833
+  },
+  "max": 0.0002106001645126635
+ },
+ "b_mandel": {
+  "n": 32,
+  "steps_per_decade": 200,
+  "errors_by_ct_over_a2": {
+   "0.01": 0.003831220280498876,
+   "0.05": 0.0016401281879060803,
+   "0.1": 0.0008496278889434195,
+   "0.5": 0.002039247117212238,
+   "1.0": 0.0015158546550738587
+  },
+  "max": 0.003831220280498876,
+  "centre_peak_over_p0": 1.0337803045264469,
+  "mandel_cryer_effect": true
+ },
+ "c_first_step": {
+  "0.01": {
+   "overshoot": 0.0,
+   "min_over_p0": 0.024992191056948356
+  },
+  "0.0001": {
+   "overshoot": 7.173245434056629e-13,
+   "min_over_p0": 0.24253562503630924
+  },
+  "1e-06": {
+   "overshoot": 8.708143352784893e-13,
+   "min_over_p0": 0.9284766908849036
+  }
+ },
+ "criteria": "(a) \u2264 10 \u00d7 Newton tolerances (1e-5 Pa, 1e-11 m); (b) Terzaghi \u2264 1e-3, Mandel \u2264 1e-2; (c) overshoot \u2264 1e-3",
+ "passed": true,
+ "note": "(a) rerun after the initial-porosity fix: unchanged (0, 0, 0); (b), (c) start from p = 0, so \u03c0_0 = 0 and the fix does not change them"
+}

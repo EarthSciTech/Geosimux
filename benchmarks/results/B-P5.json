@@ -1,0 +1,23 @@
+{
+  "benchmark_id": "B-P5",
+  "title": "EP/L1P intrinsic dissipation on compression-dominated paths",
+  "metric": "min D_int [W/m^3]",
+  "value": 0.0,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "min_dissipation": {
+      "perfect_nonassociated": 0.0,
+      "linear_hardening": 0.0,
+      "exponential_softening": 0.0,
+      "L1P_cyclic": 0.006855468749999234
+    },
+    "max_alpha_p": {
+      "perfect_nonassociated": 0.015188362107339336,
+      "linear_hardening": 0.014400313231423238,
+      "exponential_softening": 0.016095947231431807,
+      "L1P_cyclic": 0.04433756729744807
+    }
+  },
+  "duration_s": 0.8889800219994868
+}

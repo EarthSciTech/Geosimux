@@ -1,0 +1,434 @@
+{
+  "git_commit": null,
+  "versions": {
+    "python": "3.13.16",
+    "thmcreep": "0.1.0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pydantic": "2.13.5",
+    "yaml": "6.0.3"
+  },
+  "results": [
+    {
+      "benchmark_id": "B-01a",
+      "metric": "relative error \u03b3(t_end)",
+      "value": 1.0327021834282106e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-01b",
+      "metric": "relative error of Richardson-extrapolated value",
+      "value": 1.6602046733056772e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-01c",
+      "metric": "relative error of Richardson-extrapolated value",
+      "value": 3.1404943171335234e-07,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-02",
+      "metric": "observed order (finest pair)",
+      "value": 0.996909984785125,
+      "tolerance": 0.1,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-03a",
+      "metric": "relative error of Richardson-extrapolated value",
+      "value": 2.9775380720203474e-07,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-03b",
+      "metric": "relative error of Richardson-extrapolated value",
+      "value": 9.738283149905399e-08,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-03b-X",
+      "metric": "relative error of Richardson-extrapolated value",
+      "value": 9.738283149905399e-08,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-03c",
+      "metric": "max relative error of R_st,ss and \u03b3\u0307_ss",
+      "value": 3.5591511153651055e-13,
+      "tolerance": 1e-08,
+      "passed": 1.0
+    },
+    {
+      "benchmark_id": "B-03d",
+      "metric": "min s:\u0394\u03b5^cr,dev [Pa]",
+      "value": 958.0142232451435,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-03d-L2",
+      "metric": "min s:\u0394\u03b5^cr,dev [Pa]",
+      "value": 158.8755727370769,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-03d-L3",
+      "metric": "max s:\u0394\u03b5^cr,dev over the second hold of B-03a [Pa]",
+      "value": -0.13498612668795287,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-04",
+      "metric": "max relative error",
+      "value": 2.6150660715796082e-08,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-04-L2",
+      "metric": "max relative error",
+      "value": 8.32538427949616e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-04-L3",
+      "metric": "max relative error",
+      "value": 7.421815299696987e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-04-CS",
+      "metric": "max relative error",
+      "value": 2.1890197692163852e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-15",
+      "metric": "checksum identical and read-only",
+      "value": 1.0,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-18",
+      "metric": "min D_int [W/m^3]",
+      "value": 1.612397157019536,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-18-L2",
+      "metric": "min D_int [W/m^3]",
+      "value": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-18-L3",
+      "metric": "min D_int [W/m^3]",
+      "value": 5.525390561101335e-06,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-19a",
+      "metric": "relative energy imbalance, finest grid",
+      "value": 2.437376353775322e-05,
+      "tolerance": 0.0001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P1",
+      "metric": "relative error of the plateau q against the closed form",
+      "value": 6.917079217289837e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P2",
+      "metric": "max relative error of q over every step",
+      "value": 8.862982847525773e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P3",
+      "metric": "max relative error of p\u2033 and \u0394\u03b5_v^p",
+      "value": 8.065490087349326e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P4",
+      "metric": "max relative error",
+      "value": 1.4403295319326563e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P5",
+      "metric": "min D_int [W/m^3]",
+      "value": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P6",
+      "metric": "max relative difference of stress, strain and state",
+      "value": 0.0,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P7",
+      "metric": "checksum identical",
+      "value": 1.0,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D1",
+      "metric": "max |\u03c3 \u2212 \u03c3_ref| / f_t over every step",
+      "value": 6.239133654162288e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D2",
+      "metric": "relative error of h \u222b\u03c3 d\u03b5",
+      "value": 2.3514956325243476e-07,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D3",
+      "metric": "max |q \u2212 q_ref| / q\u0303_f over every step",
+      "value": 8.737614261295106e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D4",
+      "metric": "max relative error",
+      "value": 7.731157924433581e-10,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D5",
+      "metric": "min D_int [W/m^3]",
+      "value": 0.0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D6",
+      "metric": "max relative difference of stress and strain histories",
+      "value": 0.0,
+      "tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D7",
+      "metric": "relative error of \u03b3(t_end) on the finest grid",
+      "value": 0.0006914714019646915,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D8",
+      "metric": "checksum identical",
+      "value": 1.0,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D9",
+      "metric": "max |\u03c3 \u2212 \u03c3_ref| / f_t over every step",
+      "value": 4.845787771046162e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D10",
+      "metric": "max relative error",
+      "value": 8.647389770076231e-11,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-D11",
+      "metric": "min D_int [W/m^3]",
+      "value": 0.0,
+      "tolerance": 0.0,
+      "passed": 1.0
+    },
+    {
+      "benchmark_id": "B-D12",
+      "metric": "max relative error",
+      "value": 1.6657417343477433e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P8",
+      "metric": "max relative error",
+      "value": 1.976903106729008e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P9",
+      "metric": "relative stress difference",
+      "value": 1.5839835087476275e-16,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-M1",
+      "metric": "max |p \u2212 p_ref| / p_ref over every step",
+      "value": 2.2789452192757427e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-M2",
+      "metric": "max relative error of q on the path",
+      "value": 1.0435241187894163e-13,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-M3",
+      "metric": "max(|q/p \u2212 M|/M, |p_c \u2212 2p|/(2p)) at \u03b5_a = 20 %",
+      "value": 0.0005518918535645234,
+      "tolerance": 0.001,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-M4",
+      "metric": "max relative error",
+      "value": 3.3345720062069592e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-M5",
+      "metric": "relative difference to L0",
+      "value": 0.0,
+      "tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P10",
+      "metric": "max relative stress difference over a drained triaxial path",
+      "value": 2.5413900906739453e-12,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P11",
+      "metric": "max relative error",
+      "value": 2.2889188026625447e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P12",
+      "metric": "max relative stress difference",
+      "value": 0.0,
+      "tolerance": 1e-14,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P13",
+      "metric": "max |\u03c3_axial \u2212 \u03c3_ref| / c\u2080",
+      "value": 3.725290298461914e-15,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P14",
+      "metric": "max relative error",
+      "value": 6.656993075728283e-09,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P15",
+      "metric": "max |p \u2212 p_ref| / c\u2080 (and deviator at the cut-off)",
+      "value": 2.328306436538696e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-A1",
+      "metric": "max relative error",
+      "value": 6.661338147750939e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-A2",
+      "metric": "max relative error (von Mises limit, homogeneity)",
+      "value": 4.9615417230517355e-15,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-A3",
+      "metric": "max relative error",
+      "value": 4.151437246027713e-16,
+      "tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-A4",
+      "metric": "max relative stress difference over a drained triaxial creep path",
+      "value": 8.260142396640285e-14,
+      "tolerance": 1e-10,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-A5",
+      "metric": "max relative error",
+      "value": 6.522329558595114e-10,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-A6",
+      "metric": "relative error of the axial creep rate",
+      "value": 1.7543479709337086e-15,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-P16",
+      "metric": "max(fixed-point stress difference / 1e-10, FD error / 1e-6)",
+      "value": 0.0008661776808800223,
+      "tolerance": 1.0,
+      "passed": true
+    },
+    {
+      "benchmark_id": "B-M6",
+      "metric": "max(fixed-point stress difference / 1e-10, FD error / 1e-6)",
+      "value": 0.00038728302122220584,
+      "tolerance": 1.0,
+      "passed": true
+    }
+  ],
+  "mpi_ranks": 1
+}

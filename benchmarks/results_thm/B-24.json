@@ -1,0 +1,28 @@
+{
+  "benchmark_id": "B-24",
+  "title": "Axisymmetric hollow sphere (P2, r\u2013z plane)",
+  "metric": "observed L\u00b2 displacement order (finest pair)",
+  "value": 2.0024551061008675,
+  "tolerance": 1.9,
+  "passed": true,
+  "details": {
+    "relative_l2_errors": [
+      0.007574522053071594,
+      0.001851347300204652,
+      0.0004598340692320922,
+      0.00011476305302876008
+    ],
+    "orders": [
+      2.0325792980239665,
+      2.009390295608246,
+      2.0024551061008675
+    ],
+    "inner_hoop_relative_errors": [
+      0.026561961638924346,
+      0.008392032057206424,
+      0.0023569007662769775,
+      0.0006248216889008878
+    ]
+  },
+  "duration_s": 1.128382323000551
+}

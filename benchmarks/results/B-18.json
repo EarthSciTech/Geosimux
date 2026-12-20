@@ -1,0 +1,13 @@
+{
+  "benchmark_id": "B-18",
+  "title": "intrinsic dissipation non-negative; F.12 violations detected",
+  "metric": "min D_int [W/m^3]",
+  "value": 1.612397157019536,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "violations_admissible_case": 0,
+    "violations_constant_beta_c_case": 173
+  },
+  "duration_s": 0.009921171000314644
+}

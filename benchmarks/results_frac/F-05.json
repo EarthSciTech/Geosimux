@@ -1,0 +1,16 @@
+{
+  "benchmark_id": "F-05",
+  "title": "Steady flow along a planar fracture in a low-permeability matrix (cubic law)",
+  "metric": "relative error of the inlet/outlet flux",
+  "value": 2.4150905811939974e-12,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "q_exact_m3_s": 4.167666666666667e-06,
+    "q_out": 4.167666666676733e-06,
+    "q_in": 4.167666666676729e-06,
+    "pressure_error_rel": 5.855108611285687e-13,
+    "fracture_share_of_flux": 0.9997600575861794
+  },
+  "duration_s": 20.453613051999582
+}

@@ -1,0 +1,39 @@
+{
+ "fluid": "air",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Air",
+ "source_version": "8.1.0",
+ "coolprop_output": "phi",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "gas (dry air as a pseudo-pure fluid; Lemmon et al. 2000, doi:10.1063/1.1285884)",
+ "exclusions": "no phase boundary in the range (T > T_c = 132.5 K)",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-29T20:41:46Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 1.971645235595954e-07,
+  "p95_rel_error": 8.478230774935439e-08,
+  "worst_state_p_Pa_T_K": [
+   18943106.89532005,
+   271.9
+  ]
+ },
+ "quantity": "fugacity_coefficient",
+ "units": "-",
+ "p_axis": "log",
+ "shape": [
+  71,
+  63
+ ],
+ "p_range_Pa": [
+  10000.0,
+  20000000.0
+ ],
+ "t_range_K": [
+  268.15,
+  423.15
+ ],
+ "valid_fraction": 1.0,
+ "sha256": "6656f74f0353d45e5b95e7cc05c17c09a5712857c69e08f3804910297de0b644"
+}

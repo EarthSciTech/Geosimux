@@ -1,0 +1,42 @@
+{
+  "benchmark_id": "B-P14",
+  "title": "MC tangent, d\u03c3\u2032/dT, d\u03c3\u2032/dp_f, d\u0394\u03b5_v^in/d\u03b5 vs central differences (main, edges, apex)",
+  "metric": "max relative error",
+  "value": 6.656993075728283e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "main": {
+        "tangent": 2.9443595045417652e-09,
+        "dstress_dT": 2.3584945605832986e-11,
+        "dstress_dp": 1.885262326244216e-09,
+        "dvin_dstrain": 7.649329445061729e-10,
+        "plastic": 1.0
+      },
+      "right_edge": {
+        "tangent": 1.6749784432142899e-09,
+        "dstress_dT": 2.8118076538545143e-11,
+        "dstress_dp": 1.0538465608096206e-09,
+        "dvin_dstrain": 1.0912723887786914e-09,
+        "plastic": 1.0
+      },
+      "left_edge": {
+        "tangent": 2.0329995713320593e-09,
+        "dstress_dT": 3.735133652603247e-11,
+        "dstress_dp": 2.0363457253252025e-09,
+        "dvin_dstrain": 5.87573764791128e-10,
+        "plastic": 1.0
+      },
+      "apex": {
+        "tangent": 6.656993075728283e-09,
+        "dstress_dT": 4.575706842721378e-11,
+        "dstress_dp": 5.379075401856803e-10,
+        "dvin_dstrain": 9.422857957769849e-10,
+        "plastic": 1.0
+      }
+    },
+    "plastic_in_all_cases": true
+  },
+  "duration_s": 0.04131212299944309
+}

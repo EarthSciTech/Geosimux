@@ -1,0 +1,44 @@
+{
+  "benchmark_id": "B-P8",
+  "title": "Nonlocal plasticity (EP cone and apex, L1P): tangents vs central differences",
+  "metric": "max relative error",
+  "value": 1.976903106729008e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "EP_cone": {
+        "dstress_dstrain": 6.770375416428737e-11,
+        "dstress_dnonlocal": 1.0962202302023885e-10,
+        "dvin_dnonlocal": 5.7505729533035336e-11,
+        "dsource_dstrain": 3.186312817506437e-11,
+        "dsource_dnonlocal": 4.5638781524669086e-11,
+        "dsource_dT": 1.8411695130694304e-11,
+        "dsource_dp": 3.395852262023608e-10,
+        "plastic_or_growing": 1.0
+      },
+      "EP_apex": {
+        "dstress_dstrain": 2.606209378748621e-12,
+        "dstress_dnonlocal": 1.5080021763336623e-11,
+        "dvin_dnonlocal": 1.563712432421781e-11,
+        "dsource_dstrain": 4.142094536769625e-11,
+        "dsource_dnonlocal": 1.7240741807791045e-11,
+        "dsource_dT": 4.5388721615472035e-11,
+        "dsource_dp": 1.976903106729008e-09,
+        "plastic_or_growing": 1.0
+      },
+      "L1P_cone": {
+        "dstress_dstrain": 3.6345126103545396e-11,
+        "dstress_dnonlocal": 1.594713150943823e-10,
+        "dvin_dnonlocal": 8.456725006446839e-11,
+        "dsource_dstrain": 2.8177337369098695e-11,
+        "dsource_dnonlocal": 6.12894734700552e-11,
+        "dsource_dT": 8.249011433212777e-12,
+        "dsource_dp": 1.982626841803647e-10,
+        "plastic_or_growing": 1.0
+      }
+    },
+    "plastic_in_all_cases": true
+  },
+  "duration_s": 0.051798651999888534
+}

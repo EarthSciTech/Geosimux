@@ -1,0 +1,33 @@
+{
+ "MP-B12": {
+  "rows": [
+   {
+    "n": 8,
+    "steps": 32,
+    "max_newton": 9,
+    "seconds": 0.6124012890068116
+   },
+   {
+    "n": 16,
+    "steps": 64,
+    "max_newton": 14,
+    "seconds": 1.6000715370028047
+   },
+   {
+    "n": 32,
+    "steps": 128,
+    "max_newton": 21,
+    "seconds": 5.399411941005383
+   },
+   {
+    "n": 64,
+    "steps": 0,
+    "max_newton": null,
+    "seconds": 1.2431269200023962
+   }
+  ],
+  "newton_failures": 1,
+  "newton_limit": 25,
+  "passed": false
+ }
+}

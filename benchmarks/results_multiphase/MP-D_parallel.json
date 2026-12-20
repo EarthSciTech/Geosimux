@@ -1,0 +1,9 @@
+{
+ "check": "thermal mode 1 vs 2 ranks (MPFA sheared, mechanics, 3 steps), max diff relative to max |value|",
+ "result": {
+  "p_l": 3.547867775913183e-16,
+  "s_g": 1.2455764323373075e-12,
+  "x_l": 2.046249163528383e-14,
+  "T": 7.823976056077164e-15
+ }
+}

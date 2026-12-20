@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "B-29",
+  "title": "Cyclic non-proportional multiaxial creep (L2a + recovery) in FEM vs the driver",
+  "metric": "max relative difference (strain, \u03b3, R_st, \u03b5^cr) over points and steps",
+  "value": 2.5582449529811638e-14,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "hexahedron": {
+      "strain": 2.5582449529811638e-14,
+      "eps_cr": 2.3579919225560098e-14,
+      "gamma": 1.845562473792244e-14,
+      "R_st": 1.703041537450679e-14,
+      "gamma_final_driver": 0.004229743372412321
+    },
+    "tetrahedron": {
+      "strain": 1.6511381768244964e-14,
+      "eps_cr": 1.6559943272912433e-14,
+      "gamma": 1.5174624784514008e-14,
+      "R_st": 1.1438338684370232e-14,
+      "gamma_final_driver": 0.004229743372412321
+    }
+  },
+  "duration_s": 7.597930992000329
+}

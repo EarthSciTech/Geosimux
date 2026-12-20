@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-P1",
+  "title": "EP perfect plasticity, drained triaxial compression: Drucker\u2013Prager plateau",
+  "metric": "relative error of the plateau q against the closed form",
+  "value": 6.917079217289837e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "q_f_Pa": 26928203.2302755,
+    "q_end_Pa": 26928203.23027551,
+    "mohr_coulomb_q_Pa": 26928203.23027551,
+    "dp_vs_mc": 4.1502475303739e-16
+  },
+  "duration_s": 0.14827074200002244
+}

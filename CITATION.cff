@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use Geosimux, please cite it using these metadata."
+title: "Geosimux: a coupled thermo-hydro-mechanical finite element framework for continuous and cyclic creep in intact and fractured rock"
+type: software
+version: 2026.1.0
+license: MIT
+date-released: 2026-12-20
+authors:
+  - family-names: Rezaeyan
+    given-names: Amirsaman
+repository-code: "https://github.com/EarthSciTech/Geosimux"
+keywords:
+  - geomechanics
+  - creep
+  - poromechanics
+  - thermo-hydro-mechanical coupling
+  - finite element method
+  - FEniCSx

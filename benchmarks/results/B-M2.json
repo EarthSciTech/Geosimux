@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-M2",
+  "title": "MCC undrained triaxial: plastic states on the closed-form effective stress path",
+  "metric": "max relative error of q on the path",
+  "value": 1.0435241187894163e-13,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "plastic_steps": 399,
+    "q_over_p_end": 1.0000000000000016,
+    "cs_error": 1.5543122344752192e-15
+  },
+  "duration_s": 0.4676204259994847
+}

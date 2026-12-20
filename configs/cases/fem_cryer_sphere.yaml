@@ -1,0 +1,27 @@
+# DESIGN (3D). Cryer's sphere on a solid sphere octant.
+# Benchmark B-10: centre pressure rises above B·σ0 (Mandel-Cryer effect in 3D).
+# The executed benchmark B-10 builds the same set-up in code (verification/fem_benchmarks_3d.py);
+# a YAML-driven FEM runner does not exist yet.
+schema_version: 1
+kind: fem
+case_id: fem_cryer_sphere
+status: design
+benchmark_id: B-10
+description: Cryer's sphere, external compressive traction, drained surface, octant symmetry.
+sign_convention: tension_positive
+processes: [M, H]
+geometry: {generator: sphere_octant, radius: 1 m, mesh_size: 0.1 m, cell_type: hexahedron, mesher: structured}
+regions: [{region: domain, material: ../materials/synthetic_poroelastic.yaml}]
+discretisation: {hypothesis: three_dimensional}
+boundary_conditions:
+  - {type: roller, boundary: symmetry_x, component: x}
+  - {type: roller, boundary: symmetry_y, component: y}
+  - {type: roller, boundary: symmetry_z, component: z}
+  - type: normal_compressive_load
+    boundary: outer
+    waveform: {type: piecewise_linear, times: [0 s, 1e-3 s], values: [0 MPa, 1 MPa]}
+  - {type: pore_pressure, boundary: outer, waveform: {type: constant, value: 0 MPa}}
+initial_conditions:
+  stress: {type: uniform}
+  pore_pressure: {type: uniform, value: 0 MPa}
+time: {t_end: 30 day, dt_initial: 1e-3 s, dt_min: 1e-5 s, dt_max: 1 day, dt_after_breakpoint: 1e-3 s}

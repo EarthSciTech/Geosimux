@@ -1,0 +1,31 @@
+{
+  "benchmark_id": "B-07",
+  "title": "Transient conduction in a slab, backward Euler (Carslaw & Jaeger)",
+  "metric": "observed time order (finest pair)",
+  "value": 0.9997530011089644,
+  "tolerance": 0.1,
+  "passed": true,
+  "details": {
+    "step_counts": [
+      10,
+      20,
+      40,
+      80
+    ],
+    "relative_max_errors": [
+      0.013380963125581503,
+      0.0066945774218766015,
+      0.003347791718152848,
+      0.0016741824656037352
+    ],
+    "orders": [
+      0.9991170639169328,
+      0.9997832181336699,
+      0.9997530011089644
+    ],
+    "n_x": 400,
+    "t_star_s": 100000.00000000001,
+    "criterion": "|order \u2212 1| \u2264 0.1 and finest error \u2264 1e-2"
+  },
+  "duration_s": 0.2054076300000247
+}

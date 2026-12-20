@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-A1",
+  "title": "Transverse isotropy: isotropic limit, \u2102:\ud835\udd4a = \ud835\udd40, rotation invariance, admissibility",
+  "metric": "max relative error",
+  "value": 6.661338147750939e-16,
+  "tolerance": 1e-12,
+  "passed": true,
+  "details": {
+    "isotropic": 2.6490953233506943e-16,
+    "inverse": 6.661338147750939e-16,
+    "rotation": 2.5867100280770445e-16,
+    "rejects": true
+  },
+  "duration_s": 0.001409860999956436
+}

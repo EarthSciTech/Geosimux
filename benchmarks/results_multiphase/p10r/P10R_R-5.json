@@ -1,0 +1,9 @@
+{
+ "n": 8,
+ "steps": 21,
+ "max_newton": 22,
+ "gas_mass_kg": 40.32755124576665,
+ "MP-B7_worst": 7.282919087382536e-13,
+ "criterion": "R-5: ≤ 1e-10",
+ "passed": true
+}

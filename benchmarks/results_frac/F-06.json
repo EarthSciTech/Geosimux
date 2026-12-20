@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "F-06",
+  "title": "Fracture\u2013matrix exchange: fracture at p\u2081, 1D consolidation of the matrix (erfc)",
+  "metric": "max |p \u2212 p_ex|/p\u2081 at t_end/16, t_end/4, t_end (finest level)",
+  "value": 0.0063526685284749146,
+  "tolerance": 0.01,
+  "passed": true,
+  "details": {
+    "nz=8,nt=20": 0.02384811104380054,
+    "nz=16,nt=40": 0.011909954257310427,
+    "nz=32,nt=80": 0.0063526685284749146,
+    "c_m2_s": 0.0001075794621026895
+  },
+  "duration_s": 127.36682252000037
+}

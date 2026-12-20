@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-D3",
+  "title": "EP + dilatant damage, unconfined compression: q = (1 \u2212 D(\u03b6)) q\u0303_f",
+  "metric": "max |q \u2212 q_ref| / q\u0303_f over every step",
+  "value": 8.737614261295106e-16,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "q_tilde_f_Pa": 6928203.230275508,
+    "D_end": 0.8828199991335879,
+    "zeta_end": 0.008017297592673507
+  },
+  "duration_s": 1.3297133050000411
+}

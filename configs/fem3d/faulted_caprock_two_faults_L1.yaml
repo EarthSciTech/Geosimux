@@ -1,0 +1,69 @@
+# Two-fault section: Example 5's section (L1 caprock) with two parallel faults
+# dipping 60° through grid planes x = 130 m and x = 270 m; two cycles of pressurisation of the
+# reservoir at its left face. SYNTHETIC materials and fault parameters: a demonstration of a
+# case file with several faults, not a site model.
+name: faulted_caprock_two_faults_L1
+geometry:
+  type: faulted_section
+  x_breaks: [0.0, 130.0, 270.0, 400.0]
+  x_cells: [6, 8, 6]
+  x_grading: [3.0, 1.0, -3.0]
+  width: 20.0
+  z_breaks: [0.0, 40.0, 100.0]    # reservoir 0–40 m, caprock 40–100 m
+  z_cells: [4, 6]
+  fault_planes:
+    - {x: 130.0, z_ref: 50.0, dip: 60.0}
+    - {x: 270.0, z_ref: 50.0, dip: 60.0}
+faults:
+  - name: fault_a
+    plane: {x: 130.0, z_ref: 50.0, dip: 60.0}
+    # joint stiffnesses of the order of 10 GPa/m; tanψ < μ (non-negative dissipation)
+    law: {kn: 1.0e10, kt: 5.0e9, friction: 0.6, cohesion: 0.0, tan_dilation: 0.05,
+          max_dilation_slip: 1.0e-3, biot: 1.0}
+    hydraulics: {a0: 1.0e-4, a_res: 1.0e-5, hydraulic_law: identity, include_heat: false}
+  - name: fault_b
+    plane: {x: 270.0, z_ref: 50.0, dip: 60.0}
+    # joint stiffnesses of the order of 10 GPa/m; tanψ < μ (non-negative dissipation)
+    law: {kn: 1.0e10, kt: 5.0e9, friction: 0.6, cohesion: 0.0, tan_dilation: 0.05,
+          max_dilation_slip: 1.0e-3, biot: 1.0}
+    hydraulics: {a0: 1.0e-4, a_res: 1.0e-5, hydraulic_law: identity, include_heat: false}
+layers:
+  - {name: reservoir, material: ../materials/synthetic_reservoir.yaml, z_max: 40.0}
+  - {name: caprock, material: ../materials/synthetic_caprock_L1.yaml, z_min: 40.0}
+settings: {fields: [M, H], gravity: [0.0, 0.0, -9.81], inactive_temperature: 323.15}
+initial:
+  stress: {type: geostatic, z_surface: 100.0, overburden_load: 25.0e6, K0: 0.60}   # as Example 6: the faults can reactivate
+  pressure: {type: hydrostatic, p_surface: 10.0e6}
+  temperature: {type: uniform, value: 323.15}   # = inactive_temperature (isothermal case)
+boundaries:
+  left: {plane: [0, 0.0]}
+  right: {plane: [0, 400.0]}
+  front: {plane: [1, 0.0]}
+  back: {plane: [1, 20.0]}
+  bottom: {plane: [2, 0.0]}
+  top: {plane: [2, 100.0]}
+  left_reservoir: {plane: [0, 0.0], z_range: [0.0, 40.0]}
+  right_reservoir: {plane: [0, 400.0], z_range: [0.0, 40.0]}
+conditions:
+  - {boundary: left, type: roller, component: x}
+  - {boundary: right, type: roller, component: x}
+  - {boundary: front, type: roller, component: y}
+  - {boundary: back, type: roller, component: y}
+  - {boundary: bottom, type: roller, component: z}
+  - {boundary: top, type: normal_load, value: initial}
+  - {boundary: right_reservoir, type: pressure, value: initial}
+  - boundary: left_reservoir
+    type: pressure
+    value: initial
+    # 2 cycles of 20 days: 1 d ramp to +7 MPa, 9 d hold, 1 d ramp down, 9 d hold
+    increment:
+      type: piecewise
+      times: [0, 86400, 864000, 950400, 1728000, 1814400, 2592000, 2678400, 3456000]
+      values: [0, 7.0e6, 7.0e6, 0, 0, 7.0e6, 7.0e6, 0, 0]
+time: {t_end: 3.456e6, dt_initial: 600.0, dt_min: 1.0, dt_max: 172800.0, max_dgamma: 1.0e-3,
+       dt_after_breakpoint: 3600.0}
+output: {fields: true, every: 10}
+probes:
+  - {name: slip_fault_a_m, type: fault_point, fault: fault_a, field: slip, point: [130.0, 10.0, 50.0]}
+  - {name: slip_fault_b_m, type: fault_point, fault: fault_b, field: slip, point: [270.0, 10.0, 50.0]}
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}

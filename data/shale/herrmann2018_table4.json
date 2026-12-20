@@ -1,0 +1,28 @@
+{
+ "source": "Herrmann, J., Rybacki, E., Sone, H., Dresen, G. (2018). Deformation Experiments on Bowland and Posidonia Shale - Part I: Strength and Young's Modulus at Ambient and In Situ pc-T Conditions. Rock Mech Rock Eng 51: 3645-3666, Tables 2, 4 and 5",
+ "doi": "10.1007/s00603-018-1572-4",
+ "doi_verified": "from the PDF header (ref/papers/s00603-018-1572-4.pdf)",
+ "transcribed": "2026-11-08 from the PDF text layer",
+ "notes": "loading perpendicular to bedding; sigma_TCS is the peak differential stress (sigma_UCS at pc = 0.1 MPa, 20 C); HAR = Posidonia (Harderode), BOS_OC = upper Bowland outcrop",
+ "columns": ["sample", "pc_MPa", "T_C", "strain_rate_per_s", "sigma_TCS_MPa", "E_GPa"],
+ "table4": [
+  ["HAR", 0.1, 20, 5e-4, 75, 6],
+  ["HAR", 50, 100, 5e-4, 165, 9],
+  ["HAR", 75, 100, 5e-4, 214, 10],
+  ["HAR", 100, 100, 5e-4, 222, 10],
+  ["HAR", 50, 75, 5e-4, 202, 11],
+  ["HAR", 50, 125, 5e-4, 178, 10],
+  ["HAR", 50, 100, 5e-5, 189, 10],
+  ["HAR", 50, 100, 5e-6, 175, 9],
+  ["BOS_OC", 0.1, 20, 5e-4, 156, 11],
+  ["BOS_OC", 50, 100, 5e-4, 284, 14],
+  ["BOS_OC", 75, 100, 5e-4, 335, 15],
+  ["BOS_OC", 100, 100, 5e-4, 352, 15],
+  ["BOS_OC", 50, 75, 5e-4, 282, 14],
+  ["BOS_OC", 50, 125, 5e-4, 271, 13],
+  ["BOS_OC", 50, 100, 5e-5, 289, 13],
+  ["BOS_OC", 50, 100, 5e-6, 285, 14]
+ ],
+ "table5_internal_friction": {"BOS_OC": 0.44, "HAR": 0.39},
+ "text_internal_friction": "the coefficient of internal friction for both shales is about 0.42 +- 0.03 (abstract)"
+}

@@ -1,0 +1,1160 @@
+{
+  "spycher_pruess_ennisking_2003": {
+    "citation": "Spycher N., Pruess K., Ennis-King J. (2003) Geochim. Cosmochim. Acta 67(16), 3015-3031 (journal pages as printed on PDF pages: 3022 = PDF p.8, 3024 = p.10, 3025 = p.11, 3030-3031 = p.16-17)",
+    "equations": {
+      "eq11": "A = K^0_H2O / (phi_H2O * P_tot) * exp( (P - P^0) * Vbar_H2O / (R*T) )",
+      "eq12": "B = phi_CO2 * P_tot / (55.508 * K^0_CO2(g)) * exp( -(P - P^0) * Vbar_CO2 / (R*T) )",
+      "eq13": "y_H2O = (1 - B) / (1/A - B)",
+      "eq14": "x_CO2 = B * (1 - y_H2O)"
+    },
+    "eq_context_notes": [
+      "Text after Eq.13: 'This equation simplifies to y_H2O = A if the term B is neglected (which corresponds to the assumption of unit water activity...)'.",
+      "Text after Eq.14: approximations x_CO2 = B possible, 'In our case, however, the full forms of Eqn. 13 and 14 are used.' Solved without iterations.",
+      "Eq.3 (PDF p.7): K(T,P) = K^0(T,P^0) exp((P - P^0) Vbar_i / (R T)); P^0 is a reference pressure 'here taken as 1 bar (and H2O saturation pressure above 100 deg C)'. Vbar_i is the average partial molar volume of the pure condensed component i over the pressure interval P^0 to P.",
+      "Footnote 1 (PDF p.7): fugacity f represents f/f^0 with f^0 = 1 bar; activity on mole fraction scale for water and molality scale for aqueous CO2."
+    ],
+    "K0_CO2_switch_gas_to_liquid": {
+      "text_as_printed": "The method implemented here uses K^0_CO2(l) in place of K^0_CO2(g) when both the following conditions are met: (1) temperature is below 31 deg C (rounded-off value of the critical temperature of pure CO2) and (2) the calculated volume of the compressed gas phase (Appendix B) is < 94 cm^3/mol (rounded-off value of the critical volume of pure CO2).",
+      "T_below_degC": 31,
+      "V_below_cm3_per_mol": 94,
+      "logic": "both conditions (AND)"
+    },
+    "table1_redlich_kwong_parameters": {
+      "caption_note": "Fitted Redlich-Kwong parameters for Eqn. B1 to B7. Values of b_H2O and a_H2O-CO2 derived assuming infinite dilution of H2O in the compressed gas phase (y_H2O = 0, y_CO2 = 1 in mixing rules; a value for a_H2O is not needed). Uncertainty = 95% confidence interval.",
+      "a_CO2": {
+        "expression": "7.54 x 10^7 - 4.13 x 10^4 x T(K)",
+        "k0": 7.54e7,
+        "k1": -4.13e4,
+        "T_unit": "K",
+        "fitted_T_range_K": [283, 380],
+        "units": "bar cm^6 K^0.5 mol^-2",
+        "tabulated_uncertainty": "+/-0.01 x 10^7",
+        "tabulated_values_by_T_degC": {
+          "15": 6.35e7,
+          "25": 6.31e7,
+          "50": 6.21e7,
+          "75": 6.10e7,
+          "100": 6.00e7
+        }
+      },
+      "b_CO2": {
+        "value": 27.80,
+        "uncertainty": 0.01,
+        "units": "cm^3/mol"
+      },
+      "b_H2O": {
+        "value": 18.18,
+        "uncertainty": 1.05,
+        "units": "cm^3/mol"
+      },
+      "a_H2O_CO2": {
+        "value": 7.89e7,
+        "uncertainty": 0.08e7,
+        "units": "bar cm^6 K^0.5 mol^-2"
+      }
+    },
+    "table2": {
+      "caption": "Equilibrium constants (K^0) and average partial molar volumes as defined through Eqn. 1 to 3, and regression parameters for log(K^0)_{T,1 bar} = a + bT + cT^2 + dT^3 with temperature in deg C.",
+      "log_K0_T_1bar_columns_degC": [
+        "15",
+        "25",
+        "31",
+        "40",
+        "50",
+        "75",
+        "100"
+      ],
+      "H2O": {
+        "log_K0": {
+          "15": -1.768,
+          "25": -1.499,
+          "31": -1.348,
+          "40": -1.133,
+          "50": -0.910,
+          "75": -0.417,
+          "100": -0.006
+        },
+        "Vbar_cm3_per_mol": 18.1,
+        "Vbar_footnote_a": "Average of values (between 17.5 and 18.9) in the range T = 280 to 380 K and P = 1 to 601 bar at 10-K and 10-bar increments.",
+        "reference": "Harvey et al. (2003)"
+      },
+      "CO2_g_this_study": {
+        "log_K0": {
+          "15": 1.372,
+          "25": 1.481,
+          "31": 1.541,
+          "40": 1.623,
+          "50": 1.705,
+          "75": 1.861,
+          "100": 1.948
+        },
+        "log_K0_uncertainty": {
+          "15": 0.01,
+          "25": 0.01,
+          "31": 0.01,
+          "40": 0.01,
+          "50": 0.02,
+          "75": 0.02,
+          "100": 0.03
+        },
+        "Vbar_cm3_per_mol": 32.6,
+        "Vbar_uncertainty": 1.3
+      },
+      "CO2_l_this_study": {
+        "log_K0": {
+          "15": 1.362,
+          "25": 1.477,
+          "31": 1.541,
+          "40": null,
+          "50": null,
+          "75": null,
+          "100": null
+        },
+        "log_K0_uncertainty": {
+          "15": 0.02,
+          "25": 0.02,
+          "31": 0.03,
+          "40": null,
+          "50": null,
+          "75": null,
+          "100": null
+        },
+        "footnote_c_on_15_25_31": "At these temperatures, the fitted solubility data reflect a liquid CO2-rich phase.",
+        "Vbar_cm3_per_mol": 32.6
+      },
+      "regression_coefficients": {
+        "form": "log(K^0)_{T,1 bar} = a + b*T + c*T^2 + d*T^3, T in deg C",
+        "H2O": {
+          "a": -2.209,
+          "b": 3.097e-2,
+          "c": -1.098e-4,
+          "d": 2.048e-7,
+          "fitted_T_range_degC": [10, 110]
+        },
+        "CO2_g": {
+          "a": 1.189,
+          "b": 1.304e-2,
+          "c": -5.446e-5,
+          "d": 0.0,
+          "fitted_T_range_degC": [12, 110]
+        },
+        "CO2_l": {
+          "a": 1.169,
+          "b": 1.368e-2,
+          "c": -5.380e-5,
+          "d": 0.0,
+          "fitted_T_range_degC": [12, 31]
+        }
+      }
+    },
+    "appendix_B": {
+      "B1": "P = (R*T / (V - b)) - (a / (T^0.5 * V * (V + b)))",
+      "B2": "a = k_0 + k_1*T",
+      "B3": "a_mix = sum_{i=1}^{n} sum_{j=1}^{n} y_i*y_j*a_ij",
+      "B4": "b_mix = sum_{i=1}^{n} y_i*b_i",
+      "B5": "a_mix = y_H2O^2*a_H2O + 2*y_H2O*y_CO2*a_H2O-CO2 + y_CO2^2*a_CO2",
+      "B6": "b_mix = y_H2O*b_H2O + y_CO2*b_CO2",
+      "B7": "ln(phi_k) = ln(V/(V - b_mix)) + (b_k/(V - b_mix)) - ( 2*sum_{i=1}^{n} y_i*a_ik / (R*T^1.5*b_mix) ) * ln((V + b_mix)/V) + ( a_mix*b_k / (R*T^1.5*b_mix^2) ) * [ ln((V + b)/V) - (b_mix/(V + b_mix)) ] - ln(P*V/(R*T))",
+      "B8": "V^3 - V^2*(R*T/P) - V*(R*T*b/P - a/(P*T^0.5) + b^2) - (a*b/(P*T^0.5)) = 0",
+      "B9": "w_1 = P*(V_gas - V_liquid)",
+      "B10": "w_2 = R*T*ln((V_gas - b)/(V_liquid - b)) + (a/(T^0.5*b)) * ln( ((V_gas + b)*V_liquid) / ((V_liquid + b)*V_gas) )",
+      "B8_solution_method": "solved directly using the method of Nickalls (1993)",
+      "root_selection_rule_as_printed": "The volume of the gas phase, V_gas, is always given by the maximum root of Eqn. B8 (Fig. B1). The minimum root always provides the volume of the liquid phase, V_liquid. ... For any pressure and temperature, the volume of the stable phase is then computed according to the following criteria: if (w_2 - w_1) > 0, then V is taken as the maximum root of Eqn. B8, and if (w_2 - w_1) < 0, then V is taken as the minimum root. If (w_2 - w_1) = 0, two phases are stable and, therefore, both roots provide a correct answer (in such case, we use the maximum root). Once the volume of the compressed gas phase is computed, it is substituted directly into Eqn. B7 to compute fugacity coefficients.",
+      "root_selection_rule": {
+        "w2_minus_w1_gt_0": "max root",
+        "w2_minus_w1_lt_0": "min root",
+        "w2_minus_w1_eq_0": "max root (both phases stable)"
+      },
+      "infinite_dilution_simplification": "If y_H2O = 0 and y_CO2 = 1 in the mixing rules in Eqn. B3 to B7, a_mix and b_mix in Eqn. B5 and B6 simplify to a_CO2 and b_CO2; phi_H2O and phi_CO2 computed in a direct, noniterative manner; a_ik and b_k (i.e., a_H2O-CO2 and b_H2O) used in Eqn. B7 for H2O fugacity coefficient; a_H2O not needed.",
+      "B1_text": "V is the volume of the compressed gas phase at pressure P and temperature T, and R the is gas constant [sic]. a and b: measures of intermolecular attraction and repulsion."
+    },
+    "gas_constant_R": {
+      "numeric_value_stated": null,
+      "statement": "Only stated as 'R the is gas constant' (Appendix B, under Eq. B1). No numerical value of R found in this paper."
+    },
+    "units": {
+      "P": "bar (P^0 = 1 bar; Table 1 a units bar cm^6 K^0.5 mol^-2)",
+      "V": "cm^3/mol (b in cm^3/mol; switching criterion 94 cm^3/mol)",
+      "T": "K in EOS (a_CO2 given as function of T(K); units include K^0.5); deg C in Table 2 log K regressions",
+      "note": "Units of P, V, T for Eqs. 11-14 and B1-B10 are not stated explicitly next to those equations; they are inferred from the units of the Table 1 parameters and the Table 2 caption."
+    }
+  },
+  "spycher_pruess_2005": {
+    "citation": "Spycher N., Pruess K. (2005) Geochim. Cosmochim. Acta 69(13), 3309-3320 (PDF p.2 = journal 3310)",
+    "equations": {
+      "eq1": "y_H2O = K^0_H2O * a_H2O / (Phi_H2O * P_tot) * exp( (P - P^0)*Vbar_H2O / (R*T) )",
+      "eq2": "x_CO2 = Phi_CO2 * (1 - y_H2O) * P_tot / (55.508 * gamma'_x * K^0_CO2(g)) * exp( -(P - P^0)*Vbar_CO2 / (R*T) )",
+      "eq3": "A = K^0_H2O / (Phi_H2O * P_tot) * exp( (P - P^0)*Vbar_H2O / (R*T) )",
+      "eq4": "B = Phi_CO2 * P_tot / (55.508 * gamma'_x * K^0_CO2(g)) * exp( -(P - P^0)*Vbar_CO2 / (R*T) )",
+      "eq5": "y_H2O = A*(1 - x_CO2 - x_salt)",
+      "eq6": "y_H2O = (1 - B - x_salt) / (1/A - B)",
+      "eq7": "x_CO2 = B*(1 - y_H2O)",
+      "eq8": "x_salt = nu*m_salt / (55.508 + nu*m_salt + m_CO2(aq))",
+      "eq9": "m_CO2 = x_CO2*(nu*m_salt + 55.508) / (1 - x_CO2)",
+      "eq10": "m_CO2 = x_CO2*55.508 / x_H2O",
+      "eq11": "y_H2O = (1 - B)*55.508 / ( (1/A - B)*(nu*m_salt + 55.508) + nu*m_salt*B )"
+    },
+    "definitions_as_printed": [
+      "K^0 is the thermodynamic equilibrium constant for each component at temperature T and reference pressure P^0 = 1 bar, for reactions H2O(l) <-> H2O(g) and CO2(aq) <-> CO2(g,l). P is total pressure, Vbar the average partial molar volume of each pure condensed phase over the pressure range P^0-P, Phi the fugacity coefficient of each component in the CO2-rich (compressed gas) phase, and R is the gas constant.",
+      "a_H2O: activity of liquid water; gamma'_x: activity coefficient for aqueous CO2 on a mole fraction scale, unity when no salts present (gamma'_x -> 1 as x_salt -> 0).",
+      "x_salt: mole fraction of the dissolved salt on a fully ionized basis and including dissolved CO2. m: molality; nu: stoichiometric number of ions in the dissolved salt (2 for NaCl, 3 for CaCl2, etc.).",
+      "Parameters and equations for computing K^0 and Phi, and values of Vbar, were reported in Spycher et al. (2003) and are unchanged.",
+      "Eqs (7) and (11) can be solved without iteration (for gamma'_x independent of x_CO2)."
+    ],
+    "gas_constant_R": {
+      "numeric_value_stated": null,
+      "statement": "'R is the gas constant' (PDF p.2); no numerical value found in this paper."
+    },
+    "duan_sun_gamma_star_procedure_as_printed": "Their activity coefficient formulation yields the quantity gamma* = m_o/m, where m_o is the CO2 molality in pure water and m the molality in saline water (at the same given P and T). ... Their activity coefficient formulation can thus be implemented with our solubility model by first applying our correlations for pure water (setting x_salt = 0 and gamma'_x = 1) to determine m_o, then computing the CO2 solubility in saline solutions as m = m_o/gamma*. The composition of the gas phase is then determined directly from Eqn (5) after converting the salt and aqueous CO2 molalities to mole fractions (Eqn. 8 and 10).",
+    "duan_sun_gamma_star_procedure_steps": [
+      "1. Solve pure-water model (x_salt = 0, gamma'_x = 1) -> m_o (CO2 molality in pure water) at P, T.",
+      "2. Compute gamma* from Eq. A-4.",
+      "3. m = m_o / gamma*.",
+      "4. Convert salt and aqueous CO2 molalities to mole fractions (Eqs. 8 and 10); y_H2O from Eq. (5)."
+    ],
+    "eqA4": "ln(gamma*) = 2*lambda*(m_Na + m_K + 2*m_Ca + 2*m_Mg) + xi*m_Cl*(m_Na + m_K + m_Ca + m_Mg) - 0.07*m_SO4",
+    "eqA4_SO4_coefficient": -0.07,
+    "lambda": {
+      "expression": "lambda = -0.411370585 + 6.07632013e-4*T + 97.5347708/T - 0.0237622469*P/T + 0.0170656236*P/(630 - T) + 1.41335834e-5*T*ln(P)",
+      "c1_const": -0.411370585,
+      "c2_T": 6.07632013e-4,
+      "c3_over_T": 97.5347708,
+      "c4_P_over_T": -0.0237622469,
+      "c5_P_over_630_minus_T": 0.0170656236,
+      "c6_T_lnP": 1.41335834e-5
+    },
+    "xi": {
+      "expression": "xi = 3.36389723e-4 - 1.98298980e-5*T + 2.12220830e-3*P/T - 5.24873303e-3*P/(630 - T)",
+      "c1_const": 3.36389723e-4,
+      "c2_T": -1.98298980e-5,
+      "c4_P_over_T": 2.12220830e-3,
+      "c5_P_over_630_minus_T": -5.24873303e-3
+    },
+    "lambda_xi_units_ranges_as_printed": "T is temperature in degrees Kelvin (ranging from 273 to 533 K), P is pressure in bar (ranging from 0 to 2000 bar), m are molalities (for ionic strength ranging from 0 to 4.3 m, but up to ~6 m NaCl and 4 m CaCl2 in our P-T range of interest).",
+    "T_range_K": [273, 533],
+    "P_range_bar": [0, 2000],
+    "eqA5": "gamma* = m^0_CO2 / m_CO2  (m^0_CO2: aqueous CO2 molality in pure water at P and T; m_CO2: aqueous CO2 molality in saline solution at same P and T)"
+  },
+  "batzle_wang_1992": {
+    "citation": "Batzle M., Wang Z. (1992) Geophysics 57(11), 1396-1408 (scanned; Eq. 27 on journal p.1403 = PDF p.8; Eq. 32 on p.1405 = PDF p.10)",
+    "eq27a": "rho_W = 1 + 1e-6*(-80*T - 3.3*T^2 + 0.00175*T^3 + 489*P - 2*T*P + 0.016*T^2*P - 1.3e-5*T^3*P - 0.333*P^2 - 0.002*T*P^2)",
+    "eq27a_coefficients": {
+      "prefactor": 1e-6,
+      "T": -80,
+      "T^2": -3.3,
+      "T^3": 0.00175,
+      "P": 489,
+      "TP": -2,
+      "T^2P": 0.016,
+      "T^3P": -1.3e-5,
+      "P^2": -0.333,
+      "TP^2": -0.002
+    },
+    "eq27b": "rho_B = rho_W + S*{0.668 + 0.44*S + 1e-6*[300*P - 2400*P*S + T*(80 + 3*T - 3300*S - 13*P + 47*P*S)]}",
+    "eq27b_coefficients": {
+      "const": 0.668,
+      "S": 0.44,
+      "prefactor": 1e-6,
+      "P": 300,
+      "PS": -2400,
+      "T*(const)": 80,
+      "T*T": 3,
+      "T*S": -3300,
+      "T*P": -13,
+      "T*PS": 47
+    },
+    "eq32": "eta = 0.1 + 0.333*S + (1.65 + 91.9*S^3) * exp{-[0.42*(S^0.8 - 0.17)^2 + 0.045]*T^0.8}",
+    "eq32_coefficients": {
+      "c0": 0.1,
+      "S": 0.333,
+      "A0": 1.65,
+      "A_S3": 91.9,
+      "k": 0.42,
+      "S_exp": 0.8,
+      "S_offset": 0.17,
+      "k0": 0.045,
+      "T_exp": 0.8
+    },
+    "eq32_context": "'For temperatures below about 250 deg C the viscosity can be approximated by' (Eq. 32). 'No pressure effect is considered in this approximation since even at 50 MPa the viscosity is increased only a few percent.'",
+    "units": {
+      "rho_W_rho_B": "g/cm^3 (stated after Eq. 27b)",
+      "S": "weight fraction (ppm/1000000) of sodium chloride (stated after Eq. 27b)",
+      "T": "deg C - NOT stated explicitly next to Eqs. 27 or 32; inferred from Eq. (1) text 'T_a is the absolute temperature [T_a = T(deg C) + 273.15]' and all figure axes in deg C",
+      "P": "MPa - NOT stated explicitly next to Eq. 27; the only explicit statement found is 'where P is in MPa' after Eq. (9a)/(9b); figures use MPa",
+      "eta": "centipoise - NOT stated next to Eq. 32; Fig. 15 (brine viscosity) y-axis 'VISCOSITY (centipoise)'; Eq. 12 text 'eta_1 is in centipoise' (gas), Eq. 25 text 'in centipoise' (oil)"
+    },
+    "related_text": "Eq. 27b relationship 'is limited to sodium chloride solutions and can be in considerable error when other mineral salts, particularly those producing divalent ions, are present.'"
+  },
+  "chabab_et_al_2020": {
+    "citation": "Chabab S., Theveneau P., Coquelet C., Corvisier J., Paricaud P. (2020) Int. J. Hydrogen Energy 45, 32206-32220",
+    "eq12": "ln(x_H2 / x^0_H2) = a_1*m_NaCl^2 + a_2*m_NaCl",
+    "eq13": "x^0_H2 = b_1*P*T + b_2*P/T + b_3*P + b_4*P^2",
+    "eq_units_as_printed": "In Eq. (13), the temperature T is in K and the pressure P is in bar. (m_NaCl molality; validity ranges below give molality in mol/kgw)",
+    "eq_notes": "x_H2: solubility (mole fraction) of H2 in brine at molality m_NaCl; x^0_H2: solubility of H2 in pure water at system T and P. Eq. (12) reduces to Eq. (13) when molality is 0. Reported AAD 0.5% (pure water) and 2% (brine), overall 1%.",
+    "table7": {
+      "a1": 0.018519,
+      "a2": -0.30185103,
+      "b1": 3.338844e-7,
+      "b2": 0.0363161,
+      "b3": -0.00020734,
+      "b4": -2.1301815e-9
+    },
+    "validity_ranges_as_printed": {
+      "eq13_pure_water": "273.15 < T (K) < 373.15; 1 < P (bar) < 203",
+      "eq12_NaCl_brine": "323.15 < T (K) < 373.15; 10 < P (bar) < 230; 0 < molality (mol/kgw) < 5",
+      "eq13_T_K": [273.15, 373.15],
+      "eq13_P_bar": [1, 203],
+      "eq12_T_K": [323.15, 373.15],
+      "eq12_P_bar": [10, 230],
+      "eq12_m_mol_per_kgw": [0, 5]
+    },
+    "table8_caption": "Calculated solubility (in terms of salt-free mole fraction) of H2 in water + NaCl by the e-PR-CPA model. Keys: molality (mol/kgw) -> T (K) -> P (bar).",
+    "table8": {
+      "m=0": {
+        "298.15": {
+          "5": 0.0000732,
+          "10": 0.0001463,
+          "15": 0.0002190,
+          "20": 0.0002911,
+          "25": 0.0003628,
+          "50": 0.0007144,
+          "75": 0.0010550,
+          "100": 0.0013854,
+          "200": 0.0026164,
+          "300": 0.0037247,
+          "400": 0.0047326
+        },
+        "323.15": {
+          "5": 0.0000669,
+          "10": 0.0001351,
+          "15": 0.0002029,
+          "20": 0.0002702,
+          "25": 0.0003371,
+          "50": 0.0006654,
+          "75": 0.0009839,
+          "100": 0.0012932,
+          "200": 0.0024473,
+          "300": 0.0034877,
+          "400": 0.0044335
+        },
+        "348.15": {
+          "5": 0.0000649,
+          "10": 0.0001348,
+          "15": 0.0002043,
+          "20": 0.0002733,
+          "25": 0.0003419,
+          "50": 0.0006789,
+          "75": 0.0010062,
+          "100": 0.0013242,
+          "200": 0.0025127,
+          "300": 0.0035852,
+          "400": 0.0045602
+        },
+        "373.15": {
+          "5": 0.0000619,
+          "10": 0.0001390,
+          "15": 0.0002155,
+          "20": 0.0002917,
+          "25": 0.0003674,
+          "50": 0.0007393,
+          "75": 0.0011007,
+          "100": 0.0014522,
+          "200": 0.0027674,
+          "300": 0.0039554,
+          "400": 0.0050353
+        },
+        "398.15": {
+          "5": 0.0000487,
+          "10": 0.0001385,
+          "15": 0.0002279,
+          "20": 0.0003168,
+          "25": 0.0004051,
+          "50": 0.0008395,
+          "75": 0.0012618,
+          "100": 0.0016728,
+          "200": 0.0032122,
+          "300": 0.0046038,
+          "400": 0.0058690
+        },
+        "423.15": {
+          "5": null,
+          "10": 0.0001151,
+          "15": 0.0002242,
+          "20": 0.0003326,
+          "25": 0.0004405,
+          "50": 0.0009709,
+          "75": 0.0014870,
+          "100": 0.0019894,
+          "200": 0.0038732,
+          "300": 0.0055776,
+          "400": 0.0071276
+        }
+      },
+      "m=1": {
+        "298.15": {
+          "5": 0.0000549,
+          "10": 0.0001097,
+          "15": 0.0001642,
+          "20": 0.0002183,
+          "25": 0.0002721,
+          "50": 0.0005357,
+          "75": 0.0007910,
+          "100": 0.0010387,
+          "200": 0.0019614,
+          "300": 0.0027920,
+          "400": 0.0035470
+        },
+        "323.15": {
+          "5": 0.0000506,
+          "10": 0.0001021,
+          "15": 0.0001533,
+          "20": 0.0002041,
+          "25": 0.0002547,
+          "50": 0.0005028,
+          "75": 0.0007436,
+          "100": 0.0009776,
+          "200": 0.0018525,
+          "300": 0.0026432,
+          "400": 0.0033638
+        },
+        "348.15": {
+          "5": 0.0000491,
+          "10": 0.0001017,
+          "15": 0.0001539,
+          "20": 0.0002058,
+          "25": 0.0002575,
+          "50": 0.0005112,
+          "75": 0.0007580,
+          "100": 0.0009981,
+          "200": 0.0018988,
+          "300": 0.0027159,
+          "400": 0.0034625
+        },
+        "373.15": {
+          "5": 0.0000467,
+          "10": 0.0001038,
+          "15": 0.0001606,
+          "20": 0.0002171,
+          "25": 0.0002732,
+          "50": 0.0005495,
+          "75": 0.0008186,
+          "100": 0.0010808,
+          "200": 0.0020672,
+          "300": 0.0029654,
+          "400": 0.0037883
+        },
+        "398.15": {
+          "5": 0.0000374,
+          "10": 0.0001024,
+          "15": 0.0001671,
+          "20": 0.0002315,
+          "25": 0.0002955,
+          "50": 0.0006109,
+          "75": 0.0009184,
+          "100": 0.0012185,
+          "200": 0.0023505,
+          "300": 0.0033852,
+          "400": 0.0043359
+        },
+        "423.15": {
+          "5": 0.0000091,
+          "10": 0.0000858,
+          "15": 0.0001622,
+          "20": 0.0002382,
+          "25": 0.0003139,
+          "50": 0.0006867,
+          "75": 0.0010508,
+          "100": 0.0014066,
+          "200": 0.0027525,
+          "300": 0.0039874,
+          "400": 0.0051257
+        }
+      },
+      "m=3": {
+        "298.15": {
+          "5": 0.0000334,
+          "10": 0.0000668,
+          "15": 0.0001000,
+          "20": 0.0001330,
+          "25": 0.0001657,
+          "50": 0.0003263,
+          "75": 0.0004820,
+          "100": 0.0006330,
+          "200": 0.0011965,
+          "300": 0.0017049,
+          "400": 0.0021678
+        },
+        "323.15": {
+          "5": 0.0000319,
+          "10": 0.0000642,
+          "15": 0.0000964,
+          "20": 0.0001284,
+          "25": 0.0001601,
+          "50": 0.0003163,
+          "75": 0.0004682,
+          "100": 0.0006159,
+          "200": 0.0011703,
+          "300": 0.0016741,
+          "400": 0.0021357
+        },
+        "348.15": {
+          "5": 0.0000314,
+          "10": 0.0000648,
+          "15": 0.0000980,
+          "20": 0.0001310,
+          "25": 0.0001639,
+          "50": 0.0003256,
+          "75": 0.0004832,
+          "100": 0.0006369,
+          "200": 0.0012166,
+          "300": 0.0017472,
+          "400": 0.0022360
+        },
+        "373.15": {
+          "5": 0.0000301,
+          "10": 0.0000662,
+          "15": 0.0001021,
+          "20": 0.0001379,
+          "25": 0.0001735,
+          "50": 0.0003489,
+          "75": 0.0005203,
+          "100": 0.0006877,
+          "200": 0.0013222,
+          "300": 0.0019067,
+          "400": 0.0024480
+        },
+        "398.15": {
+          "5": 0.0000245,
+          "10": 0.0000650,
+          "15": 0.0001053,
+          "20": 0.0001454,
+          "25": 0.0001853,
+          "50": 0.0003824,
+          "75": 0.0005753,
+          "100": 0.0007641,
+          "200": 0.0014827,
+          "300": 0.0021486,
+          "400": 0.0027686
+        },
+        "423.15": {
+          "5": 0.0000082,
+          "10": 0.0000548,
+          "15": 0.0001012,
+          "20": 0.0001474,
+          "25": 0.0001934,
+          "50": 0.0004206,
+          "75": 0.0006435,
+          "100": 0.0008621,
+          "200": 0.0016970,
+          "300": 0.0024751,
+          "400": 0.0032033
+        }
+      },
+      "m=5": {
+        "298.15": {
+          "5": 0.0000227,
+          "10": 0.0000453,
+          "15": 0.0000678,
+          "20": 0.00009019,
+          "25": 0.00011241,
+          "50": 0.0002214,
+          "75": 0.0003271,
+          "100": 0.0004298,
+          "200": 0.0008131,
+          "300": 0.0011596,
+          "400": 0.0014756
+        },
+        "323.15": {
+          "5": 0.0000227,
+          "10": 0.0000458,
+          "15": 0.0000688,
+          "20": 0.00009163,
+          "25": 0.00011433,
+          "50": 0.0002260,
+          "75": 0.0003346,
+          "100": 0.0004404,
+          "200": 0.0008383,
+          "300": 0.0012013,
+          "400": 0.00153497
+        },
+        "348.15": {
+          "5": 0.0000231,
+          "10": 0.00004764,
+          "15": 0.00007209,
+          "20": 0.00009642,
+          "25": 0.00012063,
+          "50": 0.0002399,
+          "75": 0.0003562,
+          "100": 0.00046986,
+          "200": 0.0008998,
+          "300": 0.00129521,
+          "400": 0.00166131
+        },
+        "373.15": {
+          "5": 0.0000223,
+          "10": 0.00004934,
+          "15": 0.00007623,
+          "20": 0.000103,
+          "25": 0.00012964,
+          "50": 0.0002611,
+          "75": 0.0003897,
+          "100": 0.00051558,
+          "200": 0.00099429,
+          "300": 0.0014379,
+          "400": 0.0018512
+        },
+        "398.15": {
+          "5": 0.00001797,
+          "10": 0.0000484,
+          "15": 0.0000787,
+          "20": 0.00010888,
+          "25": 0.00013893,
+          "50": 0.0002874,
+          "75": 0.00043296,
+          "100": 0.00057574,
+          "200": 0.0011212,
+          "300": 0.00163005,
+          "400": 0.00210691
+        },
+        "423.15": {
+          "5": 0.00000496,
+          "10": 0.00003989,
+          "15": 0.0000747,
+          "20": 0.00010937,
+          "25": 0.00014392,
+          "50": 0.00031479,
+          "75": 0.00048262,
+          "100": 0.00064754,
+          "200": 0.00128025,
+          "300": 0.00187407,
+          "400": 0.00243355
+        }
+      }
+    },
+    "table6_caption": "H2+H2O binary system: Predicted water content y_H2O in H2-rich phase by the e-PR-CPA model. Keys: P (bar) -> T (K).",
+    "table6": {
+      "2": {
+        "298.15": 0.01607391,
+        "323.15": 0.06204187,
+        "348.15": 0.19388235,
+        "373.15": 0.50968425,
+        "398.15": null,
+        "423.15": null
+      },
+      "3": {
+        "298.15": 0.01073722,
+        "323.15": 0.04142540,
+        "348.15": 0.12952971,
+        "373.15": 0.34180465,
+        "398.15": 0.77743831,
+        "423.15": null
+      },
+      "4": {
+        "298.15": 0.00806878,
+        "323.15": 0.03111404,
+        "348.15": 0.09729662,
+        "373.15": 0.25720417,
+        "398.15": 0.58886005,
+        "423.15": null
+      },
+      "5": {
+        "298.15": 0.00646768,
+        "323.15": 0.02492622,
+        "348.15": 0.07793854,
+        "373.15": 0.20623041,
+        "398.15": 0.47400614,
+        "423.15": null
+      },
+      "6": {
+        "298.15": 0.00540027,
+        "323.15": 0.02080058,
+        "348.15": 0.06502553,
+        "373.15": 0.17215844,
+        "398.15": 0.39671208,
+        "423.15": 0.80424530
+      },
+      "7": {
+        "298.15": 0.00463784,
+        "323.15": 0.01785348,
+        "348.15": 0.05579820,
+        "373.15": 0.14777733,
+        "398.15": 0.34114267,
+        "423.15": 0.69524713
+      },
+      "8": {
+        "298.15": 0.00406600,
+        "323.15": 0.01564304,
+        "348.15": 0.04887564,
+        "373.15": 0.12946735,
+        "398.15": 0.29926734,
+        "423.15": 0.61233208
+      },
+      "9": {
+        "298.15": 0.00362125,
+        "323.15": 0.01392374,
+        "348.15": 0.04349020,
+        "373.15": 0.11521191,
+        "398.15": 0.26657938,
+        "423.15": 0.54713811
+      },
+      "10": {
+        "298.15": 0.00326544,
+        "323.15": 0.01254825,
+        "348.15": 0.03918107,
+        "373.15": 0.10379850,
+        "398.15": 0.24035410,
+        "423.15": 0.49453249
+      },
+      "11": {
+        "298.15": 0.00297432,
+        "323.15": 0.01142282,
+        "348.15": 0.03565489,
+        "373.15": 0.09445423,
+        "398.15": 0.21884731,
+        "423.15": 0.45119016
+      },
+      "12": {
+        "298.15": 0.00273173,
+        "323.15": 0.01048494,
+        "348.15": 0.03271605,
+        "373.15": 0.08666320,
+        "398.15": 0.20089066,
+        "423.15": 0.41486231
+      },
+      "13": {
+        "298.15": 0.00252646,
+        "323.15": 0.00969133,
+        "348.15": 0.03022907,
+        "373.15": 0.08006782,
+        "398.15": 0.18567212,
+        "423.15": 0.38397358
+      },
+      "14": {
+        "298.15": 0.00235051,
+        "323.15": 0.00901108,
+        "348.15": 0.02809719,
+        "373.15": 0.07441248,
+        "398.15": 0.17260976,
+        "423.15": 0.35738747
+      },
+      "15": {
+        "298.15": 0.00219802,
+        "323.15": 0.00842151,
+        "348.15": 0.02624940,
+        "373.15": 0.06950956,
+        "398.15": 0.16127564,
+        "423.15": 0.33426351
+      },
+      "16": {
+        "298.15": 0.00206459,
+        "323.15": 0.00790564,
+        "348.15": 0.02463248,
+        "373.15": 0.06521826,
+        "398.15": 0.15134806,
+        "423.15": 0.31396673
+      },
+      "17": {
+        "298.15": 0.00194687,
+        "323.15": 0.00745045,
+        "348.15": 0.02320569,
+        "373.15": 0.06143086,
+        "398.15": 0.14258047,
+        "423.15": 0.29600849
+      },
+      "18": {
+        "298.15": 0.00184222,
+        "323.15": 0.00704583,
+        "348.15": 0.02193736,
+        "373.15": 0.05806350,
+        "398.15": 0.13478078,
+        "423.15": 0.28000665
+      },
+      "19": {
+        "298.15": 0.00174859,
+        "323.15": 0.00668379,
+        "348.15": 0.02080247,
+        "373.15": 0.05504999,
+        "398.15": 0.12779709,
+        "423.15": 0.26565799
+      },
+      "20": {
+        "298.15": 0.00166432,
+        "323.15": 0.00635795,
+        "348.15": 0.01978103,
+        "373.15": 0.05233732,
+        "398.15": 0.12150770,
+        "423.15": 0.25271891
+      },
+      "21": {
+        "298.15": 0.00158808,
+        "323.15": 0.00606315,
+        "348.15": 0.01885682,
+        "373.15": 0.04988260,
+        "398.15": 0.11581397,
+        "423.15": 0.24099140
+      },
+      "22": {
+        "298.15": 0.00151877,
+        "323.15": 0.00579513,
+        "348.15": 0.01801659,
+        "373.15": 0.04765068,
+        "398.15": 0.11063510,
+        "423.15": 0.23031289
+      },
+      "23": {
+        "298.15": 0.00145548,
+        "323.15": 0.00555042,
+        "348.15": 0.01724940,
+        "373.15": 0.04561256,
+        "398.15": 0.10590427,
+        "423.15": 0.22054866
+      },
+      "24": {
+        "298.15": 0.00139747,
+        "323.15": 0.00532610,
+        "348.15": 0.01654611,
+        "373.15": 0.04374403,
+        "398.15": 0.10156574,
+        "423.15": 0.21158609
+      },
+      "25": {
+        "298.15": 0.00134410,
+        "323.15": 0.00511972,
+        "348.15": 0.01589906,
+        "373.15": 0.04202478,
+        "398.15": 0.09757266,
+        "423.15": 0.20333035
+      },
+      "26": {
+        "298.15": 0.00129484,
+        "323.15": 0.00492922,
+        "348.15": 0.01530176,
+        "373.15": 0.04043759,
+        "398.15": 0.09388534,
+        "423.15": 0.19570098
+      },
+      "27": {
+        "298.15": 0.00124923,
+        "323.15": 0.00475282,
+        "348.15": 0.01474868,
+        "373.15": 0.03896782,
+        "398.15": 0.09046995,
+        "423.15": 0.18862930
+      },
+      "28": {
+        "298.15": 0.00120687,
+        "323.15": 0.00458902,
+        "348.15": 0.01423510,
+        "373.15": 0.03760290,
+        "398.15": 0.08729748,
+        "423.15": 0.18205630
+      },
+      "29": {
+        "298.15": 0.00116744,
+        "323.15": 0.00443651,
+        "348.15": 0.01375692,
+        "373.15": 0.03633199,
+        "398.15": 0.08434290,
+        "423.15": 0.17593104
+      },
+      "30": {
+        "298.15": 0.00113063,
+        "323.15": 0.00429417,
+        "348.15": 0.01331060,
+        "373.15": 0.03514570,
+        "398.15": 0.08158451,
+        "423.15": 0.17020926
+      },
+      "35": {
+        "298.15": 0.00097815,
+        "323.15": 0.00370444,
+        "348.15": 0.01146140,
+        "373.15": 0.03022994,
+        "398.15": 0.07014866,
+        "423.15": 0.14645440
+      },
+      "40": {
+        "298.15": 0.00086380,
+        "323.15": 0.00326211,
+        "348.15": 0.01007428,
+        "373.15": 0.02654184,
+        "398.15": 0.06156294,
+        "423.15": 0.12858457
+      },
+      "45": {
+        "298.15": 0.00077486,
+        "323.15": 0.00291803,
+        "348.15": 0.00899524,
+        "373.15": 0.02367247,
+        "398.15": 0.05487974,
+        "423.15": 0.11465357
+      },
+      "50": {
+        "298.15": 0.00070370,
+        "323.15": 0.00264273,
+        "348.15": 0.00813187,
+        "373.15": 0.02137636,
+        "398.15": 0.04952962,
+        "423.15": 0.10348815
+      },
+      "55": {
+        "298.15": 0.00064549,
+        "323.15": 0.00241746,
+        "348.15": 0.00742536,
+        "373.15": 0.01949726,
+        "398.15": 0.04514979,
+        "423.15": 0.09433894
+      },
+      "60": {
+        "298.15": 0.00059697,
+        "323.15": 0.00222971,
+        "348.15": 0.00683650,
+        "373.15": 0.01793097,
+        "398.15": 0.04149814,
+        "423.15": 0.08670488
+      },
+      "65": {
+        "298.15": 0.00055592,
+        "323.15": 0.00207081,
+        "348.15": 0.00633813,
+        "373.15": 0.01660535,
+        "398.15": 0.03840692,
+        "423.15": 0.08023824
+      },
+      "70": {
+        "298.15": 0.00052074,
+        "323.15": 0.00193459,
+        "348.15": 0.00591088,
+        "373.15": 0.01546884,
+        "398.15": 0.03575625,
+        "423.15": 0.07469013
+      },
+      "75": {
+        "298.15": 0.00049024,
+        "323.15": 0.00181651,
+        "348.15": 0.00554051,
+        "373.15": 0.01448363,
+        "398.15": 0.03345816,
+        "423.15": 0.06987772
+      },
+      "80": {
+        "298.15": 0.00046355,
+        "323.15": 0.00171317,
+        "348.15": 0.00521637,
+        "373.15": 0.01362138,
+        "398.15": 0.03144663,
+        "423.15": 0.06566369
+      },
+      "85": {
+        "298.15": 0.00044001,
+        "323.15": 0.00162196,
+        "348.15": 0.00493029,
+        "373.15": 0.01286039,
+        "398.15": 0.02967116,
+        "423.15": 0.06194288
+      },
+      "90": {
+        "298.15": 0.00041907,
+        "323.15": 0.00154087,
+        "348.15": 0.00467594,
+        "373.15": 0.01218379,
+        "398.15": 0.02809247,
+        "423.15": 0.05863342
+      },
+      "95": {
+        "298.15": 0.00040034,
+        "323.15": 0.00146829,
+        "348.15": 0.00444830,
+        "373.15": 0.01157827,
+        "398.15": 0.02667951,
+        "423.15": 0.05567060
+      },
+      "100": {
+        "298.15": 0.00038348,
+        "323.15": 0.00140295,
+        "348.15": 0.00424336,
+        "373.15": 0.01103315,
+        "398.15": 0.02540747,
+        "423.15": 0.05300262
+      },
+      "105": {
+        "298.15": 0.00036822,
+        "323.15": 0.00134382,
+        "348.15": 0.00405789,
+        "373.15": 0.01053982,
+        "398.15": 0.02425623,
+        "423.15": 0.05058751
+      },
+      "110": {
+        "298.15": 0.00035435,
+        "323.15": 0.00129005,
+        "348.15": 0.00388923,
+        "373.15": 0.01009122,
+        "398.15": 0.02320934,
+        "423.15": 0.04839089
+      },
+      "115": {
+        "298.15": 0.00034168,
+        "323.15": 0.00124094,
+        "348.15": 0.00373519,
+        "373.15": 0.00968152,
+        "398.15": 0.02225320,
+        "423.15": 0.04638436
+      },
+      "120": {
+        "298.15": 0.00033007,
+        "323.15": 0.00119590,
+        "348.15": 0.00359394,
+        "373.15": 0.00930585,
+        "398.15": 0.02137649,
+        "423.15": 0.04454424
+      },
+      "125": {
+        "298.15": 0.00031938,
+        "323.15": 0.00115445,
+        "348.15": 0.00346394,
+        "373.15": 0.00896013,
+        "398.15": 0.02056967,
+        "423.15": 0.04285060
+      },
+      "130": {
+        "298.15": 0.00030951,
+        "323.15": 0.00111617,
+        "348.15": 0.00334390,
+        "373.15": 0.00864092,
+        "398.15": 0.01982470,
+        "423.15": 0.04128660
+      },
+      "135": {
+        "298.15": 0.00030037,
+        "323.15": 0.00108072,
+        "348.15": 0.00323271,
+        "373.15": 0.00834525,
+        "398.15": 0.01913471,
+        "423.15": 0.03983787
+      },
+      "140": {
+        "298.15": 0.00029189,
+        "323.15": 0.00104778,
+        "348.15": 0.00312943,
+        "373.15": 0.00807062,
+        "398.15": 0.01849381,
+        "423.15": 0.03849209
+      },
+      "145": {
+        "298.15": 0.00028398,
+        "323.15": 0.00101710,
+        "348.15": 0.00303323,
+        "373.15": 0.00781484,
+        "398.15": 0.01789694,
+        "423.15": 0.03723865
+      },
+      "150": {
+        "298.15": 0.00027660,
+        "323.15": 0.00098846,
+        "348.15": 0.00294340,
+        "373.15": 0.00757604,
+        "398.15": 0.01733968,
+        "423.15": 0.03606834
+      },
+      "155": {
+        "298.15": 0.00026969,
+        "323.15": 0.00096165,
+        "348.15": 0.00285934,
+        "373.15": 0.00735257,
+        "398.15": 0.01681822,
+        "423.15": 0.03497312
+      },
+      "160": {
+        "298.15": 0.00026322,
+        "323.15": 0.00093650,
+        "348.15": 0.00278049,
+        "373.15": 0.00714299,
+        "398.15": 0.01632920,
+        "423.15": 0.03394598
+      },
+      "165": {
+        "298.15": 0.00025713,
+        "323.15": 0.00091286,
+        "348.15": 0.00270639,
+        "373.15": 0.00694604,
+        "398.15": 0.01586967,
+        "423.15": 0.03298074
+      },
+      "170": {
+        "298.15": 0.00025140,
+        "323.15": 0.00089060,
+        "348.15": 0.00263662,
+        "373.15": 0.00676061,
+        "398.15": 0.01543703,
+        "423.15": 0.03207196
+      },
+      "175": {
+        "298.15": 0.00024599,
+        "323.15": 0.00086961,
+        "348.15": 0.00257080,
+        "373.15": 0.00658571,
+        "398.15": 0.01502899,
+        "423.15": 0.03121481
+      },
+      "180": {
+        "298.15": 0.00024088,
+        "323.15": 0.00084976,
+        "348.15": 0.00250861,
+        "373.15": 0.00642046,
+        "398.15": 0.01464349,
+        "423.15": 0.03040498
+      },
+      "185": {
+        "298.15": 0.00023605,
+        "323.15": 0.00083098,
+        "348.15": 0.00244975,
+        "373.15": 0.00626409,
+        "398.15": 0.01427871,
+        "423.15": 0.02963867
+      },
+      "190": {
+        "298.15": 0.00023146,
+        "323.15": 0.00081318,
+        "348.15": 0.00239396,
+        "373.15": 0.00611589,
+        "398.15": 0.01393301,
+        "423.15": 0.02891243
+      },
+      "195": {
+        "298.15": 0.00022711,
+        "323.15": 0.00079628,
+        "348.15": 0.00234101,
+        "373.15": 0.00597523,
+        "398.15": 0.01360493,
+        "423.15": 0.02822319
+      },
+      "200": {
+        "298.15": 0.00022298,
+        "323.15": 0.00078021,
+        "348.15": 0.00229068,
+        "373.15": 0.00584155,
+        "398.15": 0.01329315,
+        "423.15": 0.02756819
+      }
+    }
+  },
+  "notes": [
+    "Spycher 2003 Eq.12: denominator printed as '55.508 K^0_CO2(g)'; exponent has a leading minus sign.",
+    "Spycher 2003 Table 1: the a_CO2 expression is printed '7.54 x 10^7-4.13 x 10^4 x T(K)' with an en-dash; read as subtraction (k0 = 7.54e7, k1 = -4.13e4).",
+    "Spycher 2003 Table 2: CO2(l) 'This study' has values only at 15, 25, 31 deg C (with footnote c); 40-100 deg C cells printed as '—' (null). Vbar for CO2(l) this study printed 32.6 (no uncertainty shown); CO2(g) this study 32.6 (+/-1.3). Other reference rows (Carroll and Mather, Muller, Crovetto, SUPCRT92, King et al.) were not transcribed (not requested).",
+    "Spycher 2003 Table 2 regression d for CO2(g) and CO2(l) printed as '0.0'.",
+    "Spycher 2003 Eq. B7: the first ln term inside the square bracket is printed as ln((V + b)/V) with plain 'b' (not b_mix), whereas the other terms use b_mix. Transcribed as printed; possibly a typo for b_mix (identical under the paper's infinite-dilution assumption, where b_mix = b_CO2).",
+    "Spycher 2003 B1 text reads 'R the is gas constant' (sic). No numerical R found in Spycher 2003 or Spycher & Pruess 2005 (text layer searched for 'gas constant', '83.1', '8.31').",
+    "Spycher 2003 B10 is printed with 'w_2' on the left (lower-case w, roman font in display).",
+    "Spycher & Pruess 2005 Eq.(2)/(4): gamma'_x printed as gamma with prime and subscript x. Eq.(11) printed as y_H2O = (1-B)55.508 / [(1/A - B)(nu m_salt + 55.508) + nu m_salt B].",
+    "Spycher & Pruess 2005 lambda: last term printed '+ 1.41335834 x 10^-5 T   ln (P)' with extra spacing between T and ln(P); read as product T*ln(P).",
+    "Spycher & Pruess 2005: lambda and xi have no P^2 or 1/(P-...) terms as printed; xi has no 1/T term (four terms only).",
+    "Batzle & Wang 1992 is a scan; all coefficients were clearly legible at 250 dpi. Eq.27a second term printed '- 2TP' (coefficient -2). Eq.27b printed with curly brace '{' after S and square bracket '[' after 1 x 10^-6, closed by ')]}'.",
+    "Batzle & Wang 1992: units for T (deg C) and P (MPa) are not stated adjacent to Eqs. 27 or 32; see units field for where they are inferred from. Viscosity unit (cP) inferred from Fig. 15 axis label only.",
+    "Chabab 2020 Table 8, m = 0, T = 423.15 K, P = 5 bar: blank cell (null).",
+    "Chabab 2020 Table 6 blank cells (null): T = 398.15 K at P = 2 bar; T = 423.15 K at P = 2, 3, 4, 5 bar.",
+    "Chabab 2020 Table 8 m = 5 block uses varying numbers of significant digits (e.g. 0.000103 at 373.15 K / 20 bar, 0.00153497 at 323.15 K / 400 bar); transcribed exactly as printed.",
+    "Chabab 2020 Table 8 m = 1, 423.15 K, 5 bar printed 0.0000091 and m = 3, 423.15 K, 5 bar printed 0.0000082 (anomalously low vs neighbours, but as printed)."
+  ]
+}

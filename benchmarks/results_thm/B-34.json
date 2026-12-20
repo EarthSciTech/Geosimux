@@ -1,0 +1,13 @@
+{
+  "benchmark_id": "B-34",
+  "title": "Steady radial flow to a well (Thiem), 3D quarter-well and 2D axisymmetric",
+  "metric": "max |p \u2212 p_Thiem|/(p_e \u2212 p_w)",
+  "value": 0.0001505277060482651,
+  "tolerance": 0.001,
+  "passed": true,
+  "details": {
+    "three_dimensional": 9.313225746154786e-15,
+    "axisymmetric": 0.0001505277060482651
+  },
+  "duration_s": 21.693909892001102
+}

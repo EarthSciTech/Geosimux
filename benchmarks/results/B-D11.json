@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-D11",
+  "title": "Gradient damage on a cyclic \u0113 path: irreversibility and D_int \u2265 0",
+  "metric": "min D_int [W/m^3]",
+  "value": 0.0,
+  "tolerance": 0.0,
+  "passed": 1.0,
+  "details": {
+    "D_non_decreasing": true,
+    "D_constant_while_unloading": true,
+    "D_after_first_loading": 0.7082755603190175,
+    "D_end": 0.8805781149043684
+  },
+  "duration_s": 0.021457417999954487
+}

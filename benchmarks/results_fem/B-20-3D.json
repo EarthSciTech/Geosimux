@@ -1,0 +1,19 @@
+{
+  "benchmark_id": "B-20-3D",
+  "title": "3D FEM patch tests: traction, thermal strain, Biot pressure (P2 tets, Q2 hexes, L0)",
+  "metric": "max relative nodal displacement error",
+  "value": 6.911788849595089e-15,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "errors": {
+      "tetrahedron_a": 5.0821976835258005e-15,
+      "tetrahedron_b": 5.4210108624275206e-15,
+      "tetrahedron_c": 5.854691731421722e-15,
+      "hexahedron_a": 6.911788849595089e-15,
+      "hexahedron_b": 6.288372600415924e-15,
+      "hexahedron_c": 6.6136332521615755e-15
+    }
+  },
+  "duration_s": 0.4333637029999977
+}

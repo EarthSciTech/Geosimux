@@ -1,0 +1,370 @@
+{
+ "source": {
+  "citation": "Hamdi, H., Clarkson, C. R., Esmail, A., Costa Sousa, M. (2021). Optimizing the Huff 'n' Puff Gas Injection Performance in Shale Reservoirs Considering the Uncertainty: A Duvernay Shale Example. SPE Reservoir Evaluation & Engineering 24(01): 219-237.",
+  "doi": "10.2118/195438-PA",
+  "doi_verified": "Crossref, 2026-11-08",
+  "file": "ref/papers/Hamdi-etal-2021.pdf",
+  "unit_conversion": "1 psi = 6894.757293 Pa; T[K] = (T[F] - 32)/1.8 + 273.15",
+  "transcribed": "2026-11-08 from the PDF text layer (pdftotext -layout), values checked against the page text; no digitising"
+ },
+ "play": "Duvernay (Alberta), volatile-oil window, 33-stage multi-fractured horizontal well",
+ "reservoir": {
+  "temperature_F": 230.0,
+  "temperature_K": 383.15,
+  "initial_pressure_psia": 8700.0,
+  "initial_pressure_Pa": 59984388.0,
+  "note": "'average reservoir temperature and pressure are around 230 F and 8,700 psia' (p. 220)"
+ },
+ "oil": {
+  "api_gravity": 49.1,
+  "api_note": "'approximately 49.1' (p. 225)",
+  "bubble_point_psia": 3724.0,
+  "bubble_point_Pa": 25676076.0,
+  "bubble_point_note": "'The bubblepoint pressure of the fluid is 3,724 psia' (p. 225); the temperature is not stated, presumably the reservoir temperature",
+  "eos": "Peng-Robinson (Robinson and Peng 1978), tuned by the authors to saturation pressure, CCE, CVD and separator tests (p. 225); the tuned parameters are NOT given in the paper",
+  "phase_envelope_fig5": {
+   "critical_pressure_psi": 3394.93,
+   "critical_temperature_F": 503.5,
+   "cricondenbar_psi": 3890.74,
+   "cricondentherm_F": 727.6,
+   "li_critical_temperature_coeff": 1.04971,
+   "note": "values printed on Fig. 5 (computed from the authors' tuned EOS, not measured)"
+  },
+  "composition_table1_mol_percent": {
+   "CO2": 0.43,
+   "N2-C1": 49.34,
+   "C2-nC4": 25.79,
+   "iC5-C7": 8.03,
+   "C8-C12": 9.51,
+   "C13-C19": 3.93,
+   "C20+": 2.98
+  },
+  "composition_note": "Table 1, 'Overall composition of the pseudocomponents in the in-situ fluid'; sum 100.01 % (rounding in the source)"
+ },
+ "injectants_table3_mol_percent": {
+  "lean": {
+   "CO2": 0.718,
+   "N2-C1": 83.792,
+   "C2-nC4": 15.375,
+   "iC5-C7": 0.114,
+   "C8-C12": 0.001,
+   "C13-C19": 0.0,
+   "C20+": 0.0
+  },
+  "rich": {
+   "CO2": 0.682,
+   "N2-C1": 72.514,
+   "C2-nC4": 25.179,
+   "iC5-C7": 1.223,
+   "C8-C12": 0.402,
+   "C13-C19": 0.0,
+   "C20+": 0.0
+  },
+  "note": "Table 3, 'Composition of lean and a rich gas used in the HNP simulations'; sums: lean 100.000 %, rich 100.000 %"
+ },
+ "not_in_paper": [
+  "split of the lumps (N2 vs C1; C2, C3, iC4, nC4; iC5 to C7; C8 to C12)",
+  "swelling, multicontact or other EOR PVT data: 'no EOR-related PVT experiments (e.g., multicontact tests) were available' (p. 226)",
+  "CCE/DL/separator data as tables (the DL and CCE points are plotted in Hamdi et al. 2018, Fig. 6)",
+  "(EOS parameters: see eos_hamdi2018)"
+ ],
+ "related": "see eos_hamdi2018",
+ "eos_hamdi2018": {
+  "source": {
+   "citation": "Hamdi, H., Clarkson, C. R., Ghanizadeh, A., Ghaderi, S. M., Vahedian, A., Riazi, N., Esmail, A. (2018). Huff-n-Puff Gas Injection Performance in Shale Reservoirs: A Case Study From Duvernay Shale in Alberta, Canada. URTeC 2902835, Houston, 23-25 July 2018.",
+   "doi": "10.15530/URTEC-2018-2902835",
+   "doi_verified": "Crossref, 2026-11-08",
+   "file": "ref/papers/2902835.pdf",
+   "transcribed": "2026-11-08 from the PDF text layer (pdftotext -layout) and checked against the page image (p. 8-9)"
+  },
+  "eos": "Peng-Robinson (Peng and Robinson 1976), 7 pseudo-components, 'after calibrating the EOS using PVT tests' (Table 2 caption)",
+  "components": [
+   "CO2",
+   "N2-C1",
+   "C2-nC4",
+   "iC5-C7",
+   "C8-C12",
+   "C13-C19",
+   "C20+"
+  ],
+  "table2": {
+   "units": {
+    "pc": "atm",
+    "tc": "K",
+    "omega": "-",
+    "mw": "g/mol",
+    "volume_shift": "as printed (dimensionless; definition not stated)",
+    "vc": "l/mol",
+    "sg": "-",
+    "parachor": "-"
+   },
+   "pc_atm": [
+    72.8,
+    45.18,
+    43.91,
+    26.78,
+    26.77,
+    24.73,
+    10.14
+   ],
+   "tc_K": [
+    304.2,
+    189.3,
+    351.7,
+    565.61,
+    590.38,
+    769.52,
+    848.1
+   ],
+   "omega": [
+    0.225,
+    0.009,
+    0.133,
+    0.273,
+    0.411,
+    0.654,
+    0.798
+   ],
+   "mw": [
+    44.01,
+    16.27,
+    39.96,
+    84.34,
+    125.88,
+    209.79,
+    489.45
+   ],
+   "volume_shift": [
+    0.1183,
+    -0.0241,
+    -0.2927,
+    -0.1884,
+    0.0148,
+    0.113,
+    0.0658
+   ],
+   "vc_l_per_mol": [
+    0.094,
+    0.0988,
+    0.1851,
+    0.3417,
+    0.4901,
+    0.7892,
+    0.984
+   ],
+   "sg": [
+    0.82,
+    0.31,
+    0.45,
+    0.68,
+    0.77,
+    0.84,
+    0.89
+   ],
+   "parachor": [
+    78.0,
+    76.31,
+    136.86,
+    251.69,
+    359.63,
+    567.44,
+    691.2
+   ]
+  },
+  "table3_kij": [
+   [
+    0,
+    0.196153,
+    0.125781,
+    0.115,
+    0.115,
+    0.115,
+    0.113926
+   ],
+   [
+    0.196153,
+    0,
+    0.009788,
+    0.037492,
+    0.061395,
+    0.100431,
+    0.120987
+   ],
+   [
+    0.125781,
+    0.009788,
+    0,
+    0.009331,
+    0.023315,
+    0.050725,
+    0.066568
+   ],
+   [
+    0.115,
+    0.037492,
+    0.009331,
+    0,
+    0.003244,
+    0.01731,
+    0.02744
+   ],
+   [
+    0.115,
+    0.061395,
+    0.023315,
+    0.003244,
+    0,
+    0.005653,
+    0.012046
+   ],
+   [
+    0.115,
+    0.100431,
+    0.050725,
+    0.01731,
+    0.005653,
+    0,
+    0.001216
+   ],
+   [
+    0.113926,
+    0.120987,
+    0.066568,
+    0.02744,
+    0.012046,
+    0.001216,
+    0
+   ]
+  ],
+  "table3_note": "symmetric, zero diagonal ('zero' in the source); row/column order as 'components'",
+  "table5_injectants_mol_percent": {
+   "rich": [
+    0.68,
+    72.51,
+    25.18,
+    1.22,
+    0.4,
+    0,
+    0
+   ],
+   "lean": [
+    0.72,
+    83.79,
+    15.38,
+    0.114,
+    0.001,
+    0,
+    0
+   ],
+   "note": "same compositions as Hamdi et al. (2021) Table 3, fewer digits; 'based on wellhead samples of adjacent well pads ... adjusted to honor the lumped pseudo-components' (p. 13-14)"
+  },
+  "scalars": {
+   "initial_pressure_psi": 8702.0,
+   "bubble_point_psi": 3724.0,
+   "bubble_point_temperature_F": 230.0,
+   "surface_gas_gravity": 0.85,
+   "api_gravity": 49.14,
+   "fvf_at_bubble_point_rb_per_stb": 2.18,
+   "separator_note": "surface properties tuned to multi-stage separator tests (p. 9)",
+   "mmp_simulated_psi": {
+    "rich": 4700.0,
+    "lean": 6200.0,
+    "note": "slim-tube simulations with this EOS, ~95 % recovery (p. 14); not measured"
+   },
+   "no_eor_pvt": "'no slim tube, MCM or swelling tests were available' (p. 14)"
+  },
+  "figures_not_digitised": {
+   "fig6": "DL (A-G: oil and gas viscosity, oil and gas SG, Rs, relative oil volume, Bg) and CCE (H: relative volume) at 230 F, experimental points and EOS curves (p. 9)",
+   "fig9": "phase envelopes of the lean and rich gas from this EOS (p. 14); read by eye: rich cricondentherm about 180 F, cricondenbar about 1850 psi; lean cricondentherm about 45 F"
+  },
+  "composition_link": "The paper gives no in-situ composition table; Hamdi et al. (2021) Table 1 gives it for the same seven pseudo-components. With Table 1 + Tables 2-3 and the PR (1976) alpha function, the saturation pressure at 230 F computed by our PR stability test is 3723.5 psia against the stated 3724 psia (check run 2026-11-08, not pre-registered; PR (1978) alpha for omega > 0.49 gives 3787.8 psia), so the composition and the EOS belong together and the EOS uses the 1976 alpha function for all components.",
+  "fig6C_digitised": {
+   "what": "DL oil specific gravity at 230 F, experimental points (red markers, centroids) and the authors' EOS curve at p_b",
+   "method": "page 9 rendered at 400 dpi; axes from the plot frame and gridlines (x 0-10000 psi: px 159.5-906.5; y 0.4-0.9: px 459.5-43.0); red-marker centroids (scipy.ndimage); 2026-11-08",
+   "points_psi_SG": [
+    [
+     16,
+     0.7473
+    ],
+    [
+     216,
+     0.6878
+    ],
+    [
+     614,
+     0.6594
+    ],
+    [
+     1014,
+     0.6446
+    ],
+    [
+     1414,
+     0.6301
+    ],
+    [
+     1814,
+     0.6139
+    ],
+    [
+     2113,
+     0.601
+    ],
+    [
+     2513,
+     0.5793
+    ],
+    [
+     2913,
+     0.5564
+    ],
+    [
+     3313,
+     0.5333
+    ],
+    [
+     3727,
+     0.5014
+    ],
+    [
+     3967,
+     0.5073
+    ],
+    [
+     4199,
+     0.512
+    ],
+    [
+     4439,
+     0.517
+    ],
+    [
+     4718,
+     0.5225
+    ],
+    [
+     5421,
+     0.5346
+    ],
+    [
+     7012,
+     0.5555
+    ],
+    [
+     8511,
+     0.5715
+    ]
+   ],
+   "eos_curve_at_pb": {
+    "psi": 3724,
+    "SG": 0.517,
+    "line_width_range": [
+     0.5146,
+     0.5194
+    ]
+   },
+   "uncertainty": "about ±0.003 in SG (marker and line width)"
+  }
+ },
+ "not_in_paper_note": "'not_in_paper' refers to Hamdi et al. (2021); the EOS parameters are in Hamdi et al. (2018), 'eos_hamdi2018'"
+}

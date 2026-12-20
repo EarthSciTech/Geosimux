@@ -1,0 +1,15 @@
+{
+  "benchmark_id": "B-D6",
+  "title": "Reductions: damage that never initiates equals the base level (L0, EP, L1P, L1)",
+  "metric": "max relative difference of stress and strain histories",
+  "value": 0.0,
+  "tolerance": 1e-14,
+  "passed": true,
+  "details": {
+    "L0_tension": 0.0,
+    "EP_triaxial": 0.0,
+    "L1P_triaxial": 0.0,
+    "L1_creep": 0.0
+  },
+  "duration_s": 0.7780482990001474
+}

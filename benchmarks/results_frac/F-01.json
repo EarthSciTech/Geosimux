@@ -1,0 +1,39 @@
+{
+  "benchmark_id": "F-01",
+  "title": "Planar elastic interface under uniform compression and shear (horizontal, 60\u00b0 dip)",
+  "metric": "max relative error of jump, displacement and stress",
+  "value": 1.052465565662944e-13,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "dip_0": {
+      "jump_error": 2.9861820863701717e-15,
+      "u_error": 2.8912057932946786e-15,
+      "mean_stress_error": 1.3737007975578309e-15,
+      "newton_iterations": 2,
+      "checks": {
+        "n_facets": 6,
+        "area": 1.0,
+        "facets_without_opposite_sides": 0,
+        "normal_orientation_ok": true,
+        "min_normal_alignment": 1.0,
+        "n_tip_entities": 0
+      }
+    },
+    "dip_60": {
+      "jump_error": 2.2544639831070093e-14,
+      "u_error": 1.052465565662944e-13,
+      "mean_stress_error": 3.864988684654236e-15,
+      "newton_iterations": 2,
+      "checks": {
+        "n_facets": 8,
+        "area": 0.9999999999999998,
+        "facets_without_opposite_sides": 0,
+        "normal_orientation_ok": true,
+        "min_normal_alignment": 1.0,
+        "n_tip_entities": 0
+      }
+    }
+  },
+  "duration_s": 2.2573219230002906
+}

@@ -1,0 +1,28 @@
+{
+  "benchmark_id": "B-M4",
+  "title": "MCC tangent, d\u03c3\u2032/dT, d\u03c3\u2032/dp_f, d\u0394\u03b5_v^in/d\u03b5 vs central differences (wet and dry side)",
+  "metric": "max relative error",
+  "value": 3.3345720062069592e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "wet_side": {
+        "tangent": 1.96117071331341e-09,
+        "dstress_dT": 5.86484780708288e-11,
+        "dstress_dp": 5.340868547289668e-12,
+        "dvin_dstrain": 2.1340671680449332e-09,
+        "plastic": 1.0
+      },
+      "dry_side": {
+        "tangent": 3.3345720062069592e-09,
+        "dstress_dT": 4.9592284507165424e-11,
+        "dstress_dp": 1.1762762325844707e-11,
+        "dvin_dstrain": 1.791582047265619e-09,
+        "plastic": 1.0
+      }
+    },
+    "plastic_in_all_cases": true
+  },
+  "duration_s": 0.06237190100000589
+}

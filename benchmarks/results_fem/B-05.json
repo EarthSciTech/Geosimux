@@ -1,0 +1,47 @@
+{
+  "benchmark_id": "B-05",
+  "title": "Lam\u00e9 thick-walled cylinder, plane strain (P2, affine geometry)",
+  "metric": "observed L\u00b2 displacement order (finest pair)",
+  "value": 2.0179731208343714,
+  "tolerance": 1.9,
+  "passed": true,
+  "details": {
+    "grids_n_r_n_theta": [
+      [
+        6,
+        8
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        24,
+        32
+      ],
+      [
+        48,
+        64
+      ]
+    ],
+    "relative_l2_errors": [
+      0.006588539163516074,
+      0.0014527253814731443,
+      0.000347250761353078,
+      8.573788514880267e-05
+    ],
+    "orders": [
+      2.181196614423529,
+      2.0647122438655314,
+      2.0179731208343714
+    ],
+    "inner_hoop_stress_relative_errors": [
+      0.025367419770836067,
+      0.009381072983076577,
+      0.0028245292357735557,
+      0.0007743450142543435
+    ],
+    "nu": 0.25
+  },
+  "duration_s": 0.8889603000000079
+}

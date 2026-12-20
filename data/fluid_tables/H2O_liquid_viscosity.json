@@ -1,0 +1,39 @@
+{
+ "fluid": "H2O_liquid",
+ "source": "CoolProp HEOS backend",
+ "source_fluid": "Water",
+ "source_version": "8.0.0",
+ "coolprop_output": "viscosity",
+ "derivatives": "central differences (transport/heat capacity)",
+ "phase": "liquid water",
+ "exclusions": "nodes with p < 1.05 p_sat(T) (vapour side) are excluded",
+ "failed_nodes": 0,
+ "generated_utc": "2026-11-02T09:22:14Z",
+ "generator": "tools/make_property_tables.py",
+ "midpoint_check": {
+  "cells": 400,
+  "max_rel_error": 5.397366831560801e-07,
+  "p95_rel_error": 2.630668824108934e-07,
+  "worst_state_p_Pa_T_K": [
+   413682.0402388503,
+   274.15993333333336
+  ]
+ },
+ "quantity": "viscosity",
+ "units": "Pa s",
+ "p_axis": "log",
+ "shape": [
+  91,
+  76
+ ],
+ "p_range_Pa": [
+  100000.0,
+  100000000.0
+ ],
+ "t_range_K": [
+  273.16,
+  423.15
+ ],
+ "valid_fraction": 0.9554655870445344,
+ "sha256": "c1825ae01fb2525104eb2c311ebcb973f267890232b6d4ede0a0090f62f65b24"
+}

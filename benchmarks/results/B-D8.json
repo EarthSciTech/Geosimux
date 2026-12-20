@@ -1,0 +1,12 @@
+{
+  "benchmark_id": "B-D8",
+  "title": "Damage state restoration after a rejected step",
+  "metric": "checksum identical",
+  "value": 1.0,
+  "tolerance": 1.0,
+  "passed": true,
+  "details": {
+    "damaged_before": true
+  },
+  "duration_s": 0.004341595000369125
+}

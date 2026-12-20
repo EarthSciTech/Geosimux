@@ -1,0 +1,33 @@
+{
+  "benchmark_id": "B-26",
+  "title": "Initial state equilibrium, rotated stress + gravity + p + T (hex, tet)",
+  "metric": "max |u| / (\u03c3_c L / E)",
+  "value": 0.0,
+  "tolerance": 1e-10,
+  "passed": true,
+  "details": {
+    "hexahedron": {
+      "max_u_over_scale": 0.0,
+      "max_dp_over_p_top": 0.0,
+      "max_dT_over_T_top": 0.0,
+      "first_step_residual_over_scale": {
+        "M": 2.5320781347413817e-14,
+        "H": 1.8419563431429246e-16,
+        "T": 1.1997985797361916e-14
+      },
+      "passed": true
+    },
+    "tetrahedron": {
+      "max_u_over_scale": 0.0,
+      "max_dp_over_p_top": 0.0,
+      "max_dT_over_T_top": 0.0,
+      "first_step_residual_over_scale": {
+        "M": 8.320736851890114e-14,
+        "H": 0.0,
+        "T": 2.805978402154701e-19
+      },
+      "passed": true
+    }
+  },
+  "duration_s": 0.43679720599902794
+}

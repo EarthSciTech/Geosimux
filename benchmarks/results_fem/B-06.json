@@ -1,0 +1,47 @@
+{
+  "benchmark_id": "B-06",
+  "title": "Kirsch circular opening, plane strain, exact outer tractions (P2, affine)",
+  "metric": "|SCF \u2212 3|/3 on the finest mesh",
+  "value": 0.0009381707198719743,
+  "tolerance": 0.01,
+  "passed": true,
+  "details": {
+    "grids_n_r_n_theta": [
+      [
+        6,
+        8
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        24,
+        32
+      ],
+      [
+        48,
+        64
+      ]
+    ],
+    "scf": [
+      3.031336368266885,
+      3.025914550636994,
+      3.009548536671621,
+      3.002814512159616
+    ],
+    "relative_l2_errors": [
+      0.006315703057298485,
+      0.0010492443288714537,
+      0.00019762660822487098,
+      4.435496200155933e-05
+    ],
+    "l2_monotone": true,
+    "orders": [
+      2.589592676689645,
+      2.4085015575742625,
+      2.1556097894917174
+    ]
+  },
+  "duration_s": 1.5131574860006367
+}

@@ -1,0 +1,31 @@
+{
+  "benchmark_id": "B-01b",
+  "title": "L2a linear hardening, n = 1, exact (11.1)",
+  "metric": "relative error of Richardson-extrapolated value",
+  "value": 1.6602046733056772e-11,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "reference": 1.728591320140778e-05,
+    "values": [
+      1.7285740690060306e-05,
+      1.728582694515989e-05,
+      1.7285870073140344e-05
+    ],
+    "rel_errors": [
+      9.979880464819351e-06,
+      4.989973447577445e-06,
+      2.494995024812089e-06
+    ],
+    "orders": [
+      0.9999903968392194,
+      0.9999952000444696
+    ],
+    "steps": [
+      200,
+      400,
+      800
+    ]
+  },
+  "duration_s": 0.902322273000209
+}

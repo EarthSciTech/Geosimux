@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "F-07",
+  "title": "Fluid-mass conservation with fracture storage and aperture change",
+  "metric": "cumulative |closure| or |imbalance| / largest cumulative term",
+  "value": 1.3513421303989593e-10,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "storage": 0.0001525967375008957,
+    "neumann": 0.0,
+    "dirichlet": -0.00015259673748027467,
+    "source": 0.0,
+    "advection": 0.0,
+    "thermoelastic": 0.0,
+    "closure": 2.0621011383433548e-14,
+    "imbalance": 2.0621040034639116e-14,
+    "fracture_opening_volume_m3": 4.9999999732381054e-05
+  },
+  "duration_s": 5.028274726999825
+}

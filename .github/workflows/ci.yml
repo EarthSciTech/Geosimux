@@ -1,0 +1,91 @@
+# Geosimux continuous integration (docs/02 §7.3).
+#
+#   core        pure-Python layer on Python 3.12 and 3.13: lint, types, unit and
+#               verification tests. FEniCSx is not installed; FEniCSx tests skip.
+#   fenicsx     the same suite plus the FEniCSx smoke tests inside the pinned
+# dolfinx/dolfinx:v0.11.0 image.
+#   benchmarks  registered benchmarks, compared with the committed baseline; the JSON results
+#               are uploaded as an artifact so every commit has a benchmark record.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install
+        run: python -m pip install --editable ".[test,lint]"
+      - name: Ruff (lint)
+        run: ruff check src tests examples
+      - name: Ruff (format)
+        run: ruff format --check src tests examples
+      - name: Mypy
+        run: mypy src
+      - name: Pytest (no FEniCSx)
+        run: pytest -m "not fenicsx"
+
+  fenicsx:
+    runs-on: ubuntu-24.04
+    container:
+      image: dolfinx/dolfinx:v0.11.0
+    env:
+      PIP_BREAK_SYSTEM_PACKAGES: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gmsh runtime libraries
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            libglu1-mesa libxcursor1 libxft2 libxinerama1 libxrender1 libfontconfig1
+      - name: Install
+        run: |
+          python3 -m pip install "gmsh==4.15.2"
+          python3 -m pip install --editable ".[test]"
+      - name: Environment check (versions + smoke tests)
+        run: geosimux-check-env --strict
+      - name: Pytest (FEniCSx smoke tests)
+        run: python3 -m pytest -m fenicsx -rs
+      - name: Pytest (full suite inside the container)
+        run: python3 -m pytest
+
+  benchmarks:
+    runs-on: ubuntu-24.04
+    needs: core
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: python -m pip install --editable .
+      - name: Run benchmarks against the committed baseline
+        run: >
+          geosimux-benchmarks --out benchmark-results
+          --baseline benchmarks/results/summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: benchmark-results-${{ github.sha }}
+          path: benchmark-results/

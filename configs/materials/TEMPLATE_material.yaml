@@ -1,0 +1,58 @@
+# TEMPLATE — copy, rename and fill every null. The loader rejects nulls in required fields.
+# Every value needs a source: a DOI, a dataset id or "calibrated in <run id>" (validation register).
+# Units: any field accepts "<value> <unit>" (e.g. "5 MPa", "1e-19 m^2", "20 degC") or a bare
+# number in SI base units. Run with --strict-units to forbid bare numbers.
+# Sign convention: stresses tension positive; pore pressure compression positive (spec 01 §0.2).
+schema_version: 1
+material_id: null                # e.g. haynesville_HV35
+description: null
+synthetic: false
+sign_convention: tension_positive
+provenance:
+  source: null                   # paper, report or dataset
+  doi: null
+elastic:                         # exactly one pair: (K_d, G) or (E, nu)
+  K_d: null                      # drained bulk modulus [Pa]
+  G: null                        # shear modulus [Pa]
+density:
+  rho_s: null                    # solid grain density [kg/m^3]
+poro:                            # omit the block for intact salt (spec 01 §J.1)
+  K_s: null                      # grain bulk modulus [Pa] (or give alpha)
+  phi0: null                     # reference porosity [-]
+  alpha_in: 1.0                  # inelastic coupling coefficient (spec 01 A.9)
+  permeability:
+    law: kozeny_carman           # constant | power (m_k) | kozeny_carman | exponential (c_k)
+    k0: null                     # [m^2]
+fluid:
+  K_f: null
+  rho_f0: null
+  mu_f0: null
+  beta_f: null                   # volumetric [1/K]
+  c_f: null
+  lambda_f: null
+  b_mu: null                     # [K]; null keeps viscosity constant
+thermal:
+  beta_s: null                   # VOLUMETRIC solid expansion [1/K] (linear = beta_s/3)
+  c_s: null
+  lambda_s: null
+  T0: null                       # reference temperature for Arrhenius factors
+constitutive:
+  level: L2b                     # L0 | L1 | L2a | L2b | L3a | L3b (spec 01 §D.1)
+  equivalent_stress: von_mises   # or hosford (salt), hill (clays)
+  creep:
+    A: null                      # rate at T0 and unit normalised overstress [1/s]
+    n: null                      # stress exponent [-]
+    sigma_t: 0 MPa               # creep threshold (claystone > 0)
+    Q: null                      # activation energy [J/mol]
+  volumetric:
+    form: compaction             # none | constant (verification only) | compaction (F.13)
+    beta_c0: null
+    sigma_c: null
+  isotropic:
+    form: multiplicative_power   # additive_voce (L2a/L3a) | multiplicative_power (L2b/L3b)
+    c: null
+    r0: null                     # calibrated jointly with c (spec 01 §11 note)
+    tau_R: null                  # static recovery time at T0; null = no recovery
+    Q_R: 0 kJ/mol
+initial_state:
+  option: in_situ_steady         # virgin (laboratory) | in_situ_steady (field) | user

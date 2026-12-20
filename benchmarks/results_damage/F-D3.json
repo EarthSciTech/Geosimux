@@ -1,0 +1,72 @@
+{
+ "benchmark_id": "F-D3",
+ "title": "FEM gradient-damage bar: mesh-objective energy and the independent 1D reference",
+ "metric": "relative energy error of the finest mesh against the 1D reference",
+ "value": 0.002716037462064421,
+ "tolerance": 0.02,
+ "passed": true,
+ "details": {
+  "runs": {
+   "32": {
+    "converged": true,
+    "n": 32,
+    "h_m": 0.0078125,
+    "energy_J_per_m2": 210.2462265499328,
+    "peak_Pa": 1950850.8160885926,
+    "final_Pa": 517.8599227970407,
+    "zone_width_m": 0.06640625000000001,
+    "max_abs_ebar_minus_eeq": 0.02978430372307591,
+    "accepted_steps": 801,
+    "rejected_steps": 0
+   },
+   "64": {
+    "converged": true,
+    "n": 64,
+    "h_m": 0.00390625,
+    "energy_J_per_m2": 205.33564737416444,
+    "peak_Pa": 1950625.2322516618,
+    "final_Pa": 503.17247942155944,
+    "zone_width_m": 0.06835937500000001,
+    "max_abs_ebar_minus_eeq": 0.027409685916740804,
+    "accepted_steps": 801,
+    "rejected_steps": 0
+   },
+   "128": {
+    "converged": true,
+    "n": 128,
+    "h_m": 0.001953125,
+    "energy_J_per_m2": 203.70894320519656,
+    "peak_Pa": 1950581.8144691356,
+    "final_Pa": 499.5214033465059,
+    "zone_width_m": 0.06857949544019389,
+    "max_abs_ebar_minus_eeq": 0.034488801084615585,
+    "accepted_steps": 801,
+    "rejected_steps": 0
+   }
+  },
+  "reference": {
+   "n_elements": 800,
+   "steps": 800,
+   "energy_J_per_m2": 203.157160745924,
+   "peak_Pa": 1950564.890442442,
+   "final_Pa": 499.5333217536482,
+   "zone_width_m": 0.06881603902043913,
+   "max_newton": 6
+  },
+  "criterion_a": true,
+  "energy_J_per_m2": {
+   "32": 210.2462265499328,
+   "64": 205.33564737416444,
+   "128": 203.70894320519656
+  },
+  "rel_diff_mid_fine": 0.007985433252821368,
+  "rel_diff_coarse_fine": 0.03209129281158371,
+  "rel_error_vs_reference": 0.002716037462064421,
+  "zone_width_error_m": 0.00023654358024524647,
+  "zone_width_tolerance_m": 0.00490625,
+  "criterion_b": true,
+  "criterion_c": true,
+  "criterion_d": true
+ },
+ "duration_s": 0.0
+}

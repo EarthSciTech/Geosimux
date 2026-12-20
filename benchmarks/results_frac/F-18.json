@@ -1,0 +1,44 @@
+{
+  "benchmark_id": "F-18",
+  "title": "Iterative solver (FGMRES + field split) with interfaces equals LU",
+  "metric": "max relative difference to the LU solution (F-13 at 3 refinements, F-07 flow case)",
+  "value": 5.381971394735733e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "patch": [
+      {
+        "refine": 1,
+        "dofs": 4350,
+        "rel_diff": 5.381971394735733e-09,
+        "krylov_iterations": {
+          "lu": 2,
+          "fieldsplit": 183
+        }
+      },
+      {
+        "refine": 2,
+        "dofs": 27702,
+        "rel_diff": 2.316378635382607e-09,
+        "krylov_iterations": {
+          "lu": 2,
+          "fieldsplit": 256
+        }
+      },
+      {
+        "refine": 3,
+        "dofs": 86190,
+        "rel_diff": 1.440158233631146e-09,
+        "krylov_iterations": {
+          "lu": 2,
+          "fieldsplit": 296
+        }
+      }
+    ],
+    "flow": {
+      "rel_diff": 2.3039296516843336e-15,
+      "krylov_iterations_5_steps": 471
+    }
+  },
+  "duration_s": 193.0069111390003
+}

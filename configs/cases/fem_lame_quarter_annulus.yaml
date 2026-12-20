@@ -1,0 +1,21 @@
+# DESIGN. Lamé thick-walled cylinder, plane strain, elastic (L0).
+# Benchmark B-05: radial displacement vs closed form; observed P2 convergence order.
+schema_version: 1
+kind: fem
+case_id: fem_lame_quarter_annulus
+status: design
+benchmark_id: B-05
+description: Internal pressure on a quarter annulus with symmetry rollers.
+sign_convention: tension_positive
+processes: [M]
+geometry: {generator: quarter_annulus, r_inner: 1 m, r_outer: 4 m, mesh_size: 0.1 m}
+regions: [{region: domain, material: ../materials/synthetic_poroelastic.yaml}]
+boundary_conditions:
+  - {type: roller, boundary: x_axis, component: y}
+  - {type: roller, boundary: y_axis, component: x}
+  - type: normal_compressive_load
+    boundary: inner
+    waveform: {type: piecewise_linear, times: [0 s, 1 s], values: [0 MPa, 10 MPa]}
+initial_conditions:
+  stress: {type: uniform}
+time: {t_end: 1 s, dt_initial: 1 s, dt_min: 1 s, dt_max: 1 s}

@@ -1,0 +1,33 @@
+{
+  "benchmark_id": "B-03a",
+  "title": "L3 linear limit: reverse creep after a stress drop, exact (11.4) with ramps",
+  "metric": "relative error of Richardson-extrapolated value",
+  "value": 2.9775380720203474e-07,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "reference": -0.001939077448391432,
+    "values": [
+      -0.0019376420799885885,
+      -0.0019383609149807393,
+      -0.001938719470369932
+    ],
+    "rel_errors": [
+      0.0007402326317776805,
+      0.00036952284256989645,
+      0.00018461254438134722
+    ],
+    "orders": [
+      1.0023151862312698,
+      1.0011629622124085
+    ],
+    "steps": [
+      920,
+      1840,
+      3680
+    ],
+    "reverse_strain_ref": -0.001939077448391432,
+    "instantaneous_11_4": -0.00194104353329021
+  },
+  "duration_s": 8.051571420999608
+}

@@ -1,0 +1,14 @@
+﻿THM-Creep Docker batch W, started 2026-11-07T15:24:44.4816859+00:00
+Docker sees 42 CPUs; using 16 workers
+W-1_lint_types_tests exit=0 as expected (2026-11-07T15:27:04.3779346+00:00)
+W-2_fenicsx_all exit=0 as expected (2026-11-07T16:33:37.5260733+00:00)
+W-3_benchmarks exit=0 as expected (2026-11-07T16:34:28.2229554+00:00)
+W-4_fp1_fd2 exit=1 UNEXPECTED (expected 0) (2026-11-07T16:34:37.8569935+00:00)
+W-5_fd1_viscous exit=123 UNEXPECTED (expected 0) (2026-11-07T16:34:47.3970385+00:00)
+finished 2026-11-07T16:34:47.4054700+00:00
+THM-Creep Docker batch W, started 2026-11-07T16:41:42.6290834+00:00
+Docker sees 42 CPUs; using 42 workers
+W-2_fenicsx_all exit=1 UNEXPECTED (expected 0) (2026-11-07T16:56:52.8551860+00:00)
+W-4_fp1_fd2 exit=0 as expected (2026-11-07T16:57:51.0346298+00:00)
+W-5_fd1_viscous exit=0 as expected (2026-11-07T16:58:50.1319876+00:00)
+finished 2026-11-07T16:58:50.1436054+00:00

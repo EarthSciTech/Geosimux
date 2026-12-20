@@ -1,0 +1,38 @@
+# Example 2: 3D block under cyclic confining stress and out-of-phase
+# pore-pressure cycling at the top (drained boundary).
+name: block_cyclic_loading
+geometry: {type: box, lengths: [2.0, 2.0, 2.0], cells: [4, 4, 4], cell: hexahedron}
+layers:
+  - {name: caprock, material: ../materials/synthetic_caprock_L2a.yaml}
+settings: {fields: [M, H, T]}
+initial:
+  stress: {type: uniform, tensor: [[-12.0e6, 0, 0], [0, -12.0e6, 0], [0, 0, -20.0e6]]}
+  pressure: {type: uniform, value: 6.0e6}
+  temperature: {type: uniform, value: 323.15}
+boundaries:
+  x0: {plane: [0, 0.0]}
+  y0: {plane: [1, 0.0]}
+  z0: {plane: [2, 0.0]}
+  x1: {plane: [0, 2.0]}
+  y1: {plane: [1, 2.0]}
+  top: {plane: [2, 2.0]}
+conditions:
+  - {boundary: x0, type: roller, component: x}
+  - {boundary: y0, type: roller, component: y}
+  - {boundary: z0, type: roller, component: z}
+  - boundary: x1
+    type: normal_load
+    value: {type: trapezoid, low: 12.0e6, high: 4.0e6, t_ramp_up: 8.64e4, t_hold: 3.456e5, t_ramp_down: 8.64e4, t_dwell: 3.456e5, n_cycles: 4}
+  - boundary: y1
+    type: normal_load
+    value: {type: trapezoid, low: 12.0e6, high: 4.0e6, t_ramp_up: 8.64e4, t_hold: 3.456e5, t_ramp_down: 8.64e4, t_dwell: 3.456e5, n_cycles: 4}
+  - {boundary: top, type: normal_load, value: 20.0e6}
+  - boundary: top
+    type: pressure
+    value: {type: trapezoid, low: 6.0e6, high: 9.0e6, t_ramp_up: 8.64e4, t_hold: 3.456e5, t_ramp_down: 8.64e4, t_dwell: 3.456e5, n_cycles: 4, t_start: 4.32e5}
+time: {t_end: 3.6288e6, dt_initial: 600.0, dt_min: 1.0, dt_max: 8.64e4, max_dgamma: 5.0e-4, dt_after_breakpoint: 600.0}
+output: {fields: true, every: 20}
+probes:
+  - {name: top_uz_m, type: boundary_mean, field: M, component: z, boundary: top}
+  - {name: x1_ux_m, type: boundary_mean, field: M, component: x, boundary: x1}
+  - {name: centre_p_Pa, type: point, field: H, point: [1.0, 1.0, 1.0]}

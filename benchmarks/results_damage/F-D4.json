@@ -1,0 +1,21 @@
+{
+ "benchmark_id": "F-D4",
+ "title": "FEM gradient damage, homogeneous patch: \u0113 equals the local \u03b5_eq",
+ "metric": "max |\u0113 \u2212 \u03b5_eq| over the quadrature points",
+ "value": 1.9217483507305566e-17,
+ "tolerance": 2.666666666666667e-14,
+ "passed": true,
+ "details": {
+  "converged": true,
+  "n": 32,
+  "h_m": 0.0078125,
+  "energy_J_per_m2": 53.99999999999993,
+  "peak_Pa": 1799999.9999999974,
+  "final_Pa": 1799999.9999999974,
+  "zone_width_m": 0.0,
+  "max_abs_ebar_minus_eeq": 1.9217483507305566e-17,
+  "accepted_steps": 10,
+  "rejected_steps": 0
+ },
+ "duration_s": 0.0
+}

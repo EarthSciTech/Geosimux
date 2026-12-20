@@ -1,0 +1,55 @@
+{
+  "benchmark_id": "B-28",
+  "title": "Constant triaxial creep in a 3D FEM cube vs the material-point driver (L1, L2a, L2b)",
+  "metric": "max relative difference (strain, internal variables) over points and steps",
+  "value": 1.5306614610860166e-13,
+  "tolerance": 1e-08,
+  "passed": true,
+  "details": {
+    "cases": {
+      "L1_hexahedron": {
+        "strain": 2.210810777788862e-14,
+        "eps_cr": 2.2381211258135046e-14,
+        "gamma": 2.2205259182309525e-14,
+        "gamma_final_driver": 0.0434359376183957
+      },
+      "L1_tetrahedron": {
+        "strain": 1.8719273738942188e-14,
+        "eps_cr": 1.8760721201672025e-14,
+        "gamma": 1.964925812535303e-14,
+        "gamma_final_driver": 0.0434359376183957
+      },
+      "L2a_hexahedron": {
+        "strain": 3.841284053280612e-14,
+        "eps_cr": 3.143450073785266e-14,
+        "gamma": 3.175809752440695e-14,
+        "R_st": 9.910015139630311e-14,
+        "gamma_final_driver": 0.007981790084632739
+      },
+      "L2a_tetrahedron": {
+        "strain": 3.7417689223666066e-14,
+        "eps_cr": 2.9109585803630736e-14,
+        "gamma": 2.9122908935983104e-14,
+        "R_st": 9.356494778533868e-14,
+        "gamma_final_driver": 0.007981790084632739
+      },
+      "L2b_hexahedron": {
+        "strain": 1.4958341240874725e-13,
+        "eps_cr": 4.054114270493873e-14,
+        "gamma": 4.1203518312205374e-14,
+        "r": 5.447961054362736e-14,
+        "gamma_final_driver": 0.0004157507666086024
+      },
+      "L2b_tetrahedron": {
+        "strain": 1.5306614610860166e-13,
+        "eps_cr": 3.776797007691361e-14,
+        "gamma": 3.859570069750883e-14,
+        "r": 5.2792628067777334e-14,
+        "gamma_final_driver": 0.0004157507666086024
+      }
+    },
+    "L1_gamma_vs_closed_form": 1.1661754822363859e-14,
+    "note": "gamma_final_driver: \u03b3 of the driver; FEM \u03b3 agrees within the case's 'gamma' entry"
+  },
+  "duration_s": 10.775102446998062
+}

@@ -1,0 +1,32 @@
+# Material point: drained triaxial creep, confining 10 MPa, deviator ramped to 30 MPa and held.
+# Axial direction z. Tension positive: compressive stresses are negative.
+schema_version: 1
+kind: material_point
+case_id: mp_norton_creep
+description: L1 triaxial creep at constant deviator after a 2-minute ramp.
+sign_convention: tension_positive
+material: ../materials/synthetic_verification.yaml
+control: {xx: stress, yy: stress, zz: stress, yz: strain, xz: strain, xy: strain}
+loading:
+  - target: stress.xx
+    waveform: {type: constant, value: -10 MPa}
+  - target: stress.yy
+    waveform: {type: constant, value: -10 MPa}
+  - target: stress.zz
+    waveform: {type: piecewise_linear, times: [0 s, 2 min], values: [-10 MPa, -40 MPa]}
+  - target: strain.yz
+    waveform: {type: constant, value: 0}
+  - target: strain.xz
+    waveform: {type: constant, value: 0}
+  - target: strain.xy
+    waveform: {type: constant, value: 0}
+  - target: temperature
+    waveform: {type: constant, value: 20 degC}
+time:
+  t_end: 1 week
+  dt_initial: 1 s
+  dt_min: 1e-3 s
+  dt_max: 6 h
+  dt_after_breakpoint: 1 s
+output:
+  directory: results

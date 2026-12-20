@@ -1,0 +1,16 @@
+{
+  "benchmark_id": "B-A2",
+  "title": "Hosford: von Mises at a = 2, homogeneity, convexity, N and \u2202N/\u2202\u03be vs FD",
+  "metric": "max relative error (von Mises limit, homogeneity)",
+  "value": 4.9615417230517355e-15,
+  "tolerance": 1e-12,
+  "passed": true,
+  "details": {
+    "von_mises": 5.611741013566559e-16,
+    "homogeneity": 4.9615417230517355e-15,
+    "convexity_violations": 0,
+    "fd_direction": 9.583391912936318e-11,
+    "fd_derivative": 4.786423495596401e-10
+  },
+  "duration_s": 0.022040005999770074
+}

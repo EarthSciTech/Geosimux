@@ -1,0 +1,22 @@
+{
+  "benchmark_id": "B-04-L2",
+  "title": "L2a/L2b consistent tangent and d\u03c3'/dT vs central FD",
+  "metric": "max relative error",
+  "value": 8.32538427949616e-09,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "per_model": {
+      "L2a": 8.32538427949616e-09,
+      "L2a_linear": 6.71795521391533e-09,
+      "L2b": 3.2948838994109375e-09
+    },
+    "active_points": {
+      "L2a": 200,
+      "L2a_linear": 200,
+      "L2b": 200
+    },
+    "note": "complex step: B-04-CS"
+  },
+  "duration_s": 0.030059252000683045
+}

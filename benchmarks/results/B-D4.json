@@ -1,0 +1,32 @@
+{
+  "benchmark_id": "B-D4",
+  "title": "Damage tangent, d\u03c3\u2032/dT and d\u03c3\u2032/dp vs central differences (loading branches)",
+  "metric": "max relative error",
+  "value": 7.731157924433581e-10,
+  "tolerance": 1e-06,
+  "passed": true,
+  "details": {
+    "cases": {
+      "L0_tensile": {
+        "tangent": 1.2192011952486308e-10,
+        "dstress_dT": 3.5853120545559055e-10,
+        "dstress_dp": 0.0,
+        "dD": 0.6790632204704026
+      },
+      "EP_dilatant": {
+        "tangent": 1.548387777055652e-11,
+        "dstress_dT": 3.810140918718861e-11,
+        "dstress_dp": 7.731157924433581e-10,
+        "dD": 0.20292643405113117
+      },
+      "L1P_dilatant": {
+        "tangent": 5.388024423449168e-11,
+        "dstress_dT": 5.640913891708078e-11,
+        "dstress_dp": 4.686340505493981e-11,
+        "dD": 0.15982513544688712
+      }
+    },
+    "damage_growing_in_all_cases": true
+  },
+  "duration_s": 0.09503946699987864
+}

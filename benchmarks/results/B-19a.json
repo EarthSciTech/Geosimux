@@ -1,0 +1,22 @@
+{
+  "benchmark_id": "B-19a",
+  "title": "L2a material-point energy balance (isothermal)",
+  "metric": "relative energy imbalance, finest grid",
+  "value": 2.437376353775322e-05,
+  "tolerance": 0.0001,
+  "passed": true,
+  "details": {
+    "imbalances": [
+      0.000584084064746309,
+      0.0001802898453196485,
+      6.249725515299619e-05,
+      2.437376353775322e-05
+    ],
+    "orders": [
+      1.6958578846155474,
+      1.528453406560741,
+      1.358463794838252
+    ]
+  },
+  "duration_s": 4.455096618000425
+}

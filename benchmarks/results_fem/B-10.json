@@ -1,0 +1,34 @@
+{
+  "benchmark_id": "B-10",
+  "title": "Cryer's sphere, Q2\u2013Q1 hexahedra, monolithic (3D Mandel\u2013Cryer gate)",
+  "metric": "max |p \u2212 p_ref|/p\u2080 along the x-axis over five times",
+  "value": 0.0061329555293095465,
+  "tolerance": 0.02,
+  "passed": true,
+  "details": {
+    "errors_by_ct_over_a2": {
+      "0.01": 0.0061329555293095465,
+      "0.05": 0.003004248785245752,
+      "0.1": 0.0012828192272343229,
+      "0.5": 0.0013412804254259523,
+      "1.0": 4.447223758485395e-05
+    },
+    "reference": "reduced radial system, exact in time, 2000 elements",
+    "reference_undrained_vs_B_sigma0": 0.0,
+    "reference_2n_vs_n_over_p0": 6.304580915391191e-07,
+    "p0_Pa": 635838.1502890174,
+    "c_m2_s": 1.075794621026895e-06,
+    "centre_peak_over_p0": 1.1215055857812144,
+    "centre_peak_over_p0_reference": 1.1195106470460756,
+    "centre_peak_time_ct_over_a2": 0.0395,
+    "centre_peak_time_ct_over_a2_reference": 0.039,
+    "peak_error_over_p0": 0.00199493873513881,
+    "mandel_cryer_effect": true,
+    "n": 6,
+    "n_r": 8,
+    "radial_grading": 1.5,
+    "steps_per_decade": 180,
+    "n_steps": 721
+  },
+  "duration_s": 485.9835524339999
+}

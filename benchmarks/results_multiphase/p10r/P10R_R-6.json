@@ -1,0 +1,6 @@
+{
+ "criterion": "R-6: ≤ 1e-10 relative",
+ "mirror": 3.794603520290707e-12,
+ "mpi2": 9.353628982466944e-13,
+ "passed": true
+}

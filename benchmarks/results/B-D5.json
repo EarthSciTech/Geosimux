@@ -1,0 +1,21 @@
+{
+  "benchmark_id": "B-D5",
+  "title": "Damage dissipation Y \u1e0a + (1 \u2212 D) D\u0303_base on tension, dilatant and creep paths",
+  "metric": "min D_int [W/m^3]",
+  "value": 0.0,
+  "tolerance": 0.0,
+  "passed": true,
+  "details": {
+    "min_dissipation": {
+      "tension": 0.0,
+      "dilatant_EP": 0.0,
+      "tertiary_creep": 0.31466666666666704
+    },
+    "D_end": {
+      "tension": 0.99,
+      "dilatant_EP": 0.8828199991335879,
+      "tertiary_creep": 0.31071626082237946
+    }
+  },
+  "duration_s": 1.115866164000181
+}

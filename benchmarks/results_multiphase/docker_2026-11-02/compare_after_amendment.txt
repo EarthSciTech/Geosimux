@@ -1,0 +1,33 @@
+benchmark    verdict                      numbers compared  max rel. diff
+MP-B1        fail (as recorded)                         19       1.72e-12
+    /MP-B7_worst: run 5.764548979e-15, recorded 8.873558771e-15 (rel. 0.0e+00)
+MP-B2        pass (as recorded)                         15       1.49e-12
+    /MP-B7_worst: run 3.886459444e-14, recorded 3.398906514e-14 (rel. 0.0e+00)
+MP-B3        fail (as recorded)                        109       2.89e-02
+    /interface_gas_potential_difference_Pa: run 8.0551672e-09, recorded 7.822336556e-09 (rel. 2.9e-02)
+    /steps: run 46, recorded 45 (rel. 2.2e-02)
+    /dS_interface_cells[1]: run 3.715633837e-07, recorded 3.721465539e-07 (rel. 1.6e-03)
+    /dS_interface_cells[0]: run 6.00218271e-07, recorded 6.011603149e-07 (rel. 1.6e-03)
+    /max_dS_excluding_interface_cells: run 1.908068722e-05, recorded 1.911063339e-05 (rel. 1.6e-03)
+MP-B4        pass (as recorded)                          8       1.71e-10
+    /max_Sg_in_barrier_before_breakthrough: run 1.084883455e-26, recorded 0 (rel. 0.0e+00)
+MP-B5        pass (as recorded)                         20       7.51e-07
+    /b_terzaghi/errors_by_Tv/0.05: run 0.0001180480207, recorded 0.000118047932 (rel. 7.5e-07)
+    /b_terzaghi/errors_by_Tv/0.2: run 0.0001304680273, recorded 0.0001304679549 (rel. 5.5e-07)
+    /b_terzaghi/errors_by_Tv/1.0: run 0.0001360609744, recorded 0.0001360609043 (rel. 5.2e-07)
+    /b_terzaghi/max: run 0.0002106002395, recorded 0.0002106001645 (rel. 3.6e-07)
+    /b_terzaghi/errors_by_Tv/0.5: run 0.0002106002395, recorded 0.0002106001645 (rel. 3.6e-07)
+MP-B8        pass (as recorded)                          4       9.25e-10
+MP-B9        pass (as recorded)                         19       1.07e-11
+MP-B10       pass (as recorded)                          6       0.00e+00
+MP-B10-mech  pass (as recorded)                         15       5.45e-07
+    /orders/momentum[4]: run 2.000303526, recorded 2.000302435 (rel. 5.5e-07)
+    /orders/momentum[3]: run 2.000117239, recorded 2.000117076 (rel. 8.1e-08)
+    /orders/momentum[2]: run 2.000103619, recorded 2.000103751 (rel. 6.6e-08)
+    /orders/momentum[1]: run 2.000216972, recorded 2.000216943 (rel. 1.5e-08)
+MP-B11       pass (as recorded)                          0       0.00e+00
+    /mpi2: run 6.52256027e-14, recorded 4.307665336e-14 (rel. 0.0e+00)
+    /mirror: run 4.657385588e-14, recorded 5.506706202e-14 (rel. 0.0e+00)
+MP-B12       fail (as recorded)                          8       0.00e+00
+MP-B6        remedy required (as recorded)              112       1.81e-10
+RESULT: consistent with the record

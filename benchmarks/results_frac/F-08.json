@@ -1,0 +1,94 @@
+{
+  "benchmark_id": "F-08",
+  "title": "Lauwerier: cold fluid along a fracture, heat conduction into the matrix (LTE)",
+  "metric": "max |\u03b8_FEM \u2212 \u03b8_Lauwerier| at x = 2.5, 5, 7.5 m and t = 1e4, 2e4, 4e4 s",
+  "value": 0.00600473735733309,
+  "tolerance": 0.05,
+  "passed": true,
+  "details": {
+    "points": [
+      {
+        "t": 10000.0,
+        "x": 2.5,
+        "theta_fem": 0.8228736160391833,
+        "theta_ref": 0.8256773973867598,
+        "spread_y": 0.0
+      },
+      {
+        "t": 10000.0,
+        "x": 5.0,
+        "theta_fem": 0.6543943808555696,
+        "theta_ref": 0.6590958500483952,
+        "spread_y": 0.0
+      },
+      {
+        "t": 10000.0,
+        "x": 7.5,
+        "theta_fem": 0.501490040371823,
+        "theta_ref": 0.5074947777291561,
+        "spread_y": 0.0
+      },
+      {
+        "t": 20000.0,
+        "x": 2.5,
+        "theta_fem": 0.8743265472033727,
+        "theta_ref": 0.8763306739001936,
+        "spread_y": 0.0
+      },
+      {
+        "t": 20000.0,
+        "x": 5.0,
+        "theta_fem": 0.7518583578143818,
+        "theta_ref": 0.7554366330486807,
+        "spread_y": 0.0
+      },
+      {
+        "t": 20000.0,
+        "x": 7.5,
+        "theta_fem": 0.6350919227522211,
+        "theta_ref": 0.6400920422601739,
+        "spread_y": 0.0
+      },
+      {
+        "t": 40000.0,
+        "x": 2.5,
+        "theta_fem": 0.9109672294874315,
+        "theta_ref": 0.9124091019523547,
+        "spread_y": 0.0
+      },
+      {
+        "t": 40000.0,
+        "x": 5.0,
+        "theta_fem": 0.8231604946920811,
+        "theta_ref": 0.8258062829263322,
+        "spread_y": 0.0
+      },
+      {
+        "t": 40000.0,
+        "x": 7.5,
+        "theta_fem": 0.7373472308596248,
+        "theta_ref": 0.7412118263990481,
+        "spread_y": 2.886579864025407e-15
+      }
+    ],
+    "energy_closure_rel": 7.859487314380486e-15,
+    "q_m2_s": 8.333333333333334e-05,
+    "v_m_s": 0.08333333333333334,
+    "kappa_m2_s": 7.369255150554675e-07,
+    "penetration_depth_at_t_end_m": 0.17168873172756186,
+    "nx": 20,
+    "nz": 16,
+    "n_steps": 122,
+    "energy": {
+      "storage": -37003257.27216579,
+      "neumann": 0.0,
+      "dirichlet": 5151.906230885294,
+      "source": 0.0,
+      "advection": 36998105.36593461,
+      "thermoelastic": 0.0,
+      "closure": -2.8680187824647874e-07,
+      "imbalance": -2.908266311213445e-07
+    }
+  },
+  "duration_s": 1241.7643769330002
+}

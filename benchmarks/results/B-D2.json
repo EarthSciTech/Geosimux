@@ -1,0 +1,14 @@
+{
+  "benchmark_id": "B-D2",
+  "title": "Crack-band energy at a material point: h \u222b\u03c3 d\u03b5 = G_f",
+  "metric": "relative error of h \u222b\u03c3 d\u03b5",
+  "value": 2.3514956325243476e-07,
+  "tolerance": 0.001,
+  "passed": true,
+  "details": {
+    "h_m": 0.2,
+    "energy_J_per_m2": 199.99995297008735,
+    "G_f": 200.0
+  },
+  "duration_s": 10.420700837999902
+}
