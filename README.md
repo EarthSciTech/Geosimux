@@ -1,8 +1,14 @@
 # Geosimux
 
-Geosimux is an open-source Python finite element framework for continuous and cyclic creep
-in intact and fractured subsurface rock, with two-way thermo-hydro-mechanical (THM) coupling.
-It is built on FEniCSx (DOLFINx 0.11), PETSc and Gmsh.
+Geosimux is an open-source framework for coupled thermo-hydro-mechanical-chemical (THM-C)
+simulation of subsurface rock. The current release is a Python finite element code built on
+FEniCSx (DOLFINx 0.11), PETSc and Gmsh. It focuses on continuous and cyclic creep in intact and
+fractured rock, with two-way coupling between deformation, multiphase fluid flow, heat
+transport and fluid chemistry.
+
+Geosimux is being developed into a general simulator of coupled processes (THMCBE) for the
+subsurface: oil and gas, CO₂ storage, underground energy storage, geothermal energy,
+groundwater and radioactive-waste disposal. A C++ core is planned for later releases.
 
 Release 2026.1.0.
 
