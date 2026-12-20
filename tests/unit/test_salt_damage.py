@@ -38,7 +38,10 @@ def test_mds1_time_to_rupture_figure3() -> None:
 def test_invariants_triaxial_compression() -> None:
     s3, sv, th = invariants(_tc(30.0, 10.0))
     assert abs(s3[0] - 10.0) < 1e-12 and abs(sv[0] - 20.0) < 1e-12
-    assert abs(th[0] - TC) < 1e-9
+    # θ = asin(x)/3 at x = -1, where asin has an infinite slope: a round-off ε in x gives an error
+    # of about sqrt(2ε)/3 ≈ 7e-9 in θ (5e-9 measured with the macOS arm64 libm), so 1e-9 is below
+    # what double precision allows here.
+    assert abs(th[0] - TC) < 5e-8
 
 
 @pytest.mark.xfail(strict=True, reason="MDS-2 error 2.0e-3 at 200 steps (order 1.01 passes)")
