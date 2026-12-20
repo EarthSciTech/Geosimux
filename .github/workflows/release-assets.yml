@@ -76,7 +76,7 @@ jobs:
       matrix:
         include:
           - { os: ubuntu-24.04, pkg: linux }
-          - { os: macos-14, pkg: macos }
+          - { os: macos-latest, pkg: macos }
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/download-artifact@v4
