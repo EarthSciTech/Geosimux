@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Alternative to install.sh: runs the ready-made Geosimux image (needs Docker).
+# Results written to results/ inside the container appear in ./results here.
+#   ./geosimux-docker                      (shell in the image, in the Geosimux folder)
+#   ./geosimux-docker geosimux-check-env --strict
+IMAGE="ghcr.io/earthscitech/geosimux:__VERSION__"
+mkdir -p results
+if [ $# -eq 0 ]; then set -- bash; fi
+exec docker run --rm -it -v "$(pwd)/results":/opt/geosimux/results "$IMAGE" "$@"

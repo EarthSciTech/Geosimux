@@ -1,0 +1,142 @@
+# Builds the downloads of a release (Windows, Linux and macOS packages, the Python wheel and
+# source archive, SHA256SUMS.txt), tests each package on its own system, and attaches them to
+# the release. Runs when a release is published; can be started by hand for an existing tag.
+name: release-assets
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to attach the downloads to (for example v2026.1.0)"
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  TAG: ${{ github.event.release.tag_name || inputs.tag }}
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      # A published release builds its own tag; a manual run builds the commit it was started
+      # from (normally main), which must carry the same package version as the tag.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name || github.sha }}
+      - id: v
+        run: echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Wheel and source archive
+        run: |
+          python -m pip install -q build
+          python -m build --outdir dist .
+          test -f "dist/geosimux-${{ steps.v.outputs.version }}-py3-none-any.whl"
+      - name: Packages for Windows, Linux and macOS
+        run: |
+          set -eu
+          V=${{ steps.v.outputs.version }}
+          mkdir -p stage out
+          fill() { sed -i "s/__VERSION__/$V/g; s/__OS__/$2/g" "$1"; }
+          for os in linux macos; do
+            d="stage/Geosimux-$V-$os"
+            mkdir -p "$d"
+            git archive HEAD | tar -x -C "$d"
+            cp packaging/unix/install.sh packaging/unix/geosimux-run packaging/unix/geosimux-docker packaging/unix/README-INSTALL.txt "$d/"
+            label=$([ "$os" = linux ] && echo Linux || echo macOS)
+            for f in geosimux-docker README-INSTALL.txt; do fill "$d/$f" "$label"; done
+            chmod +x "$d/install.sh" "$d/geosimux-run" "$d/geosimux-docker"
+            tar -C stage -czf "out/Geosimux-$V-$os.tar.gz" "Geosimux-$V-$os"
+          done
+          d="stage/Geosimux-$V-windows"
+          mkdir -p "$d"
+          git archive HEAD | tar -x -C "$d"
+          cp packaging/windows/* "$d/"
+          cp "dist/geosimux-$V-py3-none-any.whl" "$d/"
+          for f in geosimux.cmd README-WINDOWS.txt; do fill "$d/$f" Windows; done
+          (cd stage && zip -qr "../out/Geosimux-$V-windows.zip" "Geosimux-$V-windows")
+          cp dist/* out/
+          ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: downloads
+          path: out/
+
+  test-unix:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-24.04, pkg: linux }
+          - { os: macos-14, pkg: macos }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: downloads
+      - name: Native install and checks
+        run: |
+          set -eu
+          V=${{ needs.build.outputs.version }}
+          tar -xzf "Geosimux-$V-${{ matrix.pkg }}.tar.gz"
+          cd "Geosimux-$V-${{ matrix.pkg }}"
+          bash install.sh
+          ./geosimux-run geosimux-check-env --strict
+          ./geosimux-run python -c "import geosimux; assert geosimux.__version__ == '$V', geosimux.__version__"
+          ./geosimux-run geosimux-mp configs/cases/mp_norton_creep.yaml --out results/mp_creep
+          ./geosimux-run geosimux-thm configs/fem3d/cube_continuous_creep.yaml --out results/cube
+          ./geosimux-run python -m pytest -q -p no:cacheprovider tests/unit -x
+
+  test-windows:
+    needs: build
+    runs-on: windows-2022
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: downloads
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Package contents, launcher help and the core wheel
+        shell: pwsh
+        run: |
+          $V = "${{ needs.build.outputs.version }}"
+          Expand-Archive "Geosimux-$V-windows.zip" -DestinationPath .
+          Set-Location "Geosimux-$V-windows"
+          foreach ($f in "geosimux.cmd", "check-installation.cmd", "README-WINDOWS.txt", "geosimux-$V-py3-none-any.whl", "cases\README.md") {
+            if (-not (Test-Path $f)) { throw "missing $f" }
+          }
+          cmd /c "geosimux.cmd --help"
+          if ($LASTEXITCODE -ne 0) { throw "launcher help failed" }
+          python -m pip install -q "geosimux-$V-py3-none-any.whl"
+          python -c "import geosimux; print(geosimux.__version__)"
+          geosimux-mp configs/cases/mp_norton_creep.yaml --out results/mp_creep
+          if ($LASTEXITCODE -ne 0) { throw "material-point run failed" }
+
+  publish:
+    needs: [build, test-unix, test-windows]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: downloads
+          path: out
+      - name: Checksums and upload to the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -eu
+          cd out
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+          gh release upload "$TAG" * --clobber --repo "${{ github.repository }}"

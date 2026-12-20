@@ -39,6 +39,12 @@ not properties of any real rock.
 
 ## Install
 
+**Downloads for Windows, Linux and macOS** are attached to each
+[release](https://github.com/EarthSciTech/Geosimux/releases): the Linux and macOS packages
+install the full stack into their own folder (`bash install.sh`); the Windows package runs the
+ready-made image below in Docker Desktop (`check-installation.cmd`). Each package has its own
+install notes.
+
 **Ready-made image (Windows, macOS, Linux).** With Docker installed
 (Docker Desktop on Windows and macOS):
 

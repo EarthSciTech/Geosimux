@@ -1,0 +1,24 @@
+# Runtime environment of the Linux and macOS bundles (conda-forge; same FEniCSx pins as
+# environment.yml, without the development tools). Used by install.sh.
+name: geosimux
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - fenics-dolfinx=0.11
+  - fenics-basix=0.11
+  - fenics-ffcx=0.11
+  - fenics-ufl=2026.1
+  - petsc4py
+  - mpich
+  - mpi4py
+  - python-gmsh=4.15
+  - numpy>=2.0
+  - scipy>=1.11
+  - pydantic>=2.7,<3
+  - pyyaml>=6.0
+  - matplotlib>=3.8
+  - openpyxl
+  - pytest>=9.0
+  - pip
+  - setuptools>=68

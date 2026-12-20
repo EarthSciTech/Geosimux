@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Runs a command inside the Geosimux environment created by install.sh, from this folder.
+#   ./geosimux-run geosimux-check-env --strict
+#   ./geosimux-run bash cases/porous_viscoplastic_cylinder/runs/01_smoke.sh
+#   ./geosimux-run            (opens a shell with the environment active)
+cd "$(dirname "$0")"
+if [ ! -x env/bin/python ]; then echo "run 'bash install.sh' first"; exit 1; fi
+export PATH="$(pwd)/env/bin:$PATH" OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
+if [ $# -eq 0 ]; then exec bash --norc -i; else exec "$@"; fi
